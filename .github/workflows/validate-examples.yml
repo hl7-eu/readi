@@ -16,6 +16,20 @@ on:
         description: "Produce a new baseline from this run (download it from the artifacts and commit it)"
         type: boolean
         default: false
+      tx_server:
+        description: "Terminology server ('default' = repository variable TX_SERVER, else dte-tx.ehealth.fgov.be; 'n/a' = no terminology checks)"
+        type: choice
+        default: "default"
+        options:
+          - "default"
+          - "https://dte-tx.ehealth.fgov.be/r4"
+          - "https://tx.hl7europe.eu/r4"
+          - "https://tx.fhir.org/r4"
+          - "n/a"
+      tx_server_custom:
+        description: "Other terminology server URL (overrides the choice above when set)"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -29,7 +43,9 @@ env:
   VALIDATOR_VERSION: "latest" # or pin a release, e.g. "7.0.3"
   SUSHI_VERSION: "3.21.0"
   FHIR_VERSION: "4.0.1"
-  TX_SERVER: "https://dte-tx.ehealth.fgov.be/r4" # use "n/a" to skip terminology checks
+  # Terminology server: custom input > selected input > repository variable TX_SERVER > dte-tx.ehealth.fgov.be.
+  # Scheduled runs have no inputs, so they use the repository variable or dte-tx.ehealth.fgov.be.
+  TX_SERVER: ${{ inputs.tx_server_custom || (inputs.tx_server != 'default' && inputs.tx_server) || vars.TX_SERVER || 'https://dte-tx.ehealth.fgov.be/r4' }}
   # Packages the examples need besides the READI profiles
   EXTRA_IGS: "hl7.fhir.uv.xver-r5.r4#0.1.0 hl7.fhir.uv.extensions.r4#5.2.0"
   BASELINE: scripts/validation/baseline.json

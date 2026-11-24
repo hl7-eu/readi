@@ -72,6 +72,7 @@ Description: "This profile describes a clinical study (e.g. a clinical trial) fo
 * identifier.assigner.display ^requirements = "USDM: StudyIdentifier.scope"
 * identifier.system ^requirements = "USDM: StudyIdentifier.to-be-specified"
 * identifier.use ^requirements = "USDM: to-be-specified.to-be-specified"
+* primaryPurposeType from $research-study-purpose-type-vs (extensible)
 * title ^requirements = "USDM: StudyTitle.text"
 * objective.name ^requirements = "USDM: Objective.text"
 * objective.type.coding.code ^requirements = "USDM: Objective.type; Objective.level"

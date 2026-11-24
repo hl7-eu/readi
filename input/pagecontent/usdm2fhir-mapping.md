@@ -85,9 +85,9 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Minimum Age text</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier.<wbr/>text</td><td>Is PlannedAge a single string, or two strings for the minimum and the maximum age?</td></tr>
-<tr><td>Maximum Age text</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier.<wbr/>text</td><td>Is PlannedAge a single string, or two strings for the minimum and the maximum age?</td></tr>
-<tr><td>Includes females code (cohort definitions not included)</td><td>StudyDesignPopulation.<wbr/>PlannedSex</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td>Why is this coded, while the planned age is not?</td></tr>
+<tr><td>Minimum Age text</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier.<wbr/>text</td><td></td></tr>
+<tr><td>Maximum Age text</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier.<wbr/>text</td><td></td></tr>
+<tr><td>Includes females code (cohort definitions not included)</td><td>StudyDesignPopulation.<wbr/>PlannedSex</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
 <tr><td>Includes males code (cohort definitions not included)</td><td>StudyDesignPopulation.<wbr/>PlannedSex</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
 <tr><td>no healthy subjects code (cohort definitions not included)</td><td>StudyDesignPopulation.<wbr/>includesHealthySubjects</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
 <tr><td>healthy subjects code (cohort definitions not included)</td><td>StudyDesignPopulation.<wbr/>includesHealthySubjects</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
@@ -115,7 +115,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tbody>
 <tr><td>Objective text</td><td>Objective.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>name</td><td></td></tr>
 <tr><td>Translated objective name</td><td>Objective.<wbr/>extension</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>_name.<wbr/>extension</td><td></td></tr>
-<tr><td>Objective primary level (code)</td><td>Objective.<wbr/>type</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>type.<wbr/>coding.<wbr/>code</td><td>Clarify whether these are new objectives or a new coding of the same objective (I believe the former, but please confirm).</td></tr>
+<tr><td>Objective primary level (code)</td><td>Objective.<wbr/>type</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>type.<wbr/>coding.<wbr/>code</td><td></td></tr>
 <tr><td>Objective primary level (display)</td><td>Objective.<wbr/>level</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>type.<wbr/>coding.<wbr/>display</td><td></td></tr>
 <tr><td>Objective codeSystem FHIR</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://terminology.hl7.org/CodeSystem/research-study-objective-type"</code></span></td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>type.<wbr/>coding.<wbr/>system</td><td></td></tr>
 <tr><td>Objective secondary level (code)</td><td>Objective.<wbr/>level</td><td colspan="3">ResearchStudy.<wbr/>objective.<wbr/>type.<wbr/>coding.<wbr/>code</td><td></td></tr>
