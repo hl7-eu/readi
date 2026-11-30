@@ -95,10 +95,10 @@ Outcome measure type,"(study.versions.studyDesigns.objectives.endpoints)#$i.(
 primary purpose type,"study.versions.studyDesigns.(
     $Recode := function($c){$c=""C49656"" ? ""treatment"" : $c=""C49657"" ? ""prevention"" : $c=""C49653"" ? ""diagnostic"" : $c=""C71485"" ? ""screening"" :
         $c=""C71486"" ? ""supportive-care"" : $c=""C15245"" ? ""health-services-research"" : $c=""C15714"" ? ""basic-science"" : $c=""C139174"" ? ""device-feasibility""};
-    $RecodeDisplay := function($c){$c=""C49656"" ? ""Treatment"" : $c=""C49657"" ? ""Prevention"" : $c=""C49653"" ? ""Diagnostic"" : $c=""C71485"" ? ""Screening"" :
-        $c=""C71486"" ? ""Supportive Care"" : $c=""C15245"" ? ""Health Services Research"" : $c=""C15714"" ? ""Basic Science"" : $c=""C139174"" ? ""Device Feasibility""};
+    $RecodeDisplay := function($c){$c=""C49656"" ? ""Treatment Study"" : $c=""C49657"" ? ""Prevention Study"" : $c=""C49653"" ? ""Diagnostic Study"" : $c=""C71485"" ? ""Screening Study"" :
+        $c=""C71486"" ? ""Supportive Care Study"" : $c=""C15245"" ? ""Health Services Research Study"" : $c=""C15714"" ? ""Basic Science Study"" : $c=""C139174"" ? ""Device Feasibility Study""};
     $intent := intentTypes[$Recode(code)][0];
-    $intent ? {id: {""code"": $Recode($intent.code), ""display"": $RecodeDisplay($intent.code), ""system"": ""http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type""}} : undefined)",ResearchStudy,primaryPurposeType.coding,,InterventionalStudyDesign,intentTypes
+    $intent ? {id: {""code"": $Recode($intent.code), ""display"": $RecodeDisplay($intent.code), ""system"": ""http://terminology.hl7.org/CodeSystem/research-study-purpose-type""}} : undefined)",ResearchStudy,primaryPurposeType.coding,,InterventionalStudyDesign,intentTypes
 purpose SubType,"study.versions.studyDesigns.subTypes.(
     $Recode := function($c){$c=""C49667"" ? ""safety"" : $c=""C49666"" ? ""efficacy"" : $c=""C49663"" ? ""pharmacokinetic"" :
                             $c=""C49662"" ? ""pharmacodynamic"" : $c=""C49665"" ? ""bioequivalence"" : $c=""C127803"" ? ""dose-response"" :
@@ -108,7 +108,7 @@ purpose SubType,"study.versions.studyDesigns.subTypes.(
                             $c=""C49662"" ? ""Pharmacodynamic Study"" : $c=""C49665"" ? ""Bioequivalence Study"" : $c=""C127803"" ? ""Dose-Response Study"" :
                             $c=""C129001"" ? ""Pharmacogenetic Study"" : $c=""C49661"" ? ""Pharmacogenomic Study"": $c=""C215653"" ? ""Incidence Study"" :
                             $c=""C215675"" ? ""Prevalence Study""};
-$Recode(code) ? {id: {""code"": $Recode(code), ""display"": $RecodeDisplay(code), ""system"": ""http://hl7.org/fhir/research-study-prim-purp-type""}} : undefined)",ResearchStudy,primaryPurposeType.coding,,InterventionalStudyDesign,subTypes
+$Recode(code) ? {id: {""code"": $Recode(code), ""display"": $RecodeDisplay(code), ""system"": ""http://terminology.hl7.org/CodeSystem/research-study-purpose-type""}} : undefined)",ResearchStudy,primaryPurposeType.coding,,InterventionalStudyDesign,subTypes
 Study Phase,"study.versions.studyDesigns.studyPhase.(
   $cdiscToFhirCode := function($c) {
     $c = ""C48660"" ? ""n-a"" :

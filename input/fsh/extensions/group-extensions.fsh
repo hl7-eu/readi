@@ -47,3 +47,13 @@ Context: Group.characteristic
 * extension[offsetRange] ^short = "Offset from the reference event"
 * extension[offsetRange].value[x] only Range
 * extension[offsetRange].valueRange ^requirements = "USDM: ExpectedResponse.atTiming"
+
+Extension: GroupCharacteristicDuration
+Id: group-characteristic-duration
+Title: "Group Characteristic Duration"
+Description: "Length of time in which the characteristic is met. It pre-adopts the FHIR R6 Group.characteristic.durationDuration element."
+Context: Group.characteristic
+* insert SetFmmAndStatusRule (0, draft)
+* value[x] only Duration
+* valueDuration 1..
+* valueDuration ^requirements = "USDM: ExpectedResponse.durationUntilTiming"

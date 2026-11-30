@@ -25,13 +25,13 @@ Description: "This profile describes the population of a clinical study for the 
 * characteristic.extension contains
     GroupCharacteristicDescription named description 0..1 and
     GroupCharacteristicRelativeTime named relativeTime 0..* and
-    http://hl7.org/fhir/uv/ebm/StructureDefinition/characteristic-duration-duration named duration 0..1
+    GroupCharacteristicDuration named duration 0..1
 // ---- characteristic.extension[description]
 * characteristic.extension[description] ^short = "Text of the criterion (R6 Group.characteristic.description)"
 // ---- characteristic.extension[relativeTime]
 * characteristic.extension[relativeTime] ^short = "When the criterion applies, relative to a reference event"
 // ---- characteristic.extension[duration]
-* characteristic.extension[duration] ^short = "Duration of the criterion (R6 Group.characteristic.durationDuration; EBM extension)"
+* characteristic.extension[duration] ^short = "Duration of the criterion (R6 Group.characteristic.durationDuration)"
 * characteristic.extension[duration] ^requirements = "USDM: ExpectedResponse.durationUntilTiming"
 // ---- USDM requirements: every Group element used as a target in the R4 mapping (sources/USDM2FHIR_r4.csv) ----
 // R5/R6 elements are given on the READI extension that represents them.
