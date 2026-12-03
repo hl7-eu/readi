@@ -193,6 +193,11 @@ Arm type,"study.versions.studyDesigns.arms@$sa.$sa.(
 {id: {""code"": $Recode(type), ""display"": $RecodeDisplay(type), ""system"": ""http://hl7.org/fhir/research-study-arm-type""}}))",ResearchStudy,comparisonGroup.type.coding,comparisonGroup,StudyArm,type
 Cohort name,study.versions.studyDesigns.population.cohorts.{id: label},ResearchStudy,comparisonGroup.name,comparisonGroup,studyCohort,label
 Cohort description,study.versions.studyDesigns.population.cohorts.{id: description},ResearchStudy,comparisonGroup.description,comparisonGroup,studyCohort,description
+Planned enrollment number (first comparison group only — R6 replacement for recruitment.targetNumber),"study.versions.studyDesigns.(
+  $v := population.plannedEnrollmentNumber.value;
+  $first := arms[0] ? arms[0] : population.cohorts[0];
+  $v != null and $first ? {$first.id: $floor($v)} : null
+)",ResearchStudy,comparisonGroup.extension:targetNumber.valueUnsignedInt,comparisonGroup,StudyDesignPopulation,plannedEnrollmentNumber
 Arm eligibility (reference to the arm Group),"study.versions.studyDesigns.arms.{id: {""reference"": ""#"" & id, ""type"": ""Group"", ""display"": label}}",ResearchStudy,comparisonGroup.eligibility,comparisonGroup,StudyArm,id
 Arm eligibility group id,study.versions.studyDesigns.arms.{id: id},Group,id,,StudyArm,id
 Arm eligibility group title,study.versions.studyDesigns.arms.{id: label},Group,title,,StudyArm,label
