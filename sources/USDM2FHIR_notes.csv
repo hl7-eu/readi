@@ -29,7 +29,7 @@ A code is not always present. Each characteristic of the referenced Group carrie
 - unstructured: only `text` (e.g. `valueCodeableConcept.text` or the description extension), with no coding, when the criterion has no code in USDM.
 
 So the meaning of the nested criteria comes from the characteristics of the referenced Group, and a missing code is not an error. `characteristic.exclude` on the referencing characteristic states whether the whole sub-group is an inclusion (false) or an exclusion (true).",
-Node reference indication,Please clarify which kind of code (characteristic.code) is used to distinguish the characteristics. This applies to all the following elements of this table,notes:orange,"No code is used to distinguish the kind of characteristic. In FHIR the kind of value is given by the `value[x]` element that is present (`valueCodeableConcept`, `valueQuantity`, `valueRange`, `valueReference`, ...). `Group.characteristic.code` says *what* is characterised (e.g. LOINC 75323-6 ""Condition""), not how the value is typed.
+Node reference indication,,,"No code is used to distinguish the kind of characteristic. In FHIR the kind of value is given by the `value[x]` element that is present (`valueCodeableConcept`, `valueQuantity`, `valueRange`, `valueReference`, ...). `Group.characteristic.code` says *what* is characterised (e.g. LOINC 75323-6 ""Condition""), not how the value is typed.
 
 When USDM gives no concept, `code` only contains a fixed placeholder text (`""Defined by CodeableConcept""`, or `""Defined by Reference""` for a nested Group); this text is not read from USDM and carries no meaning of its own. `valueReference.type = ""Group""` is the standard FHIR `Reference.type` and only states the resource type of the target.","Let's talk about it , what I would expect to see is a code that says what is the characteristic, that is typycally a couple code, value"
 expected response range - direct,,,,
@@ -63,7 +63,7 @@ Loinc Code of assessment,What is the difference with the previous row ?,notes:or
 "expected response unit code (UCUM, from standardCodeAliases) - via nodes",,,,
 "expected response unit standard code (NCI, moved to an extension by fhir_version.py) - via nodes",,,"Agreed. The local `quantity-cdisc-unit` extension will be replaced by the standard `http://hl7.org/fhir/StructureDefinition/extension-quantity-translation` extension (package `hl7.fhir.uv.extensions.r4`). The quantity keeps its UCUM unit (`system`/`code`), and the CDISC/NCI unit code is given as a translation: a `valueQuantity` with the same `value`, the unit text, `system = http://www.cdisc.org` and the code (e.g. `C49671`).",
 Evidence variable id,Is not an identifier (the id of the resource can change when you move the resource around…),r4:orange r5:orange r6:orange,,
-Evidence classifier (note that questionnaires should get another code / not taken care of yet),classifier is specified starting from R5. For R4 preadopt the R5 element ,"r4:red
+Evidence classifier (note that questionnaires should get another code / not taken care of yet),classifier is specified starting from R6. Extension to be defined,"r4:red
 notes:orange",Agreed.,
 Contained PractitionerRole id,,r4:orange r5:orange r6:orange,,
 Contained PractitionerRole id — primary-investigator,,r4:orange r5:orange r6:orange,,

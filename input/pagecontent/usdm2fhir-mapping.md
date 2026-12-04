@@ -314,7 +314,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Node reference indication</td><td>ExpectedResponse.<wbr/>atTiming</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>type</td><td style="background-color: #ffd8a8;">Please clarify which kind of code (characteristic.code) is used to distinguish the characteristics. This applies to all the following elements of this table</td></tr>
+<tr><td>Node reference indication</td><td>ExpectedResponse.<wbr/>atTiming</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>type</td><td></td></tr>
 <tr><td>expected response range - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueRange</td><td></td></tr>
 <tr><td>Expected response value code - direct</td><td>ExpectedResponse.<wbr/>codes</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueCodeableConcept.<wbr/>coding</td><td></td></tr>
 <tr><td>expected response quantity - single response - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueQuantity</td><td></td></tr>
@@ -383,7 +383,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><td>Evidence variable status</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>status</td><td></td></tr>
 <tr><td>Evidence variable title</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>title</td><td></td></tr>
 <tr><td>Evidence variable description</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>description</td><td></td></tr>
-<tr><td>Evidence classifier (note that questionnaires should get another code / not taken care of yet)</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3" style="background-color: #ffb3b3;">EvidenceVariable.<wbr/>classifier</td><td style="background-color: #ffd8a8;">classifier is specified starting from R5. For R4 preadopt the R5 element</td></tr>
+<tr><td>Evidence classifier (note that questionnaires should get another code / not taken care of yet)</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3" style="background-color: #ffb3b3;">EvidenceVariable.<wbr/>classifier</td><td style="background-color: #ffd8a8;">classifier is specified starting from R6. Extension to be defined</td></tr>
 </tbody>
 </table>
 </div>
