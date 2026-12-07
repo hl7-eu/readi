@@ -12,7 +12,7 @@
         "title": "A Phase III, Randomised, Double-blind, Two-arm Study to Investigate the Efficacy and Safety of Treatment With CHF10196 Tablets (Florensocatib) Compared With Placebo for up to 78 Weeks, Followed by an Open-label Extension, in Male and Female Participants 12 to 85 Years of Age With Bronchiectasis",
         "description": "This study aims to find out whether the tablet CHF10196 is safe and effective for people with non-cystic fibrosis bronchiectasis, a long-term lung disease that causes widened airways, mucus buildup, infections, and flare ups of symptoms. The main goal is to see whether CHF10196 can reduce the number of lung flareups each year compared with placebo. The study will also assess whether it can improve lung function, quality of life, and overall safety.\n\nThe study has two phases. In the first phase, participants receive either CHF10196 tablets or placebo without knowing which one they are taking. In the second phase, all participants receive CHF10196 so its long-term safety can be further studied. Adults aged 18 to 85 years and adolescents aged 12 to under 18 years can take part, while continuing their usual stable bronchiectasis treatment.\n\nUp to about 2.5 years of participation are planned. Around 904 participants will be enrolled, with regular clinic visits and phone check ins. In the first phase, participants take either CHF10196 or inactive tablets once daily; in the second phase, everyone takes CHF10196 once daily. Temporary treatment interruptions are allowed if needed, and participants who stop treatment early may still continue study visits, depending on the study phase.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:55:00Z",
+          "lastUpdated": "2026-12-07T13:24:53Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -583,19 +583,9 @@
           {
             "use": "official",
             "value": "NCT07577804",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "CLI-10196AA1-02",
-            "assigner": {
-              "display": "Chiesi Farmaceutici S.p.A."
             }
           }
         ],
@@ -723,7 +713,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-06-12"
+                  "end": "2026-06-03"
                 }
               }
             ]
@@ -804,7 +794,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2030-04-12"
+                  "end": "2030-04-03"
                 }
               }
             ]
@@ -847,7 +837,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A study of florensocatib tablets for bronchiectasis in males and females ages 12 to 85, compared with a placebo"
+                "valueString": "A Study to Evaluate the Efficacy and Safety of CHF10196 Tablets (Florensocatib) Compared With Placebo in Male and Female Participants 12 to 85 Years of Age With Bronchiectasis"
               }
             ]
           },
@@ -868,7 +858,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A study of florensocatib tablets for bronchiectasis in males and females ages 12 to 85, compared with a placebo"
+                "valueString": "A Study to Evaluate the Efficacy and Safety of CHF10196 Tablets (Florensocatib) Compared With Placebo in Male and Female Participants 12 to 85 Years of Age With Bronchiectasis"
               }
             ]
           },
@@ -899,7 +889,7 @@
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.descriptionSummary",
-            "valueMarkdown": "This study looks at whether the tablet CHF10196 is safe and works well for people with non-cystic fibrosis bronchiectasis. This is a long-term lung disease that can make the airways wider, cause mucus to build up, and lead to infections and symptom flare-ups.\n\nThe main goal is to see whether CHF10196 lowers the number of lung flare-ups each year compared with a placebo, which is a tablet with no active medicine. The study also checks whether CHF10196 improves lung function, quality of life, and overall safety.\n\nThe study has two phases. In the first phase, people take either CHF10196 tablets or placebo tablets. Chance decides which one you get, and you do not know which one you are taking. In the second phase, everyone takes CHF10196 so researchers can learn more about its long-term safety.\n\nAdults aged 18 to 85 years and adolescents aged 12 to under 18 years can join. You keep taking your usual stable bronchiectasis treatment during the study.\n\nUp to about 2.5 years of participation are planned. Around 904 people will take part. You will have regular clinic visits and phone check-ins. In the first phase, you take either CHF10196 or inactive tablets once daily. In the second phase, everyone takes CHF10196 once daily. Temporary breaks in treatment are allowed if needed. If you stop treatment early, you may still continue study visits, depending on the study phase"
+            "valueMarkdown": "This study aims to find out whether the tablet CHF10196 is safe and effective for people with non-cystic fibrosis bronchiectasis, a long-term lung disease that causes widened airways, mucus buildup, infections, and flare ups of symptoms. The main goal is to see whether CHF10196 can reduce the number of lung flareups each year compared with placebo. The study will also assess whether it can improve lung function, quality of life, and overall safety.\n\nThe study has two phases. In the first phase, participants receive either CHF10196 tablets or placebo without knowing which one they are taking. In the second phase, all participants receive CHF10196 so its long-term safety can be further studied. Adults aged 18 to 85 years and adolescents aged 12 to under 18 years can take part, while continuing their usual stable bronchiectasis treatment.\n\nUp to about 2.5 years of participation are planned. Around 904 participants will be enrolled, with regular clinic visits and phone check ins. In the first phase, participants take either CHF10196 or inactive tablets once daily; in the second phase, everyone takes CHF10196 once daily. Temporary treatment interruptions are allowed if needed, and participants who stop treatment early may still continue study visits, depending on the study phase."
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
@@ -1420,7 +1410,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-06-12"
+                  "end": "2026-06-03"
                 }
               }
             ]
@@ -1448,7 +1438,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "start": "2026-11-12"
+                  "start": "2026-11-03"
                 }
               }
             ]
@@ -1475,7 +1465,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2030-04-12"
+                  "end": "2030-04-03"
                 }
               }
             ]
@@ -1503,7 +1493,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2030-04-12"
+                  "end": "2030-04-03"
                 }
               }
             ]
@@ -1788,9 +1778,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
             }
           ]
         },
@@ -1910,7 +1900,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Clinical history consistent with bronchiectasis (cough, chronic sputum production, and/or recurrent respiratory infections) confirmed by centralised reading of a chest CT, not more than 5 years old demonstrating bronchiectasis affecting 1 or more lobes; Note: If no recent chest CT is available, or if the records/report is not available, a new CT chest will be performed during the screening period"
@@ -2401,7 +2391,6 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept",
               "coding": [
                 {
                   "system": "http://loinc.org",
@@ -2503,6 +2492,16 @@
                 ]
               },
               {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                "valueDuration": {
+                  "comparator": ">=",
+                  "value": 6,
+                  "unit": "months",
+                  "system": "http://unitsofmeasure.org",
+                  "code": "mo"
+                }
+              },
+              {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Participants with a history of alcohol or drug abuse within 6 months prior to screening as per DSM V criteria"
               }
@@ -2511,7 +2510,6 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept",
               "coding": [
                 {
                   "system": "http://snomed.info/sct",
@@ -2631,7 +2629,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Use of strong CYP3A inducers (including but not limited to: apalutamide, carbamazepine, enzalutamide, mitotane, phenytoin, rifampicin) within 4 weeks prior to screening or during the screening period"
@@ -2856,7 +2854,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Abnormal and clinically significant 12-lead ECG at screening or prior to randomisation that results in an active medical problem, which may impact the safety of the participant, per the Investigator's judgement. Male participants with QTcF >450 ms and female participants with QTcF >470 ms cannot be enrolled (not applicable for participants with permanent atrial fibrillation and for participants with pacemakers). For participants aged 12 to <18 years, QTcF values should be interpreted using age-appropriate normative reference ranges"
@@ -2888,7 +2886,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "For females only (adult or adolescent): pregnant or lactating women, where pregnancy is defined as the state of a female after conception and until termination of the gestation, confirmed by a positive serum β-hCG laboratory test. Both serum and urine pregnancy tests are to be performed at screening, and a urine pregnancy test is to be performed prior to randomisation"
@@ -2954,7 +2952,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Ongoing SAEs*: participants with ongoing SAEs at the time of the last visit of the Main Phase should not be enrolled in the OLE Phase unless the Investigator considers that the ongoing SAE would not prevent them from safely and effectively participating in the OLE Phase"
@@ -2986,7 +2984,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Any use of prohibited medications during the Main Phase that requires to be prolonged during the OLE Phase"
@@ -3142,7 +3140,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "written or verbal assent"
@@ -3297,7 +3295,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "age"
@@ -3395,7 +3393,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -3448,7 +3445,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -3527,7 +3523,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -3580,7 +3575,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "pulmonary exacerbation"
@@ -3670,6 +3665,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 1,
+                      "unit": "years",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "a"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "pulmonary exacerbations"
                   }
@@ -3727,6 +3732,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 1,
+                      "unit": "years",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "a"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "treated with antibiotics"
                   }
@@ -3778,7 +3793,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -3919,7 +3933,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "stable background therapy"
@@ -4463,7 +4477,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "donate eggs"
@@ -4856,7 +4870,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "not of childbearing potential"
@@ -5227,7 +5241,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "parent(s)/legal representative(s)"
@@ -5382,7 +5396,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "adults or adolescents"
@@ -5657,7 +5671,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "donate eggs"
@@ -6214,6 +6228,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "pulmonary exacerbation"
                   }
@@ -6512,7 +6536,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "introduction of a DPP1 inhibitor"
@@ -6887,7 +6911,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -7909,6 +7932,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 5,
+                      "unit": "years",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "a"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "History of malignancy"
                   }
@@ -7969,6 +8002,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 5,
+                      "unit": "years",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "a"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -8046,6 +8089,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "haemoptysis"
                   }
@@ -8077,6 +8130,16 @@
                   ]
                 },
                 "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "blood transfusion"
@@ -8112,7 +8175,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "severe concomitant disease or disorder"
@@ -8525,7 +8588,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -8578,7 +8640,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -8657,7 +8718,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -8710,7 +8770,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -8763,7 +8822,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -8902,7 +8960,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -9043,7 +9100,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -9086,6 +9142,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 2,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -9148,6 +9214,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 2,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -9238,6 +9314,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 2,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Blood donation"
                   }
@@ -9289,7 +9375,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "abstain from smoking"
@@ -9444,6 +9530,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 3,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -9602,7 +9698,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "Introduction of new chronic treatment"
@@ -9705,7 +9801,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "bortezomib"
@@ -9720,7 +9816,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "ixazomib"
@@ -9735,7 +9831,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "thalidomide"
@@ -9769,6 +9865,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "cyclophosphamide"
                   }
@@ -9796,6 +9902,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "mycophenolate"
                   }
@@ -9804,7 +9920,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "Janus kinase inhibitors"
@@ -9838,6 +9954,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "IFN-γ"
                   }
@@ -9865,6 +9991,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "azathioprine"
                   }
@@ -9891,6 +10027,16 @@
                   ]
                 },
                 "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "high-dose oral steroids"
@@ -9945,6 +10091,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Use of any immunomodulatory agents"
                   }
@@ -9996,7 +10152,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "treatment with another DPP1 (Dipeptidyl peptidase 1) inhibitor"
@@ -10112,6 +10268,16 @@
                   ]
                 },
                 "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "live attenuated vaccine"
@@ -10271,7 +10437,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "Class 3 furcation involvement"
@@ -10374,7 +10540,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -11821,6 +11986,16 @@
                 },
                 "extension": [
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 28,
+                      "unit": "days",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "d"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Medications that may cause palmoplantar keratoderma (including, but not limited to, BRAF inhibitors, MEK inhibitors, selected tyrosine kinase inhibitors, systemic retinoids, and capecitabine) within 4 weeks prior to randomisation"
                   }
@@ -12041,7 +12216,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -12093,7 +12267,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -12145,7 +12318,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -12197,7 +12369,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -12249,7 +12420,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -12389,7 +12559,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -12467,7 +12636,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "Known intolerance and/or hypersensitivity to DPP1 inhibitors or any of the excipients contained in the formulation used in the trial"
@@ -12482,7 +12651,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "A history of discontinuation of DPP1 inhibitors due to an adverse drug reaction"
@@ -12655,6 +12824,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 1,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "investigational drug"
                   }
@@ -12663,7 +12842,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "previously randomised in the present trial"
@@ -12978,7 +13157,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "lactating woman"
@@ -13547,7 +13726,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -13599,7 +13777,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -13856,7 +14033,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:55:00Z",
+    "lastUpdated": "2026-12-07T13:24:53Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

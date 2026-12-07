@@ -339,12 +339,22 @@
         "title": "A Randomized, Multicenter, Open-Label, Two-Arm, Phase II, Neoadjuvant Study Evaluating the Efficacy, Safety, and Pharmacokinetics of GDC-9545 Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer",
         "description": "This is a randomized, multicenter, open-label, two-arm, Phase II study to evaluate the efficacy, safety, and pharmacokinetics of giredestrant versus anastrozole (in the window-of-opportunity phase) and giredestrant plus palbociclib compared with anastrozole plus palbociclib (in the neoadjuvant phase) in postmenopausal women with untreated, estrogen receptor (ER)-positive, human epidermal growth factor receptor-2 (HER2)-negative, early breast cancer.\n\nThe study consists of a screening period of up to 28 days, a window-of-opportunity phase for 14 days, followed by a neoadjuvant treatment phase for 16 weeks (four 28-day cycles), surgery, and an end of study visit (28 days after the final dose of study treatment).",
         "meta": {
-          "lastUpdated": "2026-11-12T06:25:30Z",
+          "lastUpdated": "2026-12-07T13:24:50Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
         },
         "condition": [
+          {
+            "text": "Breast Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D001943",
+                "display": "Breast Neoplasms"
+              }
+            ]
+          },
           {
             "text": "Postmenopausal state",
             "coding": [
@@ -370,17 +380,15 @@
           {
             "use": "official",
             "value": "NCT04436744",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
             }
           },
           {
             "use": "official",
             "value": "WO42133",
+            "system": "http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number",
             "assigner": {
               "display": "Hoffmann-La Roche"
             }
@@ -416,8 +424,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission-qc",
-                      "display": "Registration submission Quality Check"
+                      "code": "registration-submission",
+                      "display": "Registration submission"
                     }
                   ]
                 }
@@ -443,8 +451,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission",
-                      "display": "Registration submission"
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
                     }
                   ]
                 }
@@ -524,6 +532,33 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2023-01-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "update-submission",
                       "display": "Update submission"
                     }
@@ -538,33 +573,6 @@
                 "url": "period",
                 "valuePeriod": {
                   "end": "2023-01-09"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2023-01-30"
                 }
               }
             ]
@@ -1276,7 +1284,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2023-01-30"
+                  "end": "2023-01-03"
                 }
               }
             ]
@@ -1441,9 +1449,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
             }
           ]
         },
@@ -1529,7 +1537,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Histologically confirmed operable or inoperable invasive breast carcinoma"
@@ -1544,7 +1552,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Candidate for neoadjuvant treatment and considered appropriate for endocrine therapy"
@@ -1559,7 +1567,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Willingness to undergo breast surgery after neoadjuvant treatment and to provide three mandatory tumor samples"
@@ -1591,7 +1599,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Documented progesterone receptor status (positive or negative) as per local assessment"
@@ -1606,7 +1614,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Documented human epidermal growth factor receptor-2 (HER2)-negative tumor in accordance to 2018 ASCO/CAP guidelines (Wolff et al. 2018), assessed locally on the most recent tumor biopsy"
@@ -1621,7 +1629,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Ki67 score ≥5% analyzed centrally or locally"
@@ -1636,7 +1644,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Eastern Cooperative Oncology Group Performance Status 0-1"
@@ -1651,7 +1659,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Adequate organ function"
@@ -1666,7 +1674,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Stage IV (metastatic) breast cancer"
@@ -1681,7 +1689,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Inflammatory breast cancer (cT4d"
@@ -1696,7 +1704,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Bilateral invasive breast cancer"
@@ -1711,7 +1719,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of invasive breast cancer, ductal carcinoma in situ or lobular carcinoma in situ and other malignancy within 5 years prior to screening"
@@ -1726,7 +1734,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Previous systemic or local treatment for the primary breast cancer currently under investigation"
@@ -1741,7 +1749,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of any prior treatment with aromatase inhibitors (AIs), tamoxifen, selective estrogen receptor down regulator, or cyclin-dependent kinase 4 and 6 inhibitors"
@@ -1756,7 +1764,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Major surgery within 4 weeks prior to randomization"
@@ -1771,7 +1779,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Known clinically significant history of liver disease consistent with Child-Pugh Class B or C, including hepatitis"
@@ -1786,7 +1794,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for entry into this study"
@@ -1801,7 +1809,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of allergy to anastrozole, or palbociclib or any of its excipients"
@@ -1816,7 +1824,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Known issues with swallowing oral medication"
@@ -1831,7 +1839,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of documented hemorrhagic diathesis, coagulopathy, or thromboembolism"
@@ -1846,7 +1854,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Active cardiac disease or history of cardiac dysfunction"
@@ -1861,7 +1869,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Current treatment with medications that are well known to prolong the QT interval"
@@ -1876,7 +1884,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Active inflammatory bowel disease or chronic diarrhea, short bowel syndrome, or major upper gastrointestinal surgery including gastric resection"
@@ -1891,7 +1899,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Treatment with strong CYP3A4 inhibitors or inducers within 14 days or 5 drug elimination half-lives prior to randomization"
@@ -1906,7 +1914,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Known HIV infection"
@@ -1921,7 +1929,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Serious infection requiring oral or IV antibiotics, or other clinically significant infection within 14 days prior to screening"
@@ -1936,7 +1944,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study"
@@ -2118,7 +2126,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "≥1% of tumor cells stained positive"
@@ -3225,7 +3233,6 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Korea",
           "country": "South Korea",
           "postalCode": "03080"
         },
@@ -3248,7 +3255,6 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Seoul",
           "country": "South Korea",
           "postalCode": "05505"
         },
@@ -3293,9 +3299,8 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Seoul",
           "country": "South Korea",
-          "postalCode": "06351"
+          "postalCode": "135-710"
         },
         "position": {
           "latitude": 37.566,
@@ -3430,7 +3435,6 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
           "postalCode": "28222"
         },
@@ -3563,7 +3567,6 @@
         },
         "address": {
           "city": "Barcelona",
-          "state": "Barcelona [Barcelona]",
           "country": "Spain",
           "postalCode": "08035"
         },
@@ -3653,9 +3656,8 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
-          "postalCode": "28046"
+          "postalCode": "280146"
         },
         "position": {
           "latitude": 40.4165,
@@ -3676,7 +3678,6 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
           "postalCode": "28040"
         },
@@ -3744,7 +3745,6 @@
         },
         "address": {
           "city": "Seville",
-          "state": "Sevilla",
           "country": "Spain",
           "postalCode": "41009"
         },
@@ -3767,7 +3767,6 @@
         },
         "address": {
           "city": "Valencia",
-          "state": "Valencia",
           "country": "Spain",
           "postalCode": "46014"
         },
@@ -3794,8 +3793,8 @@
           "postalCode": "704"
         },
         "position": {
-          "latitude": 22.99083,
-          "longitude": 120.21333
+          "latitude": 22.99259,
+          "longitude": 120.20507
         }
       }
     },
@@ -3958,7 +3957,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:25:30Z",
+    "lastUpdated": "2026-12-07T13:24:50Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

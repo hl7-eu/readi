@@ -4,7 +4,8 @@
 sources/USDM2FHIR_notes.csv (Item, Notes, Highlight), matched on the R6 Item, gives the Notes column
 and the cells highlighted by hand. Highlight is a space-separated list of cells (item, usdm, r4, r5,
 r6, notes, or row for all of them), each optionally followed by :<colour> (yellow, the default,
-orange or red), e.g. "row" or "r4 r5:orange". Highlighting by hand only adds colour to the cells
+orange or red), e.g. "row" or "r4 r5:orange".
+RELATED gives, in green, where the value comes from for rows that have no single USDM class.attribute. Highlighting by hand only adds colour to the cells
 coloured automatically (yellow: to-be-specified, or no path in that FHIR version).
 
 Usage: python3 sources/generate-mapping-page.py
@@ -26,6 +27,7 @@ COLOURS = {  # background colours of the highlighted cells (legend text in LEGEN
 YELLOW = COLOURS["yellow"]
 GREEN = "background-color: #e6f4e6;"   # hardcoded value in the JSONata
 HIDDEN_CLASSES = {"studyCohort"}  # not implemented yet: kept in the CSVs, not shown on the page
+HIDDEN_ITEMS = {"Loinc Code of assessment"}  # same USDM attribute and FHIR paths as "... - direct"
 CELLS = ["item", "usdm", "r4", "r5", "r6", "notes"]
 LEGEND = [
     ("yellow", "to be specified: no USDM source, no path in that FHIR version, or flagged by hand"),
@@ -52,6 +54,28 @@ ALIASES = {
         "primary purpose type": "purpose Intent",
         "Intervention evidence variable handling (dichotomous)": "Intervention evidence variable handling (boolean variable)",
     },
+}
+
+# Rows with no single USDM class.attribute: where the JSONata takes the value from (shown in green).
+EV_BC = ("the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment)")
+RELATED = {
+    "Study Identifier system": "StudyIdentifier.scopeId: label of the assigning Organization, looked up in a "
+                               "table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks); "
+                               "Roche protocol numbers are Roche's own identifiers"
+                               ", with the system http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number",
+    "Identifier use": "StudyIdentifier.scopeId: \"official\" when the assigning Organization is a known ",
+    "Group references": "the ExpectedResponse and ExpResponseNode extensions linked to the EligibilityCriterion: "
+                        "reference to the contained Group of the root ExpResponseNode",
+    "Group timing context - direct": "ExpectedResponse.atTiming of the EligibilityCriterion (when it has no "
+                                     "ExpResponseNode): SNOMED 709491003 \"Enrollment in clinical trial\"",
+    "eligibility criteria - response combination method": "ExpResponseNode.operator: AND gives all-of, "
+                                                          "OR gives any-of",
+    "Evidence variable name": f"{EV_BC}: BiomedicalConcept.name",
+    "Evidence variable title": f"{EV_BC}: BiomedicalConcept.label",
+    "Evidence variable description": f"{EV_BC}: BiomedicalConcept.description",
+    "Evidence variable status": f"{EV_BC}: fixed value \"active\"",
+    "Evidence classifier (note that questionnaires should get another code / not taken care of yet)":
+        f"{EV_BC}: fixed value \"measurement\"",
 }
 
 
@@ -160,7 +184,7 @@ def main():
             sys.exit(f"{v}: rows not matched to R6: {sorted(extra)}")
     notes, highlights = load_notes(set(r6keys))
 
-    sections, current = {}, None
+    sections, current, seen = {}, None, set()
     for r in data["r6"]:
         cls = r["USDM class"].strip()
         if cls:
@@ -169,8 +193,14 @@ def main():
             continue  # resource ids are internal to the transformation: kept in the CSVs, not shown
         if r["USDM class"].strip() in HIDDEN_CLASSES:
             continue
+        if norm(r["Item"]) in HIDDEN_ITEMS:
+            continue
         if current is None:
             sys.exit("first row has no USDM class")
+        key = (norm(r["Item"]), r["USDM class"].strip(), r["USDM attribute"].strip())
+        if key in seen:
+            continue  # the same Item and USDM class.attribute twice in the R6 CSV: show it once
+        seen.add(key)
         sections.setdefault(current, []).append(r)
 
     out = ['<div class="stu-note" markdown="1">',
@@ -179,7 +209,8 @@ def main():
     legend = [f'<span style="{COLOURS[c]} padding: 0 0.5em;">{c}</span> {html.escape(text, quote=False)}'
               for c, text in LEGEND]
     legend.append(f'<span style="{GREEN} padding: 0 0.5em;">hardcoded value</span> '
-                  "the JSONata expression returns a fixed value")
+                  "the JSONata expression returns a fixed value, or the value is related to (derived from) "
+                  "the USDM data named in the cell")
     out += ["<p>Cell colours: " + "; ".join(legend) + ".</p>", ""]
     counts = {}
     for cls, rows in sections.items():
@@ -199,7 +230,11 @@ def main():
             u_style = manual.get("usdm") or (YELLOW if TBS in usdm else "")
             u_extra = ""
             usdm_text = usdm
-            if TBS in usdm and is_hardcoded(r["USDM JSONata path"]):
+            if TBS in usdm and k in RELATED:
+                usdm_text = ""
+                u_style = manual.get("usdm", "")
+                u_extra = f'<span style="{GREEN}">Related to {html.escape(RELATED[k], quote=False)}</span>'
+            elif TBS in usdm and is_hardcoded(r["USDM JSONata path"]):
                 # no USDM source: show only the fixed value, not "<class>.to-be-specified"
                 hv, cond = hardcoded_value(r["USDM JSONata path"])
                 hv = html.escape(hv, quote=False)

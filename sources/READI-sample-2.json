@@ -189,7 +189,7 @@
         "title": "An Open-Label, Phase I/II Study to Evaluate the Safety, Pharmacokinetics and Preliminary Anti-Tumor Activity of Englumafusp Alfa (RO7227166, A CD19 Targeted 4-1BB Ligand) in Combination With Obinutuzumab and in Combination With Glofitamab Following a Pre-treatment Dose of Obinutuzumab Administered in Participants With Relapsed/Refractory B-Cell Non-Hodgkin's Lymphoma",
         "description": "This is a phase I/II, open-label, dose-escalation study designed to evaluate the safety, tolerability, and efficacy of englumafusp alfa (RO7227166) in participants with relapsed/refractory Non-Hodgkin's Lymphoma (r/r NHL). Englumafusp alfa will be administered by intravenous (IV) infusion in combination with obinutuzumab and in combination with glofitamab. A fixed dose of obinutuzumab (Gpt; pre-treatment) will be administered up to seven days prior to the first administration of englumafusp alfa and seven days prior to the first administration of glofitamab. This entry-into-human study is divided into a dose-escalation stage (Part I and Part II) and a dose expansion stage (Part III).",
         "meta": {
-          "lastUpdated": "2026-11-12T06:25:53Z",
+          "lastUpdated": "2026-12-07T13:25:19Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -270,17 +270,23 @@
           {
             "use": "official",
             "value": "NCT04077723",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
+            }
+          },
+          {
+            "use": "official",
+            "value": "2022-502616-37-00",
+            "system": "https://euclinicaltrials.eu/clinicalTrialId",
+            "assigner": {
+              "display": "CTIS"
             }
           },
           {
             "use": "official",
             "value": "BP41072",
+            "system": "http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number",
             "assigner": {
               "display": "Hoffmann-La Roche"
             }
@@ -397,6 +403,33 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2026-11-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "update-submission",
                       "display": "Update submission"
                     }
@@ -410,7 +443,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-26"
+                  "end": "2026-11-06"
                 }
               }
             ]
@@ -437,34 +470,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-27"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2026-08-30"
+                  "end": "2026-11-09"
                 }
               }
             ]
@@ -491,7 +497,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-03-31"
+                  "end": "2026-12-28"
                 }
               }
             ]
@@ -1465,7 +1471,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-30"
+                  "end": "2026-11-03"
                 }
               }
             ]
@@ -1520,7 +1526,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-03-31"
+                  "end": "2026-12-28"
                 }
               }
             ]
@@ -1548,7 +1554,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-03-31"
+                  "end": "2026-12-28"
                 }
               }
             ]
@@ -1602,7 +1608,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-27"
+                  "end": "2026-11-09"
                 }
               }
             ]
@@ -1683,7 +1689,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-26"
+                  "end": "2026-11-06"
                 }
               }
             ]
@@ -1793,9 +1799,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
             }
           ]
         },
@@ -1880,7 +1886,7 @@
         "characteristic": [
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History or status of a histologically-confirmed hematological malignancy that is expected to express CD19 and CD20; relapse after or failure to respond to at least one prior treatment regimen; no available treatment options that are expected to prolong survival (Part I and II); relapsed after or failed to respond to only one prior systemic treatment regimen (Part III"
@@ -1895,7 +1901,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Circulating lymphoma cells, defined by out of range (high) absolute lymphocyte count (ALC) or the presence of abnormal cells in the peripheral blood signifying circulating lymphoma cells (for some participants in Part III, ALC only"
@@ -1910,7 +1916,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Must have at least one measurable target lesion (>/= 1.5 cm) in its largest dimension by computed tomography scan"
@@ -1925,7 +1931,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Participants with acute bacterial, viral, or fungal infection at baseline, confirmed by a positive blood culture within 72 hours prior to obinutuzumab infusion or by clinical judgment in the absence of a positive blood culture"
@@ -1957,7 +1963,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Able and willing to provide a fresh biopsy from a safely accessible site, per Investigator's determination, providing the participant has more than one measurable target lesion"
@@ -1989,7 +1995,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Eastern Cooperative Oncology Group (ECOG) performance status of 0 or 1, or </= 2 for some participants in Part III"
@@ -2004,7 +2010,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Life expectancy of >/= 12 weeks"
@@ -2019,7 +2025,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Prior treatment with systemic immunotherapeutic agents, including, but not limited to, radio-immunoconjugates, antibody-drug conjugates, immune/cytokines or monoclonal antibodies within 4 weeks or five half-lives of the drug, whichever is shorter, before obinutuzumab infusion"
@@ -2034,7 +2040,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of treatment-emergent immune-related AEs associated with prior immunotherapeutic agents and auto-immune disease"
@@ -2049,7 +2055,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Adverse events from prior anti-cancer therapy must have resolved to Grade </= 1"
@@ -2064,7 +2070,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Treatment with standard radiotherapy, any chemotherapeutic agent, or treatment with any other investigational or approved anti-cancer agent within 4 weeks or 5 half-lives of the drug, whichever is shorter, prior to obinutuzumab infusion"
@@ -2079,7 +2085,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Adequate liver, hematological, and renal function"
@@ -2094,7 +2100,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Negative test results for acute or chronic hepatitis B virus infection"
@@ -2166,7 +2172,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Prior allogeneic stem cell transplant"
@@ -2181,7 +2187,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Negative test results for hepatitis C virus and HIV"
@@ -2196,7 +2202,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Autologous stem cell transplant within 100 days prior to obinutuzumab infusion"
@@ -2211,7 +2217,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "The contraception and abstinence requirements are intended to prevent exposure of an embryo to the study treatment. The reliability of sexual abstinence for male and/or female enrollment eligibility needs to be evaluated in relation to the duration of the clinical study and the preferred and usual lifestyle of the participant. Periodic abstinence (e.g., calendar, ovulation, symptothermal, or post-ovulation methods) and withdrawal are not acceptable methods of preventing drug exposure"
@@ -2226,7 +2232,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Female participants: A female participant is eligible to participate if she is not pregnant and not breastfeeding, and if at least one of the following applies: women of non-childbearing potential (WONCBP); women of child bearing potential (WOCBP) who agree to remain abstinent or use two highly effective contraceptive methods with a failure rate of <1% per year during the treatment period and for at least 18 months after obinutuzumab or 3.5 months after the last dose of englumafusp alfa, 2 months after last dose of glofitamab, or 3 months after the last dose of tocilizumab, whichever is longer. Examples of contraceptive methods with a failure rate of < 1% per year include bilateral tubal occlusion/ ligation, male sexual partner who is sterilized, established proper use of hormonal contraceptives that inhibit ovulation, hormone-releasing intrauterine devices and copper intrauterine devices. Hormonal contraceptive methods must be supplemented by a barrier method; have a negative pregnancy test (blood) within the 7 days prior to the first study treatment administration"
@@ -2241,7 +2247,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "History of severe allergic or anaphylactic reactions to monoclonal antibody therapy and confirmed progressive multifocal leukoencephalopathy"
@@ -2256,7 +2262,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Current or past history of central nervous system (CNS) lymphoma and CNS disease"
@@ -2271,7 +2277,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Male participants: During the treatment period and for at least 3 months after obinutuzumab, or 3.5 months after the last dose of englumafusp alfa, 2 months after the last dose of glofitamab, or 2 months after the last dose of tocilizumab whichever is longer, agreement to: Remain abstinent or use contraceptive measures such as a condom plus an additional contraceptive method that together result in a failure rate of < 1% per year, with a partner who is a women of childbearing potential. With pregnant female partner, remain abstinent or use contraceptive measures such as a condom to avoid exposing the embryo; refrain from donating sperm during this same period"
@@ -2286,7 +2292,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Evidence of significant, uncontrolled concomitant diseases that could affect compliance with the protocol or interpretation of results, including diabetes mellitus, history of relevant pulmonary disorders and known autoimmune diseases"
@@ -2301,7 +2307,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Major surgery or significant traumatic injury < 28 days prior to the Gpt infusion or anticipation of the need for major surgery during study treatment"
@@ -2316,7 +2322,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Participants with another invasive malignancy in the last 2 years"
@@ -2331,7 +2337,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Significant cardiovascular disease"
@@ -2346,7 +2352,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Administration of a live, attenuated vaccine within 4 weeks before Gpt infusion or anticipation that such a live attenuated vaccine will be required during the study"
@@ -2361,7 +2367,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Received systemic immunosuppressive medications (including but not limited to cyclophosphamide, azathioprine, methotrexate, thalidomide, and anti-tumor necrosis factor agents) within two weeks prior to Gpt, with the exception of corticosteroid treatment <=25 mg/day of prednisone or equivalent, however there must be documentation that the participant was on a stable dose of at least a 2-week duration prior to Gpt infusion. Inhaled and topical steroids are permitted"
@@ -3200,7 +3206,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "reactivation of a latent infection"
@@ -3358,7 +3364,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "intending to become pregnant during the study"
@@ -3862,7 +3868,6 @@
         },
         "address": {
           "city": "Ghent",
-          "state": "Oost-vlaanderen",
           "country": "Belgium",
           "postalCode": "9000"
         },
@@ -3931,7 +3936,6 @@
         },
         "address": {
           "city": "Beijing",
-          "state": "Beijing Municipality",
           "country": "China",
           "postalCode": "100142"
         },
@@ -3954,7 +3958,6 @@
         },
         "address": {
           "city": "Jinan",
-          "state": "SD",
           "country": "China",
           "postalCode": "250117"
         },
@@ -3977,7 +3980,6 @@
         },
         "address": {
           "city": "Shanghai",
-          "state": "Shanghai Municipality",
           "country": "China",
           "postalCode": "201315"
         },
@@ -4000,7 +4002,6 @@
         },
         "address": {
           "city": "Xiamen",
-          "state": "Fujian",
           "country": "China",
           "postalCode": "361003"
         },
@@ -4023,7 +4024,6 @@
         },
         "address": {
           "city": "Aarhus N",
-          "state": "Central Jutland",
           "country": "Denmark",
           "postalCode": "8200"
         },
@@ -4045,10 +4045,9 @@
           ]
         },
         "address": {
-          "city": "Glostrup",
-          "state": "Capital Region of Denmark",
+          "city": "København Ø",
           "country": "Denmark",
-          "postalCode": "2600"
+          "postalCode": "2100"
         },
         "position": {
           "latitude": 55.70968,
@@ -4069,7 +4068,6 @@
         },
         "address": {
           "city": "Odense C",
-          "state": "Region Syd",
           "country": "Denmark",
           "postalCode": "5000"
         },
@@ -4136,7 +4134,6 @@
         },
         "address": {
           "city": "Pierre-Bénite",
-          "state": "Rhone",
           "country": "France",
           "postalCode": "69495"
         },
@@ -4250,7 +4247,6 @@
         },
         "address": {
           "city": "Rozzano",
-          "state": "Lombardy",
           "country": "Italy",
           "postalCode": "20089"
         },
@@ -4317,7 +4313,6 @@
         },
         "address": {
           "city": "Busan",
-          "state": "Republic of Korea",
           "country": "South Korea",
           "postalCode": "49241"
         },
@@ -4340,7 +4335,6 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Korea",
           "country": "South Korea",
           "postalCode": "03080"
         },
@@ -4363,7 +4357,6 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Seoul",
           "country": "South Korea",
           "postalCode": "05505"
         },
@@ -4386,7 +4379,6 @@
         },
         "address": {
           "city": "Seoul",
-          "state": "Seoul",
           "country": "South Korea",
           "postalCode": "06351"
         },
@@ -4409,7 +4401,6 @@
         },
         "address": {
           "city": "Barcelona",
-          "state": "Barcelona [Barcelona]",
           "country": "Spain",
           "postalCode": "08035"
         },
@@ -4454,7 +4445,6 @@
         },
         "address": {
           "city": "Málaga",
-          "state": "Malaga",
           "country": "Spain",
           "postalCode": "29010"
         },
@@ -4499,7 +4489,6 @@
         },
         "address": {
           "city": "London",
-          "state": "England - UK",
           "country": "United Kingdom",
           "postalCode": "W1T 7HA"
         },
@@ -4511,7 +4500,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:25:53Z",
+    "lastUpdated": "2026-12-07T13:25:19Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

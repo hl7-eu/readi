@@ -599,7 +599,7 @@
         "title": "Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)",
         "description": "Before enrolling participants, each country was assigned to either cohort 1 (patients receiving only darbepoetin alfa) or cohort 2 (patients receiving any ESA). Cohort 2 was assigned only to those countries in which local regulations did not permit observational study participation by patients receiving a specific agent in a drug class.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:25:53Z",
+          "lastUpdated": "2026-12-07T13:25:19Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -734,155 +734,15 @@
                 "display": "Endometrial Neoplasms"
               }
             ]
-          },
-          {
-            "text": "Malignant neoplasm of urinary bladder",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "399326009",
-                "display": "Malignant neoplasm of urinary bladder"
-              }
-            ]
-          },
-          {
-            "text": "Carcinoma of breast",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "254838004",
-                "display": "Carcinoma of breast"
-              }
-            ]
-          },
-          {
-            "text": "Endometrial carcinoma",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "254878006",
-                "display": "Endometrial carcinoma"
-              }
-            ]
-          },
-          {
-            "text": "Anemia",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "271737000",
-                "display": "Anemia"
-              }
-            ]
-          },
-          {
-            "text": "Carcinoma of pancreas",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "372142002",
-                "display": "Carcinoma of pancreas"
-              }
-            ]
-          },
-          {
-            "text": "Carcinoma of stomach",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "372143007",
-                "display": "Carcinoma of stomach"
-              }
-            ]
-          },
-          {
-            "text": "Malignant tumor of kidney",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "363518003",
-                "display": "Malignant tumor of kidney"
-              }
-            ]
-          },
-          {
-            "text": "Carcinoma of esophagus",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "372138000",
-                "display": "Carcinoma of esophagus"
-              }
-            ]
-          },
-          {
-            "text": "Hematologic neoplasm",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "129154003",
-                "display": "Hematologic neoplasm"
-              }
-            ]
-          },
-          {
-            "text": "Malignant colorectal neoplasm",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "1286877004",
-                "display": "Malignant colorectal neoplasm"
-              }
-            ]
-          },
-          {
-            "text": "Malignant neoplasm of lung",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "363358000",
-                "display": "Malignant neoplasm of lung"
-              }
-            ]
-          },
-          {
-            "text": "Malignant neoplasm of ovary",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "363443007",
-                "display": "Malignant neoplasm of ovary"
-              }
-            ]
-          },
-          {
-            "text": "Malignant neoplasm of prostate",
-            "coding": [
-              {
-                "system": "http://snomed.info/sct",
-                "code": "399068003",
-                "display": "Malignant neoplasm of prostate"
-              }
-            ]
           }
         ],
         "identifier": [
           {
             "use": "official",
             "value": "NCT01444456",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "20101123",
-            "assigner": {
-              "display": "Amgen"
             }
           }
         ],
@@ -1010,7 +870,34 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2013-08-30"
+                  "end": "2013-08-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2017-02-03"
                 }
               }
             ]
@@ -1038,33 +925,6 @@
                 "url": "period",
                 "valuePeriod": {
                   "end": "2017-02-07"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2017-03-02"
                 }
               }
             ]
@@ -1134,7 +994,7 @@
               },
               {
                 "url": "value",
-                "valueString": "Electronic study of quality of life in people with symptoms from anemia caused by chemotherapy: an international study (eAQUA)"
+                "valueString": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
               }
             ]
           },
@@ -1155,7 +1015,7 @@
               },
               {
                 "url": "value",
-                "valueString": "Electronic study of quality of life in people with symptoms from anemia caused by chemotherapy: an international study (eAQUA)"
+                "valueString": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
               }
             ]
           },
@@ -1165,7 +1025,7 @@
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.descriptionSummary",
-            "valueMarkdown": "Before people joined the study, each country was placed into either cohort 1 or cohort 2. A cohort is a group in a study. Cohort 1 included patients receiving only darbepoetin alfa. Cohort 2 included patients receiving any erythropoiesis-stimulating agent (ESA), a medicine that helps the body make red blood cells. Cohort 2 was used only in countries where local rules did not allow people in an observational study to take part if they were receiving a specific medicine in that drug class"
+            "valueMarkdown": "This is a multicenter, international, prospective, observational study of patients who are receiving systemic chemotherapy for solid tumour cancers (breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric) and who are receiving darbepoetin alfa (Aranesp®) or other erythropoiesis-stimulating agent (ESA) to treat symptomatic anaemia.\n\nQuality of Life will be assessed electronically with the aim of estimating improvement in quality of life for those patients receiving darbepoetin alfa (Aranesp®) who also have an increase in haemoglobin (Hb) of ≥1 g/dL"
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
@@ -1439,7 +1299,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2017-03-02"
+                  "end": "2017-02-03"
                 }
               }
             ]
@@ -1467,7 +1327,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "start": "2011-10-30"
+                  "start": "2011-10-03"
                 }
               }
             ]
@@ -1494,7 +1354,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2013-08-30"
+                  "end": "2013-08-03"
                 }
               }
             ]
@@ -1793,12 +1653,10 @@
         "characteristic": [
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct01444456-exprespnode-1",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or ga..."
+            "valueCodeableConcept": {
+              "text": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
             },
             "extension": [
               {
@@ -1810,54 +1668,12 @@
           },
           {
             "code": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "71388002",
-                  "display": "Procedure (procedure)"
-                }
-              ]
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "coding": [
-                {
-                  "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                  "code": "3",
-                  "display": "Administration (Procedure)"
-                }
-              ]
+              "text": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
             },
             "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                "extension": [
-                  {
-                    "url": "contextCode",
-                    "valueCodeableConcept": {
-                      "coding": [
-                        {
-                          "system": "http://snomed.info/sct",
-                          "code": "709491003",
-                          "display": "Enrollment in clinical trial"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "url": "offsetRange",
-                    "valueRange": {
-                      "low": {
-                        "value": 0,
-                        "unit": "d"
-                      },
-                      "high": {
-                        "value": 0,
-                        "unit": "d"
-                      }
-                    }
-                  }
-                ]
-              },
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
@@ -1867,69 +1683,10 @@
           },
           {
             "code": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "71388002",
-                  "display": "Procedure (procedure)"
-                }
-              ]
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "367336001",
-                  "display": "Chemotherapy"
-                }
-              ]
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                "extension": [
-                  {
-                    "url": "contextCode",
-                    "valueCodeableConcept": {
-                      "coding": [
-                        {
-                          "system": "http://snomed.info/sct",
-                          "code": "709491003",
-                          "display": "Enrollment in clinical trial"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "url": "offsetRange",
-                    "valueRange": {
-                      "low": {
-                        "value": 0,
-                        "unit": "d"
-                      },
-                      "high": {
-                        "value": 0,
-                        "unit": "d"
-                      }
-                    }
-                  }
-                ]
-              },
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
-              }
-            ],
-            "exclude": false
-          },
-          {
-            "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct01444456-exprespnode-2",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per Eur..."
+              "text": "Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia"
             },
             "extension": [
               {
@@ -1941,12 +1698,10 @@
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct01444456-exprespnode-3",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
+            "valueCodeableConcept": {
+              "text": "Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
             },
             "extension": [
               {
@@ -1958,12 +1713,10 @@
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct01444456-exprespnode-4",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Known primary benign or malignant haematologic disorder which can cause anaemia"
+            "valueCodeableConcept": {
+              "text": "Known primary benign or malignant haematologic disorder which can cause anaemia"
             },
             "extension": [
               {
@@ -1975,54 +1728,12 @@
           },
           {
             "code": {
-              "coding": [
-                {
-                  "system": "http://hl7.org/fhir/fhir-types",
-                  "code": "Observation",
-                  "display": "Observation"
-                }
-              ]
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "coding": [
-                {
-                  "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                  "code": "Z88",
-                  "display": "Allergy status to drugs, medicaments and biological substances"
-                }
-              ]
+              "text": "Known hypersensitivity to ESAs"
             },
             "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                "extension": [
-                  {
-                    "url": "contextCode",
-                    "valueCodeableConcept": {
-                      "coding": [
-                        {
-                          "system": "http://snomed.info/sct",
-                          "code": "709491003",
-                          "display": "Enrollment in clinical trial"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "url": "offsetRange",
-                    "valueRange": {
-                      "low": {
-                        "value": 0,
-                        "unit": "d"
-                      },
-                      "high": {
-                        "value": 0,
-                        "unit": "d"
-                      }
-                    }
-                  }
-                ]
-              },
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known hypersensitivity to ESAs"
@@ -2031,1107 +1742,7 @@
             "exclude": true
           }
         ],
-        "active": true,
-        "contained": [
-          {
-            "resourceType": "Group",
-            "id": "nct01444456-exprespnode-1",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or ga...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "254838004",
-                      "display": "Carcinoma of breast"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C50.9",
-                      "display": "Malignant neoplasm of breast of unspecified site"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "1286877004",
-                      "display": "Malignant colorectal neoplasm"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C18.9",
-                      "display": "Malignant neoplasm of colon, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "363443007",
-                      "display": "Malignant neoplasm of ovary"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C56.9",
-                      "display": "Malignant neoplasm of unspecified ovary"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "399068003",
-                      "display": "Malignant neoplasm of prostate"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C61",
-                      "display": "Malignant neoplasm of prostate"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "363358000",
-                      "display": "Malignant neoplasm of lung"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C34",
-                      "display": "Malignant neoplasm of bronchus and lung"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "399326009",
-                      "display": "Malignant neoplasm of urinary bladder"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C67.9",
-                      "display": "Malignant neoplasm of bladder, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "254878006",
-                      "display": "Endometrial carcinoma"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C54.1",
-                      "display": "Malignant neoplasm of endometrium"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "363518003",
-                      "display": "Malignant tumor of kidney"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C64.9",
-                      "display": "Malignant neoplasm of unspecified kidney, except renal pelvis"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "372142002",
-                      "display": "Carcinoma of pancreas"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C25.9",
-                      "display": "Malignant neoplasm of pancreas, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "372138000",
-                      "display": "Carcinoma of esophagus"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C15.9",
-                      "display": "Malignant neoplasm of esophagus, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "372143007",
-                      "display": "Carcinoma of stomach"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "C16.9",
-                      "display": "Malignant neoplasm of stomach, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct01444456-exprespnode-2",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per Eur...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "306807008",
-                      "display": "Recommendation to start drug treatment"
-                    },
-                    {
-                      "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                      "code": "3E0",
-                      "display": "Administration, Physiological Systems and Anatomical Regions, Introduction"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Starting treatment"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "271737000",
-                      "display": "Anemia"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "D64.9",
-                      "display": "Anemia, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "symptomatic anaemia"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct01444456-exprespnode-3",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "1156741008",
-                      "display": "Therapy using erythropoietin receptor agonist"
-                    },
-                    {
-                      "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                      "code": "6",
-                      "display": "Extracorporeal or Systemic Therapies (Procedure)"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "ESA treatment"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "116863004",
-                      "display": "Transfusion of red blood cells"
-                    },
-                    {
-                      "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                      "code": "30233N",
-                      "display": "Administration @ Circulatory @ Transfusion @ Peripheral Vein @ Percutaneous @ Red Blood Cells"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Red Blood Cell (RBC) transfusion"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct01444456-exprespnode-4",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Known primary benign or malignant haematologic disorder which can cause anaemia",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Known primary benign or malignant haematologic disorder which can cause anaemia"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "129154003",
-                      "display": "Hematologic neoplasm"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "D75.9",
-                      "display": "Disease of blood and blood-forming organs, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Known primary benign or malignant haematologic disorder which can cause anaemia"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "271737000",
-                      "display": "Anemia"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "D64.9",
-                      "display": "Anemia, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Known primary benign or malignant haematologic disorder which can cause anaemia"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          }
-        ]
+        "active": true
       }
     },
     {
@@ -4975,8 +3586,8 @@
           "postalCode": "35128"
         },
         "position": {
-          "latitude": 44.38225,
-          "longitude": 11.14261
+          "latitude": 45.50094,
+          "longitude": 9.23458
         }
       }
     },
@@ -5752,7 +4363,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:25:53Z",
+    "lastUpdated": "2026-12-07T13:25:19Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

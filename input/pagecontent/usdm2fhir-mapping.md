@@ -2,7 +2,7 @@
 This mapping is a work in progress: it has not been validated yet and may change at any time.
 </div>
 
-<p>Cell colours: <span style="background-color: #ffff99; padding: 0 0.5em;">yellow</span> to be specified: no USDM source, no path in that FHIR version, or flagged by hand; <span style="background-color: #ffd8a8; padding: 0 0.5em;">orange</span> to be checked; <span style="background-color: #ffb3b3; padding: 0 0.5em;">red</span> known to be wrong; <span style="background-color: #e6f4e6; padding: 0 0.5em;">hardcoded value</span> the JSONata expression returns a fixed value.</p>
+<p>Cell colours: <span style="background-color: #ffff99; padding: 0 0.5em;">yellow</span> to be specified: no USDM source, no path in that FHIR version, or flagged by hand; <span style="background-color: #ffd8a8; padding: 0 0.5em;">orange</span> to be checked; <span style="background-color: #ffb3b3; padding: 0 0.5em;">red</span> known to be wrong; <span style="background-color: #e6f4e6; padding: 0 0.5em;">hardcoded value</span> the JSONata expression returns a fixed value, or the value is related to (derived from) the USDM data named in the cell.</p>
 
 ### Indication
 
@@ -32,8 +32,8 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tbody>
 <tr><td>Study Identifier</td><td>StudyIdentifier.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>value</td><td>Study Identifier FHIR type (ResearchStudy.identifier.type.text) has been removed from the mapping: Identifier.type is optional and USDM StudyIdentifier carries no type</td></tr>
 <tr><td>Study Identifier Organization</td><td>StudyIdentifier.<wbr/>scope</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>assigner.<wbr/>display</td><td></td></tr>
-<tr><td>Study Identifier system</td><td style="background-color: #ffff99;">StudyIdentifier.<wbr/>to-be-specified</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>system</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was 'NCT identifier system', fixed to http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov for NCT ids only): the system is now looked up from the label of the assigning organization (scopeId) in a table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks), plus a READI system for Roche protocol numbers; identifiers from other organizations get no system. USDM attribute not given in the CSVs (derived from StudyIdentifier.scopeId), so the USDM cell shows to-be-specified</td></tr>
-<tr><td>Identifier use</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>use</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was fixed 'official' on every identifier): 'official' is now set only on identifiers whose assigning organization is one of the known registries or Roche. Fixed value, but USDM class and attribute are not given in the CSVs, so the USDM cell shows to-be-specified</td></tr>
+<tr><td>Study Identifier system</td><td><span style="background-color: #e6f4e6;">Related to StudyIdentifier.scopeId: label of the assigning Organization, looked up in a table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks); Roche protocol numbers are Roche's own identifiers, with the system http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number</span></td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>system</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was 'NCT identifier system', fixed to http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov for NCT ids only): the system is now looked up from the label of the assigning organization (scopeId) in a table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks), plus a READI system for Roche protocol numbers; identifiers from other organizations get no system. USDM attribute not given in the CSVs (derived from StudyIdentifier.scopeId), so the USDM cell shows to-be-specified</td></tr>
+<tr><td>Identifier use</td><td><span style="background-color: #e6f4e6;">Related to StudyIdentifier.scopeId: "official" when the assigning Organization is a known </span></td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>use</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was fixed 'official' on every identifier): 'official' is now set only on identifiers whose assigning organization is one of the known registries or Roche. Fixed value, but USDM class and attribute are not given in the CSVs, so the USDM cell shows to-be-specified</td></tr>
 </tbody>
 </table>
 </div>
@@ -93,7 +93,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><td>age category 0-17 (Only based on population and year unit)</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
 <tr><td>age category 18-64 (Only based on population and year unit)</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
 <tr><td>age category 65 and older (Only based on population and year unit)</td><td>StudyDesignPopulation.<wbr/>plannedAge</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
-<tr><td>Planned enrollment number (first comparison group only — R6 replacement for recruitment.targetNumber)</td><td>StudyDesignPopulation.<wbr/>plannedEnrollmentNumber</td><td>ResearchStudy.<wbr/>arm.<wbr/>extension:targetNumber.<wbr/>valueUnsignedInt</td><td style="background-color: #ffd8a8;">ResearchStudy.<wbr/>comparisonGroup.<wbr/>extension:targetNumber.<wbr/>valueUnsignedInt</td><td>ResearchStudy.<wbr/>comparisonGroup.<wbr/>targetNumber</td><td style="background-color: #ffd8a8;">R4: READI local extension researchStudy-arm-targetNumber (ResearchStudyArmTargetNumber). R5: READI local extension to be specified. After the R6 publication the R6 element will be pre-adopted</td></tr>
+<tr><td>Planned enrollment number (first comparison group only — R6 replacement for recruitment.targetNumber)</td><td>StudyDesignPopulation.<wbr/>plannedEnrollmentNumber</td><td>ResearchStudy.<wbr/>arm.<wbr/>extension:targetNumber.<wbr/>valueUnsignedInt</td><td style="background-color: #ffd8a8;">Not available in R5</td><td>ResearchStudy.<wbr/>comparisonGroup.<wbr/>targetNumber</td><td style="background-color: #ffd8a8;">R4: READI local extension researchStudy-arm-targetNumber (ResearchStudyArmTargetNumber). R5: READI local extension to be specified. After the R6 publication the R6 element will be pre-adopted</td></tr>
 <tr><td>Planned enrollment number</td><td>StudyDesignPopulation.<wbr/>plannedEnrollmentNumber</td><td>ResearchStudy.<wbr/>extension</td><td colspan="2">ResearchStudy.<wbr/>recruitment.<wbr/>targetNumber</td><td></td></tr>
 <tr><td>combination method general</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"all-of"</code> — internal grouping key "eligibility-criteria", used only to link several rows to the same FHIR resource instance; it is not an FHIR value</span></td><td>Group.<wbr/>extension:combinationMethod</td><td colspan="2">Group.<wbr/>combinationMethod</td><td></td></tr>
 <tr><td>Study Population Source (population description free text)</td><td>StudyDesignPopulation.<wbr/>description</td><td colspan="3">ResearchStudy.<wbr/>classifier</td><td></td></tr>
@@ -154,7 +154,6 @@ This mapping is a work in progress: it has not been validated yet and may change
 </thead>
 <tbody>
 <tr><td>purpose Intent</td><td>InterventionalStudyDesign.<wbr/>intentTypes</td><td colspan="2">ResearchStudy.<wbr/>primaryPurposeType.<wbr/>coding</td><td>ResearchStudy.<wbr/>purposeType.<wbr/>coding</td><td></td></tr>
-<tr><td>purpose SubType</td><td>InterventionalStudyDesign.<wbr/>subTypes</td><td colspan="3">ResearchStudy.<wbr/>primaryPurposeType.<wbr/>coding</td><td></td></tr>
 <tr><td>purpose SubType</td><td>InterventionalStudyDesign.<wbr/>subTypes</td><td colspan="3">ResearchStudy.<wbr/>primaryPurposeType.<wbr/>coding</td><td></td></tr>
 </tbody>
 </table>
@@ -268,7 +267,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 </thead>
 <tbody>
 <tr><td>Eligibility criteria text</td><td>EligibilityCriterionItem.<wbr/>text</td><td>Group.<wbr/>characteristic.<wbr/>extension:description</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>description</td><td></td></tr>
-<tr><td>Eligibility criteria code</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"Defined by CodeableConcept"</code></span></td><td colspan="3">Group.<wbr/>characteristic.<wbr/>code.<wbr/>text</td><td>Not clear what it means: hardcoded value "Defined by CodeableConcept".</td></tr>
+<tr><td>Eligibility criteria code</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"Defined by value"</code></span></td><td colspan="3">Group.<wbr/>characteristic.<wbr/>code.<wbr/>text</td><td>Not clear what it means: hardcoded value "Defined by CodeableConcept".</td></tr>
 <tr><td>Eligibility criteria valueCodeableConcept text</td><td>EligibilityCriterionItem.<wbr/>text</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueCodeableConcept.<wbr/>text</td><td>Could not this be the Eligibility criteria text?</td></tr>
 </tbody>
 </table>
@@ -299,7 +298,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Group references</td><td style="background-color: #ffff99;">Extension.<wbr/>to-be-specified</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>reference</td><td></td></tr>
+<tr><td>Group references</td><td><span style="background-color: #e6f4e6;">Related to the ExpectedResponse and ExpResponseNode extensions linked to the EligibilityCriterion: reference to the contained Group of the root ExpResponseNode</span></td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>reference</td><td></td></tr>
 </tbody>
 </table>
 </div>
@@ -319,7 +318,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><td>Expected response value code - direct</td><td>ExpectedResponse.<wbr/>codes</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueCodeableConcept.<wbr/>coding</td><td></td></tr>
 <tr><td>expected response quantity - single response - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueQuantity</td><td></td></tr>
 <tr><td>Group timing range - direct</td><td>ExpectedResponse.<wbr/>atTiming</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>extension:relativeTime.<wbr/>extension:offsetRange.<wbr/>valueRange</td><td>Group.<wbr/>characteristic.<wbr/>relativeTime.<wbr/>offsetRange</td><td></td></tr>
-<tr><td>Group timing context - direct</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>extension:relativeTime.<wbr/>extension:contextCode.<wbr/>valueCodeableConcept.<wbr/>coding</td><td>Group.<wbr/>characteristic.<wbr/>relativeTime.<wbr/>contextCode.<wbr/>coding</td><td></td></tr>
+<tr><td>Group timing context - direct</td><td><span style="background-color: #e6f4e6;">Related to ExpectedResponse.atTiming of the EligibilityCriterion (when it has no ExpResponseNode): SNOMED 709491003 "Enrollment in clinical trial"</span></td><td colspan="2">Group.<wbr/>characteristic.<wbr/>extension:relativeTime.<wbr/>extension:contextCode.<wbr/>valueCodeableConcept.<wbr/>coding</td><td>Group.<wbr/>characteristic.<wbr/>relativeTime.<wbr/>contextCode.<wbr/>coding</td><td></td></tr>
 <tr><td>Group duration - direct</td><td>ExpectedResponse.<wbr/>durationUntilTiming</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>durationDuration</td><td></td></tr>
 <tr><td>expected response min value unit code (UCUM, from standardCodeAliases) - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueRange.<wbr/>low.<wbr/>code</td><td></td></tr>
 <tr><td>expected response min value unit standard code (NCI, moved to an extension by fhir_version.py) - direct</td><td>ExpectedResponse.<wbr/>value</td><td>Group.<wbr/>characteristic.<wbr/>valueRange.<wbr/>low.<wbr/>extension:quantity-translation.<wbr/>valueQuantity</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>valueRange.<wbr/>low.<wbr/>standardCode</td><td></td></tr>
@@ -329,7 +328,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><td>expected response max value is inclusive (flag, removed by fhir_version.py) - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueRange.<wbr/>high.<wbr/>isInclusive</td><td></td></tr>
 <tr><td>expected response unit code (UCUM, from standardCodeAliases) - direct</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueQuantity.<wbr/>code</td><td></td></tr>
 <tr><td>expected response unit standard code (NCI, moved to an extension by fhir_version.py) - direct</td><td>ExpectedResponse.<wbr/>value</td><td>Group.<wbr/>characteristic.<wbr/>valueQuantity.<wbr/>extension:quantity-translation.<wbr/>valueQuantity</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>valueQuantity.<wbr/>standardCode</td><td></td></tr>
-<tr><td>eligibility criteria - response combination method</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td>Group.<wbr/>extension:combinationMethod</td><td colspan="2">Group.<wbr/>combinationMethod</td><td></td></tr>
+<tr><td>eligibility criteria - response combination method</td><td><span style="background-color: #e6f4e6;">Related to ExpResponseNode.operator: AND gives all-of, OR gives any-of</span></td><td>Group.<wbr/>extension:combinationMethod</td><td colspan="2">Group.<wbr/>combinationMethod</td><td></td></tr>
 <tr><td>expected response label (set to "Node" for combinations)</td><td>ExpectedResponse.<wbr/>label</td><td>Group.<wbr/>extension:description</td><td colspan="2">Group.<wbr/>description</td><td></td></tr>
 <tr><td>expected response range</td><td>ExpectedResponse.<wbr/>value</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueRange</td><td></td></tr>
 <tr><td>expected response description - node</td><td>ExpectedResponse.<wbr/>description</td><td>Group.<wbr/>characteristic.<wbr/>extension:description</td><td colspan="2">Group.<wbr/>characteristic.<wbr/>description</td><td></td></tr>
@@ -362,7 +361,6 @@ This mapping is a work in progress: it has not been validated yet and may change
 </thead>
 <tbody>
 <tr><td>Loinc Code of assessment - direct</td><td>BiomedicalConcept.<wbr/>code</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>code.<wbr/>coding</td><td></td></tr>
-<tr><td>Loinc Code of assessment</td><td>BiomedicalConcept.<wbr/>code</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>code.<wbr/>coding</td><td style="background-color: #ffd8a8;">What is the difference with the previous row ?</td></tr>
 </tbody>
 </table>
 </div>
@@ -379,11 +377,11 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tbody>
 <tr><td>sub-node reference (nested Group) - via nodes</td><td>ExpResponseNode.<wbr/>childArray</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>reference</td><td></td></tr>
 <tr><td>sub-node reference type - via nodes</td><td>ExpResponseNode.<wbr/>childArray</td><td colspan="3">Group.<wbr/>characteristic.<wbr/>valueReference.<wbr/>type</td><td></td></tr>
-<tr><td>Evidence variable name</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>name</td><td></td></tr>
-<tr><td>Evidence variable status</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>status</td><td></td></tr>
-<tr><td>Evidence variable title</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>title</td><td></td></tr>
-<tr><td>Evidence variable description</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3">EvidenceVariable.<wbr/>description</td><td></td></tr>
-<tr><td>Evidence classifier (note that questionnaires should get another code / not taken care of yet)</td><td style="background-color: #ffff99;">to-be-specified.<wbr/>to-be-specified</td><td colspan="3" style="background-color: #ffb3b3;">EvidenceVariable.<wbr/>classifier</td><td style="background-color: #ffd8a8;">classifier is specified starting from R6. Extension to be defined</td></tr>
+<tr><td>Evidence variable name</td><td><span style="background-color: #e6f4e6;">Related to the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment): BiomedicalConcept.name</span></td><td colspan="3">EvidenceVariable.<wbr/>name</td><td></td></tr>
+<tr><td>Evidence variable status</td><td><span style="background-color: #e6f4e6;">Related to the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment): fixed value "active"</span></td><td colspan="3">EvidenceVariable.<wbr/>status</td><td></td></tr>
+<tr><td>Evidence variable title</td><td><span style="background-color: #e6f4e6;">Related to the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment): BiomedicalConcept.label</span></td><td colspan="3">EvidenceVariable.<wbr/>title</td><td></td></tr>
+<tr><td>Evidence variable description</td><td><span style="background-color: #e6f4e6;">Related to the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment): BiomedicalConcept.description</span></td><td colspan="3">EvidenceVariable.<wbr/>description</td><td></td></tr>
+<tr><td>Evidence classifier (note that questionnaires should get another code / not taken care of yet)</td><td><span style="background-color: #e6f4e6;">Related to the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment): fixed value "measurement"</span></td><td colspan="3" style="background-color: #ffb3b3;">EvidenceVariable.<wbr/>classifier</td><td style="background-color: #ffd8a8;">classifier is specified starting from R6. Extension to be defined</td></tr>
 </tbody>
 </table>
 </div>

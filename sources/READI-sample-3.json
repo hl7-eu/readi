@@ -39,7 +39,7 @@
         "title": "Impact of an Artificial Intelligence Platform on Inappropriate Medication Use in Older Adults",
         "description": "The French 2018-2022 National Health Strategy plan aims to reduce the proportion of potentially harmful medication use. One particular challenge is the phenomenon of polypharmacy and inappropriate medication use in elderly, which is associated to an increased risk of drug-drug interactions. Several scales and tools have been proposed to identify inappropriate drugs prescription in older adults. Among them, the STOPP / START criteria (Screening Tool of Older Persons' Prescriptions / Screening Tool to Alert to Right Treatment) are internationally recognized.\n\nThe Synapse platform offers a panel of functions that may help physicians to prescribe medications. For instance, the prescriber can interact with the Synapse platform by asking any type of question about a drug (dosage, contraindication, interaction ...) before prescription. It also allows them to take a picture of prescription. The software detects in less than 10 seconds criteria for inappropriate medication prescriptions and potential drug-drug interactions.\n\nMore precisely, the Synapse platform provides information on a particular drug or prescription analysis regarding:\n\n* Indications, contraindications, dosage and adverse effects of drugs.\n* STOPP criteria.\n* START criteria.\n* Associations at risk for drug-drug interactions.\n\nMultiple new health technologies are emerging, but few of them have demonstrated their scientific and medical added value using an evidence-based medicine approach.\n\nThis clinical trial aims to validate the clinical interest of the Synapse application in a geriatric environment.\n\nPrescriptions made by geriatricians participating in this study will be analyzed by two independent experts, including one pharmacist and one geriatrician.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:25:16Z",
+          "lastUpdated": "2026-12-07T13:24:36Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -48,19 +48,9 @@
           {
             "use": "official",
             "value": "NCT04710615",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "CHUBX 2019/33",
-            "assigner": {
-              "display": "University Hospital, Bordeaux"
             }
           }
         ],
@@ -188,7 +178,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2024-01-30"
+                  "end": "2024-01-03"
                 }
               }
             ]
@@ -676,7 +666,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2024-01-30"
+                  "end": "2024-01-03"
                 }
               }
             ]
@@ -997,9 +987,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "health-services-research",
-              "display": "Health Services Research"
+              "display": "Health Services Research Study"
             }
           ]
         },
@@ -1195,9 +1185,8 @@
         },
         "address": {
           "city": "Bordeaux",
-          "state": "Gironde",
           "country": "France",
-          "postalCode": "33600"
+          "postalCode": "33000"
         },
         "position": {
           "latitude": 44.84124,
@@ -1273,7 +1262,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:25:16Z",
+    "lastUpdated": "2026-12-07T13:24:36Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

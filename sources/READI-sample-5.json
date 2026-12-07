@@ -19,7 +19,7 @@
         "title": "Clinical Study on Healthy Volunteers for Validating the Stability of Different Diagnostic Biomarkers Studied at Firalis",
         "description": "Firalis SA and its affiliate Amoneta Diagnostics SAS are developing novel in-vitro diagnostic (IVD) tests for diverse diagnostic applications for major human diseases, including cardiovascular, and neurodegenerative disorders. These tests measure in blood and other peripheral body fluids; long non-coding RNAs (lncRNAs), small non-coding RNAs (sncRNAs), messenger RNAs (mRNAs), circulating proteins, lipids and metabolites. In addition, since 2020, Firalis is producing the salivary test EasyCOV for detection of Covid-19 positivity in both symptomatic and asymptomatic subjects. Firalis group is the sponsor of a pipeline of various clinical studies conducted in diverse National and European clinical sites of excellence, enrolling patients affected by the targeted diseases studied such as acute myocardial injury, Alzheimer disease for the proof of performance phase of the biomarkers and IVD test candidates. The present specific study aims to collect biological samples to complete the analytical validation of its diverse IVD tools namely the evaluation of the stability of the biomarkers and the effect of age, gender, nutrition and inter-period on the expression level of the studied biomarkers.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:54:48Z",
+          "lastUpdated": "2026-12-07T13:24:40Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -28,19 +28,9 @@
           {
             "use": "official",
             "value": "NCT05160337",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "2021-A00405-36",
-            "assigner": {
-              "display": "Firalis SA"
             }
           }
         ],
@@ -155,6 +145,33 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2026-06-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "update-submission",
                       "display": "Update submission"
                     }
@@ -209,33 +226,6 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2026-06-30"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "primary-outcome-data-collection",
                       "display": "Primary outcome data collection"
                     }
@@ -249,7 +239,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-30"
+                  "end": "2026-08-03"
                 }
               }
             ]
@@ -702,7 +692,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-06-30"
+                  "end": "2026-06-03"
                 }
               }
             ]
@@ -757,7 +747,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-30"
+                  "end": "2026-08-03"
                 }
               }
             ]
@@ -785,7 +775,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-04-30"
+                  "end": "2027-04-03"
                 }
               }
             ]
@@ -1397,7 +1387,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:54:48Z",
+    "lastUpdated": "2026-12-07T13:24:40Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

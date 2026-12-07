@@ -124,89 +124,109 @@
         "title": "Phase 1/2 Dose Determination and Dose Expansion Study of Cobolimab in Combination with Dostarlimab in Pediatric and Young Adult Participants with Newly Diagnosed and Relapsed/Refractory Tumors (POPSTAR)",
         "description": "The goal of this interventional study is to determine the strength of cobolimab and dostarlimab that is most tolerated in children and young adults who have advanced solid tumors. This study also aims: (a) to check if it is safe to use cobolimab and dostarlimab combination in children and young adults, (b) to see how to manage the side effects that may occur, and (c) the effect of this treatment in participants",
         "meta": {
-          "lastUpdated": "2026-11-12T06:55:18Z",
+          "lastUpdated": "2026-12-07T13:25:17Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
         },
         "condition": [
           {
-            "text": "Metastatic malignant neoplasm to leptomeninges",
+            "text": "Diffuse Intrinsic Pontine Glioma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "1155991005",
-                "display": "Metastatic malignant neoplasm to leptomeninges"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D000080443",
+                "display": "Diffuse Intrinsic Pontine Glioma"
               }
             ]
           },
           {
-            "text": "Sepsis",
+            "text": "Fibrolamellar hepatocellular carcinoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "91302008",
-                "display": "Sepsis"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "C537258",
+                "display": "Fibrolamellar hepatocellular carcinoma"
               }
             ]
           },
           {
-            "text": "Bundle branch block",
+            "text": "Ependymoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "6374002",
-                "display": "Bundle branch block"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D004806",
+                "display": "Ependymoma"
               }
             ]
           },
           {
-            "text": "Immunodeficiency disorder",
+            "text": "Glioblastoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "234532001",
-                "display": "Immunodeficiency disorder"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D005909",
+                "display": "Glioblastoma"
               }
             ]
           },
           {
-            "text": "Tumor progression",
+            "text": "Melanoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "419835002",
-                "display": "Tumor progression"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D008545",
+                "display": "Melanoma"
               }
             ]
           },
           {
-            "text": "Congenital immunodeficiency disease",
+            "text": "Hodgkin Disease",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "36138009",
-                "display": "Congenital immunodeficiency disease"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D006689",
+                "display": "Hodgkin Disease"
               }
             ]
           },
           {
-            "text": "Human immunodeficiency virus infection",
+            "text": "Rhabdomyosarcoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "86406008",
-                "display": "Human immunodeficiency virus infection"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D012208",
+                "display": "Rhabdomyosarcoma"
               }
             ]
           },
           {
-            "text": "Central nervous system complication",
+            "text": "Osteosarcoma",
             "coding": [
               {
-                "system": "http://snomed.info/sct",
-                "code": "87536007",
-                "display": "Central nervous system complication"
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D012516",
+                "display": "Osteosarcoma"
+              }
+            ]
+          },
+          {
+            "text": "Hepatoblastoma",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D018197",
+                "display": "Hepatoblastoma"
+              }
+            ]
+          },
+          {
+            "text": "Carcinoma, Hepatocellular",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D006528",
+                "display": "Carcinoma, Hepatocellular"
               }
             ]
           }
@@ -215,39 +235,17 @@
           {
             "use": "official",
             "value": "2024-511350-41-00",
+            "system": "https://euclinicaltrials.eu/clinicalTrialId",
             "assigner": {
               "display": "CTIS"
-            },
-            "type": {
-              "text": "study identifier"
             }
           },
           {
             "use": "official",
             "value": "NCT06521567",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "2024-511350-41-00",
-            "assigner": {
-              "display": "EU CT Number"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "219451",
-            "assigner": {
-              "display": "Glaxosmithkline Research & Development Limited"
             }
           }
         ],
@@ -266,7 +264,7 @@
                   "unit": "Year"
                 },
                 "high": {
-                  "value": 64,
+                  "value": 21,
                   "unit": "Year"
                 }
               }
@@ -281,8 +279,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission-qc",
-                      "display": "Registration submission Quality Check"
+                      "code": "registration-submission",
+                      "display": "Registration submission"
                     }
                   ]
                 }
@@ -308,8 +306,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission",
-                      "display": "Registration submission"
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
                     }
                   ]
                 }
@@ -349,6 +347,33 @@
                 "url": "period",
                 "valuePeriod": {
                   "end": "2024-07-26"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2025-11-03"
                 }
               }
             ]
@@ -403,33 +428,6 @@
                 "url": "period",
                 "valuePeriod": {
                   "end": "2025-11-12"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2025-11-30"
                 }
               }
             ]
@@ -673,7 +671,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A phase 1/2 study to find the best dose of cobolimab with dostarlimab in children and young adults with newly diagnosed or returning hard-to-treat tumors (POPSTAR)"
+                "valueString": "Phase 1/2 Study of Cobolimab plus Dostarlimab in Pediatric and Young Adult Participants with Newly Diagnosed and Relapsed/Refractory Tumors"
               }
             ]
           },
@@ -694,7 +692,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A phase 1/2 study to find the best dose of cobolimab with dostarlimab in children and young adults with newly diagnosed or returning hard-to-treat tumors (POPSTAR)"
+                "valueString": "Phase 1/2 Study of Cobolimab plus Dostarlimab in Pediatric and Young Adult Participants with Newly Diagnosed and Relapsed/Refractory Tumors"
               }
             ]
           },
@@ -725,7 +723,7 @@
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.descriptionSummary",
-            "valueMarkdown": "This study tests cobolimab and dostarlimab in children and young adults with advanced solid tumors, which are solid cancers that have spread or are hard to treat. The study aims to find the dose strength that people can tolerate best. It also checks whether it is safe to use cobolimab and dostarlimab together, how to manage possible side effects, and what effect this treatment has in the people in the study"
+            "valueMarkdown": "The goal of this interventional study is to determine the strength of cobolimab and dostarlimab that is most tolerated in children and young adults who have advanced solid tumors. This study also aims: (a) to check if it is safe to use cobolimab and dostarlimab combination in children and young adults, (b) to see how to manage the side effects that may occur, and (c) the effect of this treatment in participants"
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
@@ -813,7 +811,7 @@
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.classifier",
             "valueCodeableConcept": {
-              "text": "Maximum Age: 64 Years"
+              "text": "Maximum Age: 21 Years"
             }
           },
           {
@@ -899,7 +897,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f399ce-c88f-11f1-9609-025cceb6f5ab"
+                "valueString": "Endpoint_679d3d5e-eef5-11f1-bb85-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -924,7 +922,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3b01c-c88f-11f1-8807-025cceb6f5ab"
+                "valueString": "Endpoint_679d4344-eef5-11f1-ade4-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -949,7 +947,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3b4e0-c88f-11f1-8578-025cceb6f5ab"
+                "valueString": "Endpoint_679d47cc-eef5-11f1-84d5-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -974,7 +972,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3babc-c88f-11f1-b6bc-025cceb6f5ab"
+                "valueString": "Endpoint_679d4c4a-eef5-11f1-9db1-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -999,7 +997,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3bf26-c88f-11f1-8173-025cceb6f5ab"
+                "valueString": "Endpoint_679d50c8-eef5-11f1-b56f-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1024,7 +1022,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3c372-c88f-11f1-ac20-025cceb6f5ab"
+                "valueString": "Endpoint_679d5550-eef5-11f1-be7f-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1049,7 +1047,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3c7c8-c88f-11f1-aba0-025cceb6f5ab"
+                "valueString": "Endpoint_679d59c4-eef5-11f1-9356-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1074,7 +1072,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3cd36-c88f-11f1-b473-025cceb6f5ab"
+                "valueString": "Endpoint_679d5e9c-eef5-11f1-b85e-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1099,7 +1097,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_62f3dbbe-c88f-11f1-8060-025cceb6f5ab"
+                "valueString": "Endpoint_679d6392-eef5-11f1-9529-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1169,7 +1167,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2025-11-30"
+                  "end": "2025-11-03"
                 }
               }
             ]
@@ -1197,8 +1195,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "start": "2024-10-21",
-                  "end": "2026-05-20"
+                  "start": "2025-03-06"
                 }
               }
             ]
@@ -1248,12 +1245,12 @@
               },
               {
                 "url": "actual",
-                "valueBoolean": false
+                "valueBoolean": true
               },
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2030-11-01"
+                  "end": "2026-10-13"
                 }
               }
             ]
@@ -2066,11 +2063,11 @@
           "coding": [
             {
               "system": "http://terminology.hl7.org/CodeSystem/research-study-phase",
-              "code": "phase-2",
-              "display": "Phase 2"
+              "code": "phase-1",
+              "display": "Phase 1"
             }
           ],
-          "text": "Phase 2"
+          "text": "Phase 1"
         },
         "objective": [
           {
@@ -2413,9 +2410,24 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacodynamic",
+              "display": "Pharmacodynamic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacokinetic",
+              "display": "Pharmacokinetic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "safety",
+              "display": "Safety Study"
             }
           ]
         },
@@ -2428,14 +2440,27 @@
         ],
         "arm": [
           {
-            "name": "Default arm",
+            "name": "Part 1- Dose determination",
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT06521567-comparison-group-0",
                   "type": "Group",
-                  "display": "Default arm"
+                  "display": "Part 1- Dose determination"
+                }
+              }
+            ]
+          },
+          {
+            "name": "Part 2- Dose expansion",
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "valueReference": {
+                  "reference": "Group/NCT06521567-comparison-group-1",
+                  "type": "Group",
+                  "display": "Part 2- Dose expansion"
                 }
               }
             ]
@@ -2471,338 +2496,322 @@
         "characteristic": [
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participants must meet the following age criteria at the time of signing the ICF: • Part 1: Cohort 1a: 12 years to <18 years; Cohort 1b: 6 years to <12 years; Cohort 1c: 2 to <6 years; Cohort 1d: 0 to <2 years.  • Part 2: Cohort A: 6 to <21 years; Cohort B: 6 to <21 years; Cohort C: Age to be decided"
+              "text": "Participants must meet the following age criteria at the time of signing the ICF: • Part 1: Cohort 1a: 12 years to <18 years; Cohort 1b: 6 years to <12 years; Cohort 1c: 2 to <6 years; Cohort 1d: 0 to <2 years.  • Part 2: Cohort A: 6 to <21 years; Cohort B: 6 to <21 years; Cohort C: Age to be decided."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participants must meet the following age criteria at the time of signing the ICF: • Part 1: Cohort 1a: 12 years to <18 years; Cohort 1b: 6 years to <12 years; Cohort 1c: 2 to <6 years; Cohort 1d: 0 to <2 years.  • Part 2: Cohort A: 6 to <21 years; Cohort B: 6 to <21 years; Cohort C: Age to be decided"
+                "valueMarkdown": "Participants must meet the following age criteria at the time of signing the ICF: • Part 1: Cohort 1a: 12 years to <18 years; Cohort 1b: 6 years to <12 years; Cohort 1c: 2 to <6 years; Cohort 1d: 0 to <2 years.  • Part 2: Cohort A: 6 to <21 years; Cohort B: 6 to <21 years; Cohort C: Age to be decided."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Type of participants and disease characteristics:  • Part 1: Participants with advanced or metastatic solid tumors who have had disease progression after treatment with available therapies that are known to confer clinical benefit and who have limited available treatment options  as determined by the investigator. Additionally, exposure to prior immunotherapy or experimental therapies is acceptable: Melanoma; Hodgkin Lymphoma; High and Low Grade Glioma: including GBM, DIPG, and ependymoma; Osteosarcoma; Hepatic tumors (including Hepatoblastoma, HCC, and Fibrolamellar carcinoma); Rhabdomyosarcoma.  • Part 2:  Cohort A: Melanoma patients who have not received prior systemic therapy:  − Participants with BRAF mutations who are eligible for a BRAF-targeted therapy are eligible if they qualify for immunotherapy.  − Participants with locally treated and controlled metastatic CNS lesions without leptomeningeal spread are eligible. Cohort B: Hodgkin lymphoma - Relapsed/refractory Hodgkin lymphoma that has failed at least 2 prior lines of systemic therapy). Cohort C: Indication/s to be decided based on Part 1 results"
+              "text": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Type of participants and disease characteristics:  • Part 1: Participants with advanced or metastatic solid tumors who have had disease progression after treatment with available therapies that are known to confer clinical benefit and who have limited available treatment options  as determined by the investigator. Additionally, exposure to prior immunotherapy or experimental therapies is acceptable: Melanoma; Hodgkin Lymphoma; High and Low Grade Glioma: including GBM, DIPG, and ependymoma; Osteosarcoma; Hepatic tumors (including Hepatoblastoma, HCC, and Fibrolamellar carcinoma); Rhabdomyosarcoma.  • Part 2:  Cohort A: Melanoma patients who have not received prior systemic therapy:  − Participants with BRAF mutations who are eligible for a BRAF-targeted therapy are eligible if they qualify for immunotherapy.  − Participants with locally treated and controlled metastatic CNS lesions without leptomeningeal spread are eligible. Cohort B: Hodgkin lymphoma - Relapsed/refractory Hodgkin lymphoma that has failed at least 2 prior lines of systemic therapy). Cohort C: Indication/s to be decided based on Part 1 results"
+                "valueMarkdown": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Type of participants and disease characteristics:  • Part 1: Participants with advanced or metastatic solid tumors who have had disease progression after treatment with available therapies that are known to confer clinical benefit and who have limited available treatment options  as determined by the investigator. Additionally, exposure to prior immunotherapy or experimental therapies is acceptable: Melanoma; Hodgkin Lymphoma; High and Low Grade Glioma: including GBM, DIPG, and ependymoma; Osteosarcoma; Hepatic tumors (including Hepatoblastoma, HCC, and Fibrolamellar carcinoma); Rhabdomyosarcoma.  • Part 2:  Cohort A: Melanoma patients who have not received prior systemic therapy:  − Participants with BRAF mutations who are eligible for a BRAF-targeted therapy are eligible if they qualify for immunotherapy.  − Participants with locally treated and controlled metastatic CNS lesions without leptomeningeal spread are eligible. Cohort B: Hodgkin lymphoma - Relapsed/refractory Hodgkin lymphoma that has failed at least 2 prior lines of systemic therapy). Cohort C: Indication/s to be decided based on Part 1 results."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Type of participants and disease characteristics:  • Part 1: Participants with advanced or metastatic solid tumors who have had disease progression after treatment with available therapies that are known to confer clinical benefit and who have limited available treatment options  as determined by the investigator. Additionally, exposure to prior immunotherapy or experimental therapies is acceptable: Melanoma; Hodgkin Lymphoma; High and Low Grade Glioma: including GBM, DIPG, and ependymoma; Osteosarcoma; Hepatic tumors (including Hepatoblastoma, HCC, and Fibrolamellar carcinoma); Rhabdomyosarcoma.  • Part 2:  Cohort A: Melanoma patients who have not received prior systemic therapy:  − Participants with BRAF mutations who are eligible for a BRAF-targeted therapy are eligible if they qualify for immunotherapy.  − Participants with locally treated and controlled metastatic CNS lesions without leptomeningeal spread are eligible. Cohort B: Hodgkin lymphoma - Relapsed/refractory Hodgkin lymphoma that has failed at least 2 prior lines of systemic therapy). Cohort C: Indication/s to be decided based on Part 1 results."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-1",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local ..."
+            "valueCodeableConcept": {
+              "text": "Participant has clinically significant cardiovascular disease (e.g., significant cardiac conduction abnormalities, uncontrolled hypertension, cardiac arrhythmia, Grade 2 or greater congestive heart failure according to New York Heart Association if a young adult or adolescent or the modified Ross Heart Failure Classification in infants and children, serious cardiac arrhythmia requiring medication, and history of cerebrovascular accident) within 6 months of enrolment."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local site Investigator/radiology assessment. Target lesions situated in a previously irradiated area are considered measurable if disease progression has been demonstrated in such lesions and if there are other target lesions. If there is only 1 target lesion that was previously irradiated, the participant is not eligible. Eligible HL participants must have at least one FDG-avid lesion, preferably with higher intensity than normal liver"
+                "valueMarkdown": "Participant has clinically significant cardiovascular disease (e.g., significant cardiac conduction abnormalities, uncontrolled hypertension, cardiac arrhythmia, Grade 2 or greater congestive heart failure according to New York Heart Association if a young adult or adolescent or the modified Ross Heart Failure Classification in infants and children, serious cardiac arrhythmia requiring medication, and history of cerebrovascular accident) within 6 months of enrolment."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local site Investigator/radiology assessment. Target lesions situated in a previously irradiated area are considered measurable if disease progression has been demonstrated in such lesions and if there are other target lesions. If there is only 1 target lesion that was previously irradiated, the participant is not eligible. Eligible HL participants must have at least one FDG-avid lesion, preferably with higher intensity than normal liver."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local site Investigator/radiology assessment. Target lesions situated in a previously irradiated area are considered measurable if disease progression has been demonstrated in such lesions and if there are other target lesions. If there is only 1 target lesion that was previously irradiated, the participant is not eligible. Eligible HL participants must have at least one FDG-avid lesion, preferably with higher intensity than normal liver."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-2",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on t..."
+            "valueCodeableConcept": {
+              "text": "Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on the Lansky scale for participants ≤16 years of age."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on the Lansky scale for participants ≤16 years of age"
+                "valueMarkdown": "Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on the Lansky scale for participants ≤16 years of age."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Adequate organ function as demonstrated by a complete blood count at screening obtained without transfusion (platelets or RBC) or receipt of CSF, G-CSF, GMCSF or rEPO within 2 weeks prior to screening labs, with the following results: • ANC ≥1,000/μL;  • platelets ≥75,000/μL; • hemoglobin ≥9 g/dL or ≥5.6 mmol/L; • glomerular filtration rate ≥50 mL/min; • AST <2.5 × ULN; • ALT <2.5 × ULN; • bilirubin ≤1.5 × ULN; • international normalized ratio or PT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants; • activated PTT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants"
+              "text": "Participant has chronic respiratory disease that requires continuous oxygen, or significant history of renal, neurologic, psychiatric, endocrinologic, metabolic, immunologic, hepatic, cardiovascular disease, or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Adequate organ function as demonstrated by a complete blood count at screening obtained without transfusion (platelets or RBC) or receipt of CSF, G-CSF, GMCSF or rEPO within 2 weeks prior to screening labs, with the following results: • ANC ≥1,000/μL;  • platelets ≥75,000/μL; • hemoglobin ≥9 g/dL or ≥5.6 mmol/L; • glomerular filtration rate ≥50 mL/min; • AST <2.5 × ULN; • ALT <2.5 × ULN; • bilirubin ≤1.5 × ULN; • international normalized ratio or PT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants; • activated PTT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants"
+                "valueMarkdown": "Participant has chronic respiratory disease that requires continuous oxygen, or significant history of renal, neurologic, psychiatric, endocrinologic, metabolic, immunologic, hepatic, cardiovascular disease, or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (viral, bacterial, or fungal)."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (viral, bacterial, or fungal)."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Adequate organ function as demonstrated by a complete blood count at screening obtained without transfusion (platelets or RBC) or receipt of CSF, G-CSF, GMCSF or rEPO within 2 weeks prior to screening labs, with the following results: • ANC ≥1,000/μL;  • platelets ≥75,000/μL; • hemoglobin ≥9 g/dL or ≥5.6 mmol/L; • glomerular filtration rate ≥50 mL/min; • AST <2.5 × ULN; • ALT <2.5 × ULN; • bilirubin ≤1.5 × ULN; • international normalized ratio or PT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants; • activated PTT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Adequate organ function as demonstrated by a complete blood count at screening obtained without transfusion (platelets or RBC) or receipt of CSF, G-CSF, GMCSF or rEPO within 2 weeks prior to screening labs, with the following results: • ANC ≥1,000/μL;  • platelets ≥75,000/μL; • hemoglobin ≥9 g/dL or ≥5.6 mmol/L; • glomerular filtration rate ≥50 mL/min; • AST <2.5 × ULN; • ALT <2.5 × ULN; • bilirubin ≤1.5 × ULN; • international normalized ratio or PT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants; • activated PTT ≤1.5×ULN unless the participant is receiving anticoagulant therapy as long as PT or PTT is within therapeutic range of intended use of anticoagulants."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Adolescent participants who have entered puberty must consent (be willing) to use of contraceptive measures, or refrain from sexual intercourse, if in line with their usual practice, as well as sperm/egg donation for the duration of treatment as described below:  Contraceptive use by male and female participants should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. A female participant is eligible to participate if she is not pregnant or breastfeeding, and one of the following conditions applies: Is a woman of non-childbearing potential (WONCBP) OR is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of <1% per year), during the study intervention period and for at least 150 days after the last dose of study intervention. A WOCBP must a negative highly sensitive pregnancy test (urine or serum as required by local regulations) within 24 hours before the first dose of study intervention. If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required"
+              "text": "Participant has a history of other malignancies prior to study entry, except for:  Adequately treated in situ carcinoma of the cervix uteri or carcinoma in situ of breast; Basal cell carcinoma of the skin or localized squamous cell carcinoma of the skin; Previous malignancy confined and surgically resected (or treated with other modalities) with curative intent and with no evidence of disease recurrence for 2 years since the initiation of that therapy."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Adolescent participants who have entered puberty must consent (be willing) to use of contraceptive measures, or refrain from sexual intercourse, if in line with their usual practice, as well as sperm/egg donation for the duration of treatment as described below:  Contraceptive use by male and female participants should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. A female participant is eligible to participate if she is not pregnant or breastfeeding, and one of the following conditions applies: Is a woman of non-childbearing potential (WONCBP) OR is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of <1% per year), during the study intervention period and for at least 150 days after the last dose of study intervention. A WOCBP must a negative highly sensitive pregnancy test (urine or serum as required by local regulations) within 24 hours before the first dose of study intervention. If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required"
+                "valueMarkdown": "Participant has a history of other malignancies prior to study entry, except for:  Adequately treated in situ carcinoma of the cervix uteri or carcinoma in situ of breast; Basal cell carcinoma of the skin or localized squamous cell carcinoma of the skin; Previous malignancy confined and surgically resected (or treated with other modalities) with curative intent and with no evidence of disease recurrence for 2 years since the initiation of that therapy."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Adolescent participants who have entered puberty must consent (be willing) to use of contraceptive measures, or refrain from sexual intercourse, if in line with their usual practice, as well as sperm/egg donation for the duration of treatment as described below:  Contraceptive use by male and female participants should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. A female participant is eligible to participate if she is not pregnant or breastfeeding, and one of the following conditions applies: Is a woman of non-childbearing potential (WONCBP) OR is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of <1% per year), during the study intervention period and for at least 150 days after the last dose of study intervention. A WOCBP must a negative highly sensitive pregnancy test (urine or serum as required by local regulations) within 24 hours before the first dose of study intervention. If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Adolescent participants who have entered puberty must consent (be willing) to use of contraceptive measures, or refrain from sexual intercourse, if in line with their usual practice, as well as sperm/egg donation for the duration of treatment as described below:  Contraceptive use by male and female participants should be consistent with local regulations regarding the methods of contraception for those participating in clinical studies. A female participant is eligible to participate if she is not pregnant or breastfeeding, and one of the following conditions applies: Is a woman of non-childbearing potential (WONCBP) OR is a WOCBP and using a contraceptive method that is highly effective (with a failure rate of <1% per year), during the study intervention period and for at least 150 days after the last dose of study intervention. A WOCBP must a negative highly sensitive pregnancy test (urine or serum as required by local regulations) within 24 hours before the first dose of study intervention. If a urine test cannot be confirmed as negative (e.g., an ambiguous result), a serum pregnancy test is required."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-6",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s..."
+            "valueCodeableConcept": {
+              "text": "Has known sensitivity to study intervention components or excipients or other allergy that, in the opinion of the investigator or medical monitor, contraindicates participation in the study."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
+                "valueMarkdown": "Has known sensitivity to study intervention components or excipients or other allergy that, in the opinion of the investigator or medical monitor, contraindicates participation in the study."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed."
               }
             ],
             "exclude": false
           },
           {
             "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-8",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/o..."
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-10",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec..."
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has clinically significant cardiovascular disease (e.g., significant cardiac conduction abnormalities, uncontrolled hypertension, cardiac arrhythmia, Grade 2 or greater congestive heart failure according to New York Heart Association if a young adult or adolescent or the modified Ross Heart Failure Classification in infants and children, serious cardiac arrhythmia requiring medication, and history of cerebrovascular accident) within 6 months of enrolment"
+              "text": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has clinically significant cardiovascular disease (e.g., significant cardiac conduction abnormalities, uncontrolled hypertension, cardiac arrhythmia, Grade 2 or greater congestive heart failure according to New York Heart Association if a young adult or adolescent or the modified Ross Heart Failure Classification in infants and children, serious cardiac arrhythmia requiring medication, and history of cerebrovascular accident) within 6 months of enrolment"
+                "valueMarkdown": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has chronic respiratory disease that requires continuous oxygen, or significant history of renal, neurologic, psychiatric, endocrinologic, metabolic, immunologic, hepatic, cardiovascular disease, or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study"
+              "text": "Participants who have received plasma exchange within 7 days before the first dose of study intervention."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has chronic respiratory disease that requires continuous oxygen, or significant history of renal, neurologic, psychiatric, endocrinologic, metabolic, immunologic, hepatic, cardiovascular disease, or any other medical condition that in the opinion of the investigator would adversely affect his/her participating in this study"
+                "valueMarkdown": "Participants who have received plasma exchange within 7 days before the first dose of study intervention."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-11",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (vira..."
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (viral, bacterial, or fungal)"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has a history of other malignancies prior to study entry, except for:  Adequately treated in situ carcinoma of the cervix uteri or carcinoma in situ of breast; Basal cell carcinoma of the skin or localized squamous cell carcinoma of the skin; Previous malignancy confined and surgically resected (or treated with other modalities) with curative intent and with no evidence of disease recurrence for 2 years since the initiation of that therapy"
+              "text": "Has current active pneumonitis or any history of pneumonitis requiring steroids or immunomodulatory treatment within 90 days of planned enrollment or any history of drug-induced pneumonitis."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has a history of other malignancies prior to study entry, except for:  Adequately treated in situ carcinoma of the cervix uteri or carcinoma in situ of breast; Basal cell carcinoma of the skin or localized squamous cell carcinoma of the skin; Previous malignancy confined and surgically resected (or treated with other modalities) with curative intent and with no evidence of disease recurrence for 2 years since the initiation of that therapy"
+                "valueMarkdown": "Has current active pneumonitis or any history of pneumonitis requiring steroids or immunomodulatory treatment within 90 days of planned enrollment or any history of drug-induced pneumonitis."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Has known sensitivity to study intervention components or excipients or other allergy that, in the opinion of the investigator or medical monitor, contraindicates participation in the study"
+              "text": "Has a history of autoimmune disease that has required systemic treatments in the 2 years prior to screening. Participants with prior history of autoimmune disease must be discussed with the medical monitor. Replacement therapy is not considered a form of systemic therapy (e.g., thyroid hormone for autoimmune thyroiditis or insulin is not exclusionary)."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has known sensitivity to study intervention components or excipients or other allergy that, in the opinion of the investigator or medical monitor, contraindicates participation in the study"
+                "valueMarkdown": "Has a history of autoimmune disease that has required systemic treatments in the 2 years prior to screening. Participants with prior history of autoimmune disease must be discussed with the medical monitor. Replacement therapy is not considered a form of systemic therapy (e.g., thyroid hormone for autoimmune thyroiditis or insulin is not exclusionary)."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-13",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency d..."
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participants who have received plasma exchange within 7 days before the first dose of study intervention"
+              "text": "Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status preceding prior therapy, excluding [e.g., alopecia, hearing loss, vitiligo, endocrinopathy managed with replacement therapy, and Grade 2 neuropathy], or that the investigator, with the agreement of the sponsor, considers to be not clinically relevant for the tolerability of study intervention in the current clinical study."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participants who have received plasma exchange within 7 days before the first dose of study intervention"
+                "valueMarkdown": "Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status preceding prior therapy, excluding [e.g., alopecia, hearing loss, vitiligo, endocrinopathy managed with replacement therapy, and Grade 2 neuropathy], or that the investigator, with the agreement of the sponsor, considers to be not clinically relevant for the tolerability of study intervention in the current clinical study."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Has current active pneumonitis or any history of pneumonitis requiring steroids or immunomodulatory treatment within 90 days of planned enrollment or any history of drug-induced pneumonitis"
+              "text": "Has any active renal condition (e.g., infection, requirement for dialysis, or any other significant renal condition ( that could affect the participant’s safety)."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has current active pneumonitis or any history of pneumonitis requiring steroids or immunomodulatory treatment within 90 days of planned enrollment or any history of drug-induced pneumonitis"
+                "valueMarkdown": "Has any active renal condition (e.g., infection, requirement for dialysis, or any other significant renal condition ( that could affect the participant’s safety)."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Has a history of autoimmune disease that has required systemic treatments in the 2 years prior to screening. Participants with prior history of autoimmune disease must be discussed with the medical monitor. Replacement therapy is not considered a form of systemic therapy (e.g., thyroid hormone for autoimmune thyroiditis or insulin is not exclusionary)"
+              "text": "Has any serious and/or unstable medical or psychiatric disorder or other condition(s) (including laboratory assessment abnormalities) that could interfere with the participant’s safety, obtainment of informed consent, or compliance to the study procedures."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has a history of autoimmune disease that has required systemic treatments in the 2 years prior to screening. Participants with prior history of autoimmune disease must be discussed with the medical monitor. Replacement therapy is not considered a form of systemic therapy (e.g., thyroid hormone for autoimmune thyroiditis or insulin is not exclusionary)"
+                "valueMarkdown": "Has any serious and/or unstable medical or psychiatric disorder or other condition(s) (including laboratory assessment abnormalities) that could interfere with the participant’s safety, obtainment of informed consent, or compliance to the study procedures."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-14",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status..."
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status preceding prior therapy, excluding [e.g., alopecia, hearing loss, vitiligo, endocrinopathy managed with replacement therapy, and Grade 2 neuropathy], or that the investigator, with the agreement of the sponsor, considers to be not clinically relevant for the tolerability of study intervention in the current clinical study"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
-            },
-            "valueCodeableConcept": {
-              "text": "Has any active renal condition (e.g., infection, requirement for dialysis, or any other significant renal condition ( that could affect the participant’s safety)"
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has any active renal condition (e.g., infection, requirement for dialysis, or any other significant renal condition ( that could affect the participant’s safety)"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
-            },
-            "valueCodeableConcept": {
-              "text": "Has any serious and/or unstable medical or psychiatric disorder or other condition(s) (including laboratory assessment abnormalities) that could interfere with the participant’s safety, obtainment of informed consent, or compliance to the study procedures"
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Has any serious and/or unstable medical or psychiatric disorder or other condition(s) (including laboratory assessment abnormalities) that could interfere with the participant’s safety, obtainment of informed consent, or compliance to the study procedures"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Participant has received treatment with an investigational agent or any other anti-cancer therapy within 30 days, or <5 times the half-life of the most recent therapy prior to signing ICF, whichever is shorter"
@@ -2817,248 +2826,157 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has received systemic steroid therapy within 3 days prior to the first dose of the study treatment or is receiving any other form of immunosuppressive medication. Replacement therapy is not considered a form of systemic therapy. Use of inhaled corticosteroids, local steroid injection, or steroid eye drops is allowed. Note: Low dose prednisone (up to 5 mg daily) or dexamethasone (up to 0.8 mg daily), or equivalent, as needed to manage certain chronic medical conditions, is allowed"
+              "text": "Participant has received systemic steroid therapy within 3 days prior to the first dose of the study treatment or is receiving any other form of immunosuppressive medication. Replacement therapy is not considered a form of systemic therapy. Use of inhaled corticosteroids, local steroid injection, or steroid eye drops is allowed. Note: Low dose prednisone (up to 5 mg daily) or dexamethasone (up to 0.8 mg daily), or equivalent, as needed to manage certain chronic medical conditions, is allowed."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has received systemic steroid therapy within 3 days prior to the first dose of the study treatment or is receiving any other form of immunosuppressive medication. Replacement therapy is not considered a form of systemic therapy. Use of inhaled corticosteroids, local steroid injection, or steroid eye drops is allowed. Note: Low dose prednisone (up to 5 mg daily) or dexamethasone (up to 0.8 mg daily), or equivalent, as needed to manage certain chronic medical conditions, is allowed"
+                "valueMarkdown": "Participant has received systemic steroid therapy within 3 days prior to the first dose of the study treatment or is receiving any other form of immunosuppressive medication. Replacement therapy is not considered a form of systemic therapy. Use of inhaled corticosteroids, local steroid injection, or steroid eye drops is allowed. Note: Low dose prednisone (up to 5 mg daily) or dexamethasone (up to 0.8 mg daily), or equivalent, as needed to manage certain chronic medical conditions, is allowed."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has received any live attenuated vaccine within 30 days of enrollment"
+              "text": "Participant has received any live attenuated vaccine within 30 days of enrollment."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has received any live attenuated vaccine within 30 days of enrollment"
+                "valueMarkdown": "Participant has received any live attenuated vaccine within 30 days of enrollment."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Vaccination against COVID-19 using vaccines that are authorized via the appropriate regulatory mechanisms (e.g., Emergency Use Authorization, Conditional Marketing Authorization, or Marketing Authorization Application) are not exclusionary. Note: mRNA and adenoviral-based COVID-19 vaccines are considered non-live"
+              "text": "Vaccination against COVID-19 using vaccines that are authorized via the appropriate regulatory mechanisms (e.g., Emergency Use Authorization, Conditional Marketing Authorization, or Marketing Authorization Application) are not exclusionary. Note: mRNA and adenoviral-based COVID-19 vaccines are considered non-live."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Vaccination against COVID-19 using vaccines that are authorized via the appropriate regulatory mechanisms (e.g., Emergency Use Authorization, Conditional Marketing Authorization, or Marketing Authorization Application) are not exclusionary. Note: mRNA and adenoviral-based COVID-19 vaccines are considered non-live"
+                "valueMarkdown": "Vaccination against COVID-19 using vaccines that are authorized via the appropriate regulatory mechanisms (e.g., Emergency Use Authorization, Conditional Marketing Authorization, or Marketing Authorization Application) are not exclusionary. Note: mRNA and adenoviral-based COVID-19 vaccines are considered non-live."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has not met the following waiting/washout periods for external beam radiation therapy (XRT)/external beam irradiation including protons:  Fourteen days after local palliative radiation therapy;  ≥150 days after total body irradiation, craniospinal XRT or if radiation to ≥50% of the pelvis;  ≥42 days if other substantial bone marrow radiation"
+              "text": "Participant has not met the following waiting/washout periods for external beam radiation therapy (XRT)/external beam irradiation including protons:  Fourteen days after local palliative radiation therapy;  ≥150 days after total body irradiation, craniospinal XRT or if radiation to ≥50% of the pelvis;  ≥42 days if other substantial bone marrow radiation."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has not met the following waiting/washout periods for external beam radiation therapy (XRT)/external beam irradiation including protons:  Fourteen days after local palliative radiation therapy;  ≥150 days after total body irradiation, craniospinal XRT or if radiation to ≥50% of the pelvis;  ≥42 days if other substantial bone marrow radiation"
+                "valueMarkdown": "Participant has not met the following waiting/washout periods for external beam radiation therapy (XRT)/external beam irradiation including protons:  Fourteen days after local palliative radiation therapy;  ≥150 days after total body irradiation, craniospinal XRT or if radiation to ≥50% of the pelvis;  ≥42 days if other substantial bone marrow radiation."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has had major surgery within 28 days prior to the first dose of study treatment or has not adequately recovered from any AEs (Grade ≤1) and/or complications from any major surgery. Surgical implantation of a port catheter is not exclusionary"
+              "text": "Participant has had major surgery within 28 days prior to the first dose of study treatment or has not adequately recovered from any AEs (Grade ≤1) and/or complications from any major surgery. Surgical implantation of a port catheter is not exclusionary."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has had major surgery within 28 days prior to the first dose of study treatment or has not adequately recovered from any AEs (Grade ≤1) and/or complications from any major surgery. Surgical implantation of a port catheter is not exclusionary"
+                "valueMarkdown": "Participant has had major surgery within 28 days prior to the first dose of study treatment or has not adequately recovered from any AEs (Grade ≤1) and/or complications from any major surgery. Surgical implantation of a port catheter is not exclusionary."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "71388002",
-                  "display": "Procedure (procedure)"
-                }
-              ]
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "23719005",
-                  "display": "Transplantation of bone marrow"
-                }
-              ]
+              "text": "Prior Bone Marrow Transplant <60 days of screening."
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                "extension": [
-                  {
-                    "url": "contextCode",
-                    "valueCodeableConcept": {
-                      "coding": [
-                        {
-                          "system": "http://snomed.info/sct",
-                          "code": "709491003",
-                          "display": "Enrollment in clinical trial"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "url": "offsetRange",
-                    "valueRange": {
-                      "low": {
-                        "value": 0,
-                        "unit": "d"
-                      },
-                      "high": {
-                        "value": 0,
-                        "unit": "d"
-                      }
-                    }
-                  }
-                ]
-              },
-              {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Prior Bone Marrow Transplant <60 days of screening"
+                "valueMarkdown": "Prior Bone Marrow Transplant <60 days of screening."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
-            },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-15",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy"
-            },
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy"
-              }
-            ],
-            "exclude": true
-          },
-          {
-            "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant is currently enrolled or has participated in any other clinical study involving an investigational study or interventional medical research within 21 days or 5 half-lives, whichever is shorter, of an investigational medicinal product before signing ICF"
+              "text": "Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant is currently enrolled or has participated in any other clinical study involving an investigational study or interventional medical research within 21 days or 5 half-lives, whichever is shorter, of an investigational medicinal product before signing ICF"
+                "valueMarkdown": "Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "coding": [
-                {
-                  "system": "http://hl7.org/fhir/fhir-types",
-                  "code": "Observation",
-                  "display": "Observation"
-                }
-              ]
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "coding": [
-                {
-                  "system": "http://snomed.info/sct",
-                  "code": "417928002",
-                  "display": "Abuse"
-                },
-                {
-                  "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                  "code": "F10.90",
-                  "display": "Alcohol use, unspecified, uncomplicated"
-                }
-              ]
+              "text": "Participant is currently enrolled or has participated in any other clinical study involving an investigational study or interventional medical research within 21 days or 5 half-lives, whichever is shorter, of an investigational medicinal product before signing ICF."
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                "extension": [
-                  {
-                    "url": "contextCode",
-                    "valueCodeableConcept": {
-                      "coding": [
-                        {
-                          "system": "http://snomed.info/sct",
-                          "code": "709491003",
-                          "display": "Enrollment in clinical trial"
-                        }
-                      ]
-                    }
-                  },
-                  {
-                    "url": "offsetRange",
-                    "valueRange": {
-                      "low": {
-                        "value": 0,
-                        "unit": "d"
-                      },
-                      "high": {
-                        "value": 0,
-                        "unit": "d"
-                      }
-                    }
-                  }
-                ]
-              },
-              {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Ongoing drug or alcohol abuse"
+                "valueMarkdown": "Participant is currently enrolled or has participated in any other clinical study involving an investigational study or interventional medical research within 21 days or 5 half-lives, whichever is shorter, of an investigational medicinal product before signing ICF."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has a documented presence of Hepatitis B surface antigen (HbsAg) at Screening or within 3 months prior to first dose of study intervention. Participants with a negative HbsAg and positive hepatitis B core antibody (HbcAb) result are eligible only if HBV DNA is negative"
+              "text": "Ongoing drug or alcohol abuse."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has a documented presence of Hepatitis B surface antigen (HbsAg) at Screening or within 3 months prior to first dose of study intervention. Participants with a negative HbsAg and positive hepatitis B core antibody (HbcAb) result are eligible only if HBV DNA is negative"
+                "valueMarkdown": "Ongoing drug or alcohol abuse."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Participant has a documented presence of Hepatitis B surface antigen (HbsAg) at Screening or within 3 months prior to first dose of study intervention. Participants with a negative HbsAg and positive hepatitis B core antibody (HbcAb) result are eligible only if HBV DNA is negative."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Participant has a documented presence of Hepatitis B surface antigen (HbsAg) at Screening or within 3 months prior to first dose of study intervention. Participants with a negative HbsAg and positive hepatitis B core antibody (HbcAb) result are eligible only if HBV DNA is negative."
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Participant has a positive HCV antibody test result at Screening or within 3 months prior to first dose of study intervention. NOTE: Participants with a positive HCV antibody test result due to prior resolved disease can be enrolled, only if a confirmatory HCV RNA test is negative"
@@ -3073,2148 +2991,66 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
-              "text": "Participant has a positive HCV RNA test result at Screening or within 3 months prior to first dose of study intervention. NOTE: The HCV RNA test is optional and participants with negative HCV antibody test are not required to undergo HCV RNA testing as well"
+              "text": "Participant has a positive HCV RNA test result at Screening or within 3 months prior to first dose of study intervention. NOTE: The HCV RNA test is optional and participants with negative HCV antibody test are not required to undergo HCV RNA testing as well."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has a positive HCV RNA test result at Screening or within 3 months prior to first dose of study intervention. NOTE: The HCV RNA test is optional and participants with negative HCV antibody test are not required to undergo HCV RNA testing as well"
+                "valueMarkdown": "Participant has a positive HCV RNA test result at Screening or within 3 months prior to first dose of study intervention. NOTE: The HCV RNA test is optional and participants with negative HCV antibody test are not required to undergo HCV RNA testing as well."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-16",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant has a known history of HIV or has a HIV-positive test result at Screening"
+            "valueCodeableConcept": {
+              "text": "Participant has a known history of HIV or has a HIV-positive test result at Screening."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant has a known history of HIV or has a HIV-positive test result at Screening"
+                "valueMarkdown": "Participant has a known history of HIV or has a HIV-positive test result at Screening."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-17",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant is pregnant or breastfeeding"
+            "valueCodeableConcept": {
+              "text": "Participant is pregnant or breastfeeding."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant is pregnant or breastfeeding"
+                "valueMarkdown": "Participant is pregnant or breastfeeding."
               }
             ],
             "exclude": true
           },
           {
             "code": {
-              "text": "Defined by Reference"
+              "text": "Defined by value"
             },
-            "valueReference": {
-              "reference": "#nct06521567-exprespnode-18",
-              "type": "Group",
-              "display": "ConceptualCohortDefinition: Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow..."
+            "valueCodeableConcept": {
+              "text": "Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow-up Period of the study."
             },
             "extension": [
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                "valueMarkdown": "Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow-up Period of the study"
+                "valueMarkdown": "Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow-up Period of the study."
               }
             ],
             "exclude": true
           }
         ],
-        "active": true,
-        "contained": [
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-1",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local ...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has measurable disease, that is, presenting with at least 1 measurable lesion as determined by the local site Investigator/radiology assessment. Target lesions situated in a previously irradiated area are considered measurable if disease progression has been demonstrated in such lesions and if there are other target lesions. If there is only 1 target lesion that was previously irradiated, the participant is not eligible. Eligible HL participants must have at least one FDG-avid lesion, preferably with higher intensity than normal liver"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "measurable disease"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "measurable disease"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "FDG-avid lesion"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "FDG-avid lesion"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "419835002",
-                      "display": "Tumor progression"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "disease progression"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "higher intensity than normal liver"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "higher intensity than normal liver"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-2",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on t...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participants must have performance status ≥60% on the Karnofsky scale for participants >16 years of age and ≥60% on the Lansky scale for participants ≤16 years of age"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept",
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "89243-0",
-                      "display": "Karnofsky Performance Status score"
-                    }
-                  ]
-                },
-                "valueQuantity": {
-                  "comparator": ">=",
-                  "value": 60
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "performance status"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "age"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "age"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "age"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "age"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-3",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "58626002",
-                      "display": "Legal guardian"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "Z62.24",
-                      "display": "Child in custody of non-relative guardian"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "legal guardian"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "participant’s assent"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "participant’s assent"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-4",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "160503002",
-                      "display": "Parent of"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "parent(s)"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-3",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-5",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "370861006",
-                      "display": "Verification of consent for planned procedure"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "written informed consent/assent"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "58626002",
-                      "display": "Legal guardian"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "legally acceptable representative"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-6",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-4",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-                  }
-                ],
-                "exclude": false
-              },
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-5",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each s..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "The Investigator, or a person designated by the Investigator, will obtain written informed consent/assent from each study participant or the participant’s legally acceptable representative, parent(s), or legal guardian and the participant’s assent, when applicable, before any study specific activity is performed"
-                  }
-                ],
-                "exclude": false
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-7",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/o...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "1155991005",
-                      "display": "Metastatic malignant neoplasm to leptomeninges"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "G96.1",
-                      "display": "Disorders of meninges, not elsewhere classified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "leptomeningeal disease"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "419835002",
-                      "display": "Tumor progression"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "R68.89",
-                      "display": "Other general symptoms and signs"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "new or progressive symptoms"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-8",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/o...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "87536007",
-                      "display": "Central nervous system complication"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "uncontrolled CNS involvement"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-7",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/o..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Participant has uncontrolled CNS involvement by any tumor pathology (this would include leptomeningeal disease, and/or any new or progressive symptoms)"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-9",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept",
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "76634-5",
-                      "display": "Q-T interval corrected based on Fridericia formula"
-                    }
-                  ]
-                },
-                "valueQuantity": {
-                  "comparator": ">",
-                  "value": 480
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "heart rate-corrected QT interval according to QTcF prolongation"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "6374002",
-                      "display": "Bundle branch block"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "I44.7",
-                      "display": "Left bundle-branch block, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "bundle branch block"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-10",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept",
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "76634-5",
-                      "display": "Q-T interval corrected based on Fridericia formula"
-                    }
-                  ]
-                },
-                "valueQuantity": {
-                  "comparator": ">",
-                  "value": 470
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "heart rate-corrected QT interval according to QTcF prolongation"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-9",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Participant has a heart rate-corrected QT interval according to QTcF prolongation at screening >470 msec or >480 msec for participants with bundle branch block"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-11",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (vira...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant exhibits evidence of other clinically significant uncontrolled systemic infection requiring therapy (viral, bacterial, or fungal)"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "91302008",
-                      "display": "Sepsis"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "A41.89",
-                      "display": "Other specified sepsis"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "other clinically significant uncontrolled systemic infection"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "276239002",
-                      "display": "Therapy"
-                    },
-                    {
-                      "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                      "code": "6",
-                      "display": "Extracorporeal or Systemic Therapies (Procedure)"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "therapy"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-12",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency d...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "36138009",
-                      "display": "Congenital immunodeficiency disease"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "D84.89",
-                      "display": "Other immunodeficiencies"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "other acquired or congenital immunodeficiency diseases"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "313039003",
-                      "display": "Solid organ transplant to recipient"
-                    },
-                    {
-                      "system": "http://www.cms.gov/Medicare/Coding/ICD10",
-                      "code": "0WY",
-                      "display": "Anatomical Regions, General, Transplantation"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "organ transplantation"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-13",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency d...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "234532001",
-                      "display": "Immunodeficiency disorder"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "D84.9",
-                      "display": "Immunodeficiency, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "history of immunodeficiency disease"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by Reference"
-                },
-                "valueReference": {
-                  "reference": "#nct06521567-exprespnode-12",
-                  "type": "Group",
-                  "display": "ConceptualCohortDefinition: Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency d..."
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Participant who have a history of immunodeficiency disease, including other acquired or congenital immunodeficiency diseases, or organ transplantation"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-14",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Has ongoing adverse reaction(s) from prior therapy that has(have) not recovered to ≤Grade 1 or to the baseline status preceding prior therapy, excluding [e.g., alopecia, hearing loss, vitiligo, endocrinopathy managed with replacement therapy, and Grade 2 neuropathy], or that the investigator, with the agreement of the sponsor, considers to be not clinically relevant for the tolerability of study intervention in the current clinical study"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "adverse reaction(s) from prior therapy"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "adverse reaction(s) from prior therapy"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "adverse reaction(s) from prior therapy"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "adverse reaction(s) from prior therapy"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-15",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has experienced Grade 3 or higher hypersensitivity to prior monoclonal antibody therapy"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "Grade 3 or higher hypersensitivity"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Grade 3 or higher hypersensitivity"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "71388002",
-                      "display": "Procedure (procedure)"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "413648008",
-                      "display": "Biological treatment"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "Z51.12",
-                      "display": "Encounter for antineoplastic immunotherapy"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "monoclonal antibody therapy"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-16",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant has a known history of HIV or has a HIV-positive test result at Screening",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant has a known history of HIV or has a HIV-positive test result at Screening"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://loinc.org",
-                      "code": "75323-6",
-                      "display": "Condition"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "86406008",
-                      "display": "Human immunodeficiency virus infection"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "Z21",
-                      "display": "Asymptomatic human immunodeficiency virus [HIV] infection status"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "history of HIV"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept",
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "365866002",
-                      "display": "Finding of HIV status"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "text": "HIV-positive test result"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "HIV-positive test result"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-17",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant is pregnant or breastfeeding",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant is pregnant or breastfeeding"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "any-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "289908002",
-                      "display": "Pregnancy"
-                    },
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "Z34.9",
-                      "display": "Encounter for supervision of normal pregnancy, unspecified"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "pregnant"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://snomed.info/sct",
-                      "code": "413712001",
-                      "display": "Breastfeeding (mother)"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "breastfeeding"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          },
-          {
-            "resourceType": "Group",
-            "id": "nct06521567-exprespnode-18",
-            "meta": {
-              "profile": [
-                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
-              ]
-            },
-            "name": "ConceptualCohortDefinition: Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow...",
-            "type": "person",
-            "actual": false,
-            "extension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
-                "valueMarkdown": "Participant is unable to adhere to the protocol-defined Schedule of Activities, including requirements for the Follow-up Period of the study"
-              }
-            ],
-            "modifierExtension": [
-              {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
-                "valueCode": "all-of"
-              }
-            ],
-            "characteristic": [
-              {
-                "code": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/fhir-types",
-                      "code": "Observation",
-                      "display": "Observation"
-                    }
-                  ]
-                },
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
-                      "code": "Z91.19",
-                      "display": "Patient's noncompliance with other medical treatment and regimen"
-                    }
-                  ]
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
-                    "extension": [
-                      {
-                        "url": "contextCode",
-                        "valueCodeableConcept": {
-                          "coding": [
-                            {
-                              "system": "http://snomed.info/sct",
-                              "code": "709491003",
-                              "display": "Enrollment in clinical trial"
-                            }
-                          ]
-                        }
-                      },
-                      {
-                        "url": "offsetRange",
-                        "valueRange": {
-                          "low": {
-                            "value": 0,
-                            "unit": "d"
-                          },
-                          "high": {
-                            "value": 0,
-                            "unit": "d"
-                          }
-                        }
-                      }
-                    ]
-                  },
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "unable to adhere to the protocol-defined Schedule of Activities"
-                  }
-                ],
-                "exclude": true
-              },
-              {
-                "code": {
-                  "text": "Defined by CodeableConcept"
-                },
-                "valueCodeableConcept": {
-                  "text": "Follow-up Period of the study"
-                },
-                "extension": [
-                  {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
-                    "valueMarkdown": "Follow-up Period of the study"
-                  }
-                ],
-                "exclude": true
-              }
-            ]
-          }
-        ]
+        "active": true
       }
     },
     {
@@ -5222,7 +3058,7 @@
       "resource": {
         "id": "NCT06521567-comparison-group-0",
         "resourceType": "Group",
-        "name": "Default arm",
+        "name": "Part 1- Dose determination",
         "type": "person",
         "actual": false,
         "meta": {
@@ -5231,7 +3067,26 @@
           ]
         },
         "code": {
-          "text": "Unknown"
+          "text": "Experimental"
+        },
+        "active": true
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/NCT06521567-comparison-group-1",
+      "resource": {
+        "id": "NCT06521567-comparison-group-1",
+        "resourceType": "Group",
+        "name": "Part 2- Dose expansion",
+        "type": "person",
+        "actual": false,
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
+          ]
+        },
+        "code": {
+          "text": "Experimental"
         },
         "active": true
       }
@@ -5373,7 +3228,7 @@
         "telecom": [
           {
             "system": "phone",
-            "value": "00390668593511"
+            "value": "+390668592678"
           },
           {
             "system": "email",
@@ -5659,7 +3514,7 @@
         "telecom": [
           {
             "system": "phone",
-            "value": "0033491386821"
+            "value": "0491386821"
           },
           {
             "system": "email",
@@ -5920,10 +3775,10 @@
           ]
         },
         "address": {
-          "city": "Brno-Sever",
+          "city": "Brno",
           "state": "South Moravian",
           "country": "Czechia",
-          "postalCode": "613 00"
+          "postalCode": "625 00"
         },
         "position": {
           "latitude": 49.19522,
@@ -5943,7 +3798,7 @@
           ]
         },
         "address": {
-          "city": "Prague 5",
+          "city": "Prague",
           "country": "Czechia",
           "postalCode": "150 00"
         },
@@ -5990,7 +3845,7 @@
         "address": {
           "city": "Berlin",
           "country": "Germany",
-          "postalCode": "13353"
+          "postalCode": "12203"
         },
         "position": {
           "latitude": 52.52437,
@@ -6055,9 +3910,9 @@
           ]
         },
         "address": {
-          "city": "Strasbourg Cedex 2",
+          "city": "Strasbourg Cedex",
           "country": "France",
-          "postalCode": "67098"
+          "postalCode": "67091"
         }
       }
     },
@@ -6074,7 +3929,6 @@
         },
         "address": {
           "city": "Villejuif",
-          "state": "Val De Marne",
           "country": "France",
           "postalCode": "94800"
         },
@@ -6096,9 +3950,9 @@
           ]
         },
         "address": {
-          "city": "Paris",
+          "city": "Saint-Cloud",
           "country": "France",
-          "postalCode": "75005"
+          "postalCode": "92210"
         },
         "position": {
           "latitude": 48.85341,
@@ -6140,9 +3994,9 @@
           ]
         },
         "address": {
-          "city": "Bron",
+          "city": "Pierre-Benite",
           "country": "France",
-          "postalCode": "69500"
+          "postalCode": "69310"
         },
         "position": {
           "latitude": 45.74906,
@@ -6164,7 +4018,7 @@
         "address": {
           "city": "Marseille",
           "country": "France",
-          "postalCode": "13385"
+          "postalCode": "13015"
         }
       }
     },
@@ -6180,14 +4034,13 @@
           ]
         },
         "address": {
-          "city": "Glostrup",
-          "state": "Capital Region of Denmark",
+          "city": "Copenhagen Oe",
           "country": "Denmark",
-          "postalCode": "2600"
+          "postalCode": "2100"
         },
         "position": {
-          "latitude": 55.70968,
-          "longitude": 12.57862
+          "latitude": 55.67594,
+          "longitude": 12.56553
         }
       }
     },
@@ -6289,7 +4142,6 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
           "postalCode": "28046"
         },
@@ -6303,24 +4155,6 @@
       "fullUrl": "https://example.org/resources/Location/nct06521567-site-23",
       "resource": {
         "id": "nct06521567-site-23",
-        "resourceType": "Location",
-        "name": "Glaxosmithkline Research & Development Limited",
-        "meta": {
-          "profile": [
-            "http://hl7.eu/fhir/ig/readi/StructureDefinition/location-readi"
-          ]
-        },
-        "address": {
-          "city": "Brentford",
-          "country": "United Kingdom",
-          "postalCode": "TW8 9GS"
-        }
-      }
-    },
-    {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-24",
-      "resource": {
-        "id": "nct06521567-site-24",
         "resourceType": "Location",
         "name": "Medidata Solutions Inc.",
         "meta": {
@@ -6336,9 +4170,9 @@
       }
     },
     {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-25",
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-24",
       "resource": {
-        "id": "nct06521567-site-25",
+        "id": "nct06521567-site-24",
         "resourceType": "Location",
         "name": "Cellcarta Biosciences Inc.",
         "meta": {
@@ -6354,9 +4188,9 @@
       }
     },
     {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-26",
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-25",
       "resource": {
-        "id": "nct06521567-site-26",
+        "id": "nct06521567-site-25",
         "resourceType": "Location",
         "name": "Charles River Laboratories Inc.",
         "meta": {
@@ -6372,9 +4206,9 @@
       }
     },
     {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-27",
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-26",
       "resource": {
-        "id": "nct06521567-site-27",
+        "id": "nct06521567-site-26",
         "resourceType": "Location",
         "name": "Guardant Health Inc.",
         "meta": {
@@ -6390,9 +4224,9 @@
       }
     },
     {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-28",
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-27",
       "resource": {
-        "id": "nct06521567-site-28",
+        "id": "nct06521567-site-27",
         "resourceType": "Location",
         "name": "IQVIA Limited",
         "meta": {
@@ -6408,9 +4242,9 @@
       }
     },
     {
-      "fullUrl": "https://example.org/resources/Location/nct06521567-site-29",
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-28",
       "resource": {
-        "id": "nct06521567-site-29",
+        "id": "nct06521567-site-28",
         "resourceType": "Location",
         "name": "PPD Global Central Labs",
         "meta": {
@@ -6424,10 +4258,28 @@
           "postalCode": "1932"
         }
       }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct06521567-site-29",
+      "resource": {
+        "id": "nct06521567-site-29",
+        "resourceType": "Location",
+        "name": "Glaxosmithkline Research & Development Limited",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Brentford",
+          "country": "United Kingdom",
+          "postalCode": "TW8 9GS"
+        }
+      }
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:55:18Z",
+    "lastUpdated": "2026-12-07T13:25:17Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

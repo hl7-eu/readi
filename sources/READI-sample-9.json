@@ -199,7 +199,7 @@
         "title": "A Phase 2, Multicenter, Single-blinded, Randomized Study to Evaluate the Pharmacokinetics and Safety of Sotatercept (MK-7962) Administered Using Either a Weight-based or Weight-banded Approach in Participants With Pulmonary Arterial Hypertension (PAH) on Standard of Care",
         "description": "Researchers are looking for other ways to treat people with PAH. In PAH, the blood vessels in the lungs become thick and narrow, which makes it harder for blood to flow to the lungs.\n\nThe goal of the study is to learn:\n\n* What happens to different doses of sotatercept in a person's body over time when it is given using weight-banded doses compared to weight-based doses. There may be differences in how the medicine works with the new dosing method (weight-banded dosing) being studied in this trial.\n* About the safety of sotatercept and if people tolerate it",
         "meta": {
-          "lastUpdated": "2026-11-12T06:25:18Z",
+          "lastUpdated": "2026-12-07T13:24:37Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -220,79 +220,25 @@
           {
             "use": "official",
             "value": "2024-512278-92-00",
+            "system": "https://euclinicaltrials.eu/clinicalTrialId",
             "assigner": {
               "display": "CTIS"
-            },
-            "type": {
-              "text": "study identifier"
             }
           },
           {
             "use": "official",
             "value": "U1111-1304-7985",
+            "system": "http://www.who.int/ictrp/unambiguous_identification/utn",
             "assigner": {
               "display": "WHO"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "136150",
-            "assigner": {
-              "display": "IND"
-            },
-            "type": {
-              "text": "study identifier"
             }
           },
           {
             "use": "official",
             "value": "NCT06664801",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "U1111-1304-7985",
-            "assigner": {
-              "display": "UTN"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "MK-7962-024",
-            "assigner": {
-              "display": "MSD"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "jRCT2061240077",
-            "assigner": {
-              "display": "jRCT"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "MK-7962-024",
-            "assigner": {
-              "display": "Merck Sharp & Dohme LLC"
             }
           }
         ],
@@ -326,8 +272,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission-qc",
-                      "display": "Registration submission Quality Check"
+                      "code": "registration-submission",
+                      "display": "Registration submission"
                     }
                   ]
                 }
@@ -353,8 +299,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission",
-                      "display": "Registration submission"
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
                     }
                   ]
                 }
@@ -420,7 +366,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2025-11-06"
+                  "end": "2025-11-03"
                 }
               }
             ]
@@ -1169,7 +1115,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_2209103e-da09-11f1-9a2a-025cceb6f5ab"
+                "valueString": "Endpoint_f57ccb2c-eef4-11f1-a175-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1194,7 +1140,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_220918ae-da09-11f1-af89-025cceb6f5ab"
+                "valueString": "Endpoint_f57cd360-eef4-11f1-9fbc-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1219,7 +1165,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_22092100-da09-11f1-b80d-025cceb6f5ab"
+                "valueString": "Endpoint_f57cda86-eef4-11f1-8ded-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1244,7 +1190,7 @@
             "extension": [
               {
                 "url": "name",
-                "valueString": "Endpoint_220928ee-da09-11f1-8491-025cceb6f5ab"
+                "valueString": "Endpoint_f57ce1a2-eef4-11f1-a541-0e0b1f014a67"
               },
               {
                 "url": "type",
@@ -1331,7 +1277,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2025-11-06"
+                  "end": "2025-11-03"
                 }
               }
             ]
@@ -2820,9 +2766,49 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "efficacy",
+              "display": "Efficacy Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "dose-response",
+              "display": "Dose-Response Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "diagnostic",
+              "display": "Diagnostic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "safety",
+              "display": "Safety Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacogenomic",
+              "display": "Pharmacogenomic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacokinetic",
+              "display": "Pharmacokinetic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacodynamic",
+              "display": "Pharmacodynamic Study"
+            },
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "pharmacogenetic",
+              "display": "Pharmacogenetic Study"
             }
           ]
         },
@@ -2893,7 +2879,7 @@
         "characteristic": [
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has weight of <35kg"
@@ -2908,7 +2894,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has documented diagnostic Right Heart Catheterization, with the diagnosis of World Health Organization (WHO) Pulmonary Atrial Hypertension (PAH) Group 1 in any of the following subtypes: Idiopathic PAH, Heritable PAH, Drug/toxin-induced PAH, PAH associated with connective tissue disease, PAH associated with simple, congenital systemic-to-pulmonary shunts at least 1 year following repair"
@@ -2923,7 +2909,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has systemic PAH classified as WHO Functional Class II or III"
@@ -2938,7 +2924,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has diagnosis of Pulmonary Hypertension WHO Groups 2, 3, 4, or 5"
@@ -2953,7 +2939,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a diagnosis of the following PAH Group 1 subtypes: Human Immunodeficiency Virus (HIV)-associated PAH, PAH associated with portal hypertension, Exclusion in PAH Group 1 also includes: schistosomiasis-associated PAH, pulmonary veno occlusive disease and pulmonary capillary hemangiomatosis"
@@ -2968,7 +2954,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has uncontrolled systemic hypertension"
@@ -2983,7 +2969,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a history of pneumonectomy"
@@ -2998,7 +2984,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a history of known pericardial constriction"
@@ -3013,7 +2999,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a history of restrictive cardiomyopathy"
@@ -3028,7 +3014,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a history of atrial septostomy (within 180 days prior to study start)"
@@ -3043,7 +3029,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has personal or family history of long QT syndrome"
@@ -3058,7 +3044,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has history of coronary artery disease (myocardial infarction, percutaneous coronary intervention, coronary artery bypass, graft surgery, or cardiac anginal chest pain) (within 6 months prior to study start)"
@@ -3073,7 +3059,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a cerebrovascular accident (within 3 months prior to study start)"
@@ -3088,7 +3074,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has significant (>2+ regurgitation) mitral regurgitation or aortic regurgitation valvular disease"
@@ -3103,7 +3089,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has untreated more than mild obstructive sleep apnea"
@@ -3118,7 +3104,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has known malignancy that is progressing or has required active treatment within the past 5 years"
@@ -3133,7 +3119,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has recently started (within 12 months prior to study start) or has plans to start weight loss medication or enter a weight loss program during the study period"
@@ -3148,7 +3134,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Has a previous (within 3 years) or planned (during the study) obesity treatment with surgery or a weight-loss device"
@@ -3440,11 +3426,11 @@
         "telecom": [
           {
             "system": "phone",
-            "value": "+33491966145"
+            "value": "+330491966145"
           },
           {
             "system": "email",
-            "value": "martine.reynaud@ap-hm.fr"
+            "value": "MartineLouise.Reynaud@ap-hm.fr"
           }
         ]
       }
@@ -4144,10 +4130,9 @@
           ]
         },
         "address": {
-          "city": "Prague",
-          "state": "Praha, Hlavní Mesto",
+          "city": "Prague 2",
           "country": "Czechia",
-          "postalCode": "128 00"
+          "postalCode": "120 00"
         },
         "position": {
           "latitude": 50.08804,
@@ -4271,7 +4256,7 @@
         "address": {
           "city": "Marseille",
           "country": "France",
-          "postalCode": "13385"
+          "postalCode": "13015"
         }
       }
     },
@@ -4426,7 +4411,7 @@
           "city": "Pisa",
           "state": "PI",
           "country": "Italy",
-          "postalCode": "56124"
+          "postalCode": "56126"
         },
         "position": {
           "latitude": 44.03541,
@@ -4447,13 +4432,12 @@
         },
         "address": {
           "city": "Genoa",
-          "state": "Metropolitan City of Genoa",
           "country": "Italy",
           "postalCode": "16132"
         },
         "position": {
-          "latitude": 45.21604,
-          "longitude": 11.87211
+          "latitude": 44.40478,
+          "longitude": 8.94439
         }
       }
     },
@@ -4617,7 +4601,6 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
           "postalCode": "28041"
         },
@@ -4640,7 +4623,6 @@
         },
         "address": {
           "city": "Madrid",
-          "state": "Madrid",
           "country": "Spain",
           "postalCode": "28046"
         },
@@ -4770,7 +4752,7 @@
         "address": {
           "city": "Szeged",
           "country": "Hungary",
-          "postalCode": "6725"
+          "postalCode": "6720"
         },
         "position": {
           "latitude": 46.253,
@@ -4828,7 +4810,7 @@
         "address": {
           "city": "Berlin",
           "country": "Germany",
-          "postalCode": "13353"
+          "postalCode": "12203"
         },
         "position": {
           "latitude": 52.52437,
@@ -5074,7 +5056,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:25:18Z",
+    "lastUpdated": "2026-12-07T13:24:37Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

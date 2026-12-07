@@ -849,7 +849,7 @@
         "title": "A Phase II Multinational, Multicentre, Double-blind, Randomised, Active-controlled, 3-way Cross-over Study to Evaluate the Therapeutic Equivalence of CHF5993 pMDI 100/6/12.5 µg HFA-152a Versus CHF5993 pMDI 100/6/12.5 µg HFA-134a in Subjects With Mild to Moderate Asthma",
         "description": "This global study aims to compare whether the investigational inhaler with the new HFA-152a propellant is as safe, effective and well tolerated in patients with asthma as the inhalers that use the existing HFA-134a propellant. HFA-152a is a propellant gas that is designed to have a lower global warming potential and to be more climate friendly. The study will be conducted in Europe, Latin America, Ukraine, South Africa and United Kingdom. It is planned to randomize 468 patients.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:54:58Z",
+          "lastUpdated": "2026-12-07T13:24:52Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -960,19 +960,9 @@
           {
             "use": "official",
             "value": "NCT07301736",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "CLI-05993AA9-01",
-            "assigner": {
-              "display": "Chiesi Farmaceutici S.p.A."
             }
           }
         ],
@@ -1006,8 +996,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission",
-                      "display": "Registration submission"
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
                     }
                   ]
                 }
@@ -1033,8 +1023,8 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "registration-submission-qc",
-                      "display": "Registration submission Quality Check"
+                      "code": "registration-submission",
+                      "display": "Registration submission"
                     }
                   ]
                 }
@@ -1100,7 +1090,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-06-12"
+                  "end": "2026-06-03"
                 }
               }
             ]
@@ -1224,7 +1214,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A phase II study to compare two versions of an asthma inhaler in people with mild to moderate asthma"
+                "valueString": "Therapeutic Equivalence of CHF5993 pMDI 100/6/12.5 µg HFA-152a in Subjects With Mild to Moderate Asthma"
               }
             ]
           },
@@ -1245,7 +1235,7 @@
               },
               {
                 "url": "value",
-                "valueString": "A phase II study to compare two versions of an asthma inhaler in people with mild to moderate asthma"
+                "valueString": "Therapeutic Equivalence of CHF5993 pMDI 100/6/12.5 µg HFA-152a in Subjects With Mild to Moderate Asthma"
               }
             ]
           },
@@ -1276,7 +1266,7 @@
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.descriptionSummary",
-            "valueMarkdown": "This global study compares an investigational inhaler that uses the new HFA-152a propellant with inhalers that use the existing HFA-134a propellant. A propellant is the gas that helps push medicine out of the inhaler. The study looks at whether the investigational inhaler is as safe, works as well, and is as well tolerated in people with asthma. HFA-152a is designed to have a lower impact on global warming and to be more climate friendly. The study will take place in Europe, Latin America, Ukraine, South Africa, and the United Kingdom. The plan is to randomly assign 468 patients"
+            "valueMarkdown": "This study will compare an asthma inhaler that uses a new climate friendly alternative propellant to an asthma inhaler with an existing propellant. We want to make sure both versions of the inhaler work the same way for people with mild to moderate asthma."
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
@@ -1553,7 +1543,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-06-12"
+                  "end": "2026-06-03"
                 }
               }
             ]
@@ -6585,9 +6575,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
             }
           ]
         },
@@ -6742,6 +6732,16 @@
             },
             "extension": [
               {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                "valueDuration": {
+                  "comparator": ">=",
+                  "value": 28,
+                  "unit": "days",
+                  "system": "http://unitsofmeasure.org",
+                  "code": "d"
+                }
+              },
+              {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Stable asthma therapy: a stable maintenance treatment for at least 4 weeks prior to screening with"
               }
@@ -6750,7 +6750,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "1. low or medium doses of ICS (Inhaled Corticosteroids) alone; or"
@@ -6765,7 +6765,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "2. low or medium doses of ICS + LABA (Long-acting β2-agonist) (fixed or free combination)"
@@ -6865,7 +6865,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "Non-persistent asthma: exercise-induced, seasonal asthma (as the only asthma-related diagnosis) not requiring daily asthma control medicine"
@@ -6897,7 +6897,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "1. High dose ICS"
@@ -6912,7 +6912,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "2. Long-acting muscarinic antagonist (LAMA)"
@@ -6927,7 +6927,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "3. Systemic, depot or slow-release corticosteroids within 12 weeks prior to screening"
@@ -6942,7 +6942,7 @@
           },
           {
             "code": {
-              "text": "Defined by CodeableConcept"
+              "text": "Defined by value"
             },
             "valueCodeableConcept": {
               "text": "4. Any other asthma treatments (e.g. cromolyn sodium, nedocromil sodium, leukotriene modifiers) within 4 weeks prior to screening"
@@ -7004,6 +7004,16 @@
                     }
                   }
                 ]
+              },
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                "valueDuration": {
+                  "comparator": ">=",
+                  "value": 6,
+                  "unit": "months",
+                  "system": "http://unitsofmeasure.org",
+                  "code": "mo"
+                }
               },
               {
                 "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -7205,7 +7215,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "age"
@@ -7386,6 +7396,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 6,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -7764,7 +7784,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -7843,7 +7862,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -7896,7 +7914,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -7975,7 +7992,6 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -8028,7 +8044,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://loinc.org",
@@ -8081,7 +8096,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -8134,7 +8148,6 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept",
                   "coding": [
                     {
                       "system": "http://snomed.info/sct",
@@ -8262,6 +8275,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 6,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "inpatient setting"
                   }
@@ -8270,7 +8293,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "emergency room access for asthma"
@@ -8373,7 +8396,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "hospitalisation for asthma"
@@ -8414,7 +8437,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "intensive care unit"
@@ -8538,6 +8561,16 @@
                     ]
                   },
                   {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 3,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
+                  },
+                  {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "systemic corticosteroids (SCSs)"
                   }
@@ -8546,7 +8579,7 @@
               },
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "emergency room admission"
@@ -8608,6 +8641,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 3,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -8696,6 +8739,16 @@
                         }
                       }
                     ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration",
+                    "valueDuration": {
+                      "comparator": ">=",
+                      "value": 3,
+                      "unit": "months",
+                      "system": "http://unitsofmeasure.org",
+                      "code": "mo"
+                    }
                   },
                   {
                     "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
@@ -9396,7 +9449,7 @@
             "characteristic": [
               {
                 "code": {
-                  "text": "Defined by CodeableConcept"
+                  "text": "Defined by value"
                 },
                 "valueCodeableConcept": {
                   "text": "e-Diary completion"
@@ -14114,7 +14167,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:54:58Z",
+    "lastUpdated": "2026-12-07T13:24:52Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

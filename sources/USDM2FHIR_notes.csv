@@ -64,7 +64,7 @@ Loinc Code of assessment,What is the difference with the previous row ?,notes:or
 "expected response unit standard code (NCI, moved to an extension by fhir_version.py) - via nodes",,,"Agreed. The local `quantity-cdisc-unit` extension will be replaced by the standard `http://hl7.org/fhir/StructureDefinition/extension-quantity-translation` extension (package `hl7.fhir.uv.extensions.r4`). The quantity keeps its UCUM unit (`system`/`code`), and the CDISC/NCI unit code is given as a translation: a `valueQuantity` with the same `value`, the unit text, `system = http://www.cdisc.org` and the code (e.g. `C49671`).",
 Evidence variable id,Is not an identifier (the id of the resource can change when you move the resource around…),r4:orange r5:orange r6:orange,,
 Evidence classifier (note that questionnaires should get another code / not taken care of yet),classifier is specified starting from R6. Extension to be defined,"r4:red
-notes:orange",Agreed.,
+notes:orange",We will use 'http://hl7.org/fhir/5.0/StructureDefinition/extension-EvidenceVariable.category',
 Contained PractitionerRole id,,r4:orange r5:orange r6:orange,,
 Contained PractitionerRole id — primary-investigator,,r4:orange r5:orange r6:orange,,
 Intervention evidence variable id,,r4:orange r5:orange r6:orange,,

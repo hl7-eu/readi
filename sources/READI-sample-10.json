@@ -19,28 +19,30 @@
         "title": "ENERGIZE: Engagement With a Nurturing Exercise Routine for Greater Improvement in Zest and Energy on Enhertu: A Single-Center Pilot Study",
         "description": "The goal of this study is to test the efficacy of using a 12-week, home-based, unsupervised aerobic and resistance training exercise program for changes in cancer-related fatigue in patients with metastatic breast cancer who are receiving Enhertu.",
         "meta": {
-          "lastUpdated": "2026-11-12T06:54:46Z",
+          "lastUpdated": "2026-12-07T13:24:39Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
         },
+        "condition": [
+          {
+            "text": "Breast Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D001943",
+                "display": "Breast Neoplasms"
+              }
+            ]
+          }
+        ],
         "identifier": [
           {
             "use": "official",
             "value": "NCT07203378",
-            "system": "http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov",
+            "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
-            },
-            "type": {
-              "text": "study identifier"
-            }
-          },
-          {
-            "use": "official",
-            "value": "HCI194215",
-            "assigner": {
-              "display": "University of Utah"
             }
           }
         ],
@@ -155,6 +157,33 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2026-08-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "update-submission",
                       "display": "Update submission"
                     }
@@ -209,33 +238,6 @@
                   "coding": [
                     {
                       "system": "http://hl7.org/fhir/research-study-registration-activity",
-                      "code": "record-verification",
-                      "display": "Record Verification"
-                    }
-                  ]
-                }
-              },
-              {
-                "url": "actual",
-                "valueBoolean": true
-              },
-              {
-                "url": "period",
-                "valuePeriod": {
-                  "end": "2026-08-30"
-                }
-              }
-            ]
-          },
-          {
-            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
-            "extension": [
-              {
-                "url": "activity",
-                "valueCodeableConcept": {
-                  "coding": [
-                    {
-                      "system": "http://hl7.org/fhir/research-study-registration-activity",
                       "code": "primary-outcome-data-collection",
                       "display": "Primary outcome data collection"
                     }
@@ -249,7 +251,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-11-30"
+                  "end": "2027-11-03"
                 }
               }
             ]
@@ -1118,7 +1120,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2026-08-30"
+                  "end": "2026-08-03"
                 }
               }
             ]
@@ -1173,7 +1175,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2027-11-30"
+                  "end": "2027-11-03"
                 }
               }
             ]
@@ -1201,7 +1203,7 @@
               {
                 "url": "period",
                 "valuePeriod": {
-                  "end": "2028-11-30"
+                  "end": "2028-11-03"
                 }
               }
             ]
@@ -1560,9 +1562,9 @@
         "primaryPurposeType": {
           "coding": [
             {
-              "system": "http://terminology.hl7.org/CodeSystem/research-study-prim-purp-type",
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "treatment",
-              "display": "Treatment"
+              "display": "Treatment Study"
             }
           ]
         },
@@ -1822,7 +1824,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-11-12T06:54:46Z",
+    "lastUpdated": "2026-12-07T13:24:39Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]
