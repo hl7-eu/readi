@@ -12,7 +12,7 @@
         "title": "A Phase III, Randomised, Double-blind, Two-arm Study to Investigate the Efficacy and Safety of Treatment With CHF10196 Tablets (Florensocatib) Compared With Placebo for up to 78 Weeks, Followed by an Open-label Extension, in Male and Female Participants 12 to 85 Years of Age With Bronchiectasis",
         "description": "This study aims to find out whether the tablet CHF10196 is safe and effective for people with non-cystic fibrosis bronchiectasis, a long-term lung disease that causes widened airways, mucus buildup, infections, and flare ups of symptoms. The main goal is to see whether CHF10196 can reduce the number of lung flareups each year compared with placebo. The study will also assess whether it can improve lung function, quality of life, and overall safety.\n\nThe study has two phases. In the first phase, participants receive either CHF10196 tablets or placebo without knowing which one they are taking. In the second phase, all participants receive CHF10196 so its long-term safety can be further studied. Adults aged 18 to 85 years and adolescents aged 12 to under 18 years can take part, while continuing their usual stable bronchiectasis treatment.\n\nUp to about 2.5 years of participation are planned. Around 904 participants will be enrolled, with regular clinic visits and phone check ins. In the first phase, participants take either CHF10196 or inactive tablets once daily; in the second phase, everyone takes CHF10196 once daily. Temporary treatment interruptions are allowed if needed, and participants who stop treatment early may still continue study visits, depending on the study phase.",
         "meta": {
-          "lastUpdated": "2026-12-07T13:24:53Z",
+          "lastUpdated": "2026-12-08T12:58:33Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -582,10 +582,36 @@
         "identifier": [
           {
             "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
             "value": "NCT07577804",
             "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "CLI-10196AA1-02",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/4111cefc-59d6-11f1-8c96-06f8a75ca395",
+            "assigner": {
+              "display": "Chiesi Farmaceutici S.p.A."
             }
           }
         ],
@@ -14033,7 +14059,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-07T13:24:53Z",
+    "lastUpdated": "2026-12-08T12:58:33Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

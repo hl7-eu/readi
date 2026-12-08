@@ -59,11 +59,8 @@ ALIASES = {
 # Rows with no single USDM class.attribute: where the JSONata takes the value from (shown in green).
 EV_BC = ("the BiomedicalConcept referenced by the Endpoint (extension EndpointReference/v1/forAssessment)")
 RELATED = {
-    "Study Identifier system": "StudyIdentifier.scopeId: label of the assigning Organization, looked up in a "
-                               "table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks); "
-                               "Roche protocol numbers are Roche's own identifiers"
-                               ", with the system http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number",
-    "Identifier use": "StudyIdentifier.scopeId: \"official\" when the assigning Organization is a known ",
+    "Identifier use": "StudyIdentifier.scopeId: \"official\" when the assigning Organization is a known registry "
+                      "or has the StudyRole Sponsor (C70793)",
     "Group references": "the ExpectedResponse and ExpResponseNode extensions linked to the EligibilityCriterion: "
                         "reference to the contained Group of the root ExpResponseNode",
     "Group timing context - direct": "ExpectedResponse.atTiming of the EligibilityCriterion (when it has no "

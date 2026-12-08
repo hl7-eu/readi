@@ -30,10 +30,11 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Study Identifier</td><td>StudyIdentifier.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>value</td><td>Study Identifier FHIR type (ResearchStudy.identifier.type.text) has been removed from the mapping: Identifier.type is optional and USDM StudyIdentifier carries no type</td></tr>
+<tr><td>Study Identifier</td><td>StudyIdentifier.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>value</td><td>Two kinds of identifiers are exported: registry identifiers (scope Organization label is a known registry: ClinicalTrials.gov, CTIS, WHO, EudraCT, ISRCTN, DRKS; known label spellings are normalised first) and sponsor protocol identifiers (scope Organization has the StudyRole Sponsor, C70793). Other identifiers are not exported.</td></tr>
 <tr><td>Study Identifier Organization</td><td>StudyIdentifier.<wbr/>scope</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>assigner.<wbr/>display</td><td></td></tr>
-<tr><td>Study Identifier system</td><td><span style="background-color: #e6f4e6;">Related to StudyIdentifier.scopeId: label of the assigning Organization, looked up in a table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks); Roche protocol numbers are Roche's own identifiers, with the system http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number</span></td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>system</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was 'NCT identifier system', fixed to http://terminology.hl7.org/NamingSystem/ClinicalTrials-Gov for NCT ids only): the system is now looked up from the label of the assigning organization (scopeId) in a table of registries (clinicaltrials.gov, ctis, who, isrctn, eudract, drks), plus a READI system for Roche protocol numbers; identifiers from other organizations get no system. USDM attribute not given in the CSVs (derived from StudyIdentifier.scopeId), so the USDM cell shows to-be-specified</td></tr>
-<tr><td>Identifier use</td><td><span style="background-color: #e6f4e6;">Related to StudyIdentifier.scopeId: "official" when the assigning Organization is a known </span></td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>use</td><td style="background-color: #ffd8a8;">Changed in commit f8b1e87 (was fixed 'official' on every identifier): 'official' is now set only on identifiers whose assigning organization is one of the known registries or Roche. Fixed value, but USDM class and attribute are not given in the CSVs, so the USDM cell shows to-be-specified</td></tr>
+<tr><td>Study Identifier system</td><td>StudyIdentifier.<wbr/>scopeId</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>system</td><td>Registry identifiers: the registry system (ClinicalTrials.gov: https://clinicaltrials.gov/nctid, the preferred URI of the HL7 NamingSystem). Sponsor protocol identifiers: https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/&lt;Organization.id&gt;, a READi system per sponsor (for READi USDM the id is the READi organization uuid; the URL returns the organization name and address). Replaces the Roche-only system http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number.</td></tr>
+<tr><td>Study Identifier type</td><td>StudyIdentifier.<wbr/>scopeId</td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>type.<wbr/>coding</td><td>Identifier.type, coded with the NCI Thesaurus: C98714 'Clinical Trial Registry Identifier' for registry identifiers, C132351 'Sponsor Protocol Identifier' for sponsor protocol identifiers.</td></tr>
+<tr><td>Identifier use</td><td><span style="background-color: #e6f4e6;">Related to StudyIdentifier.scopeId: "official" when the assigning Organization is a known registry or has the StudyRole Sponsor (C70793)</span></td><td colspan="3">ResearchStudy.<wbr/>identifier.<wbr/>use</td><td>'official' on both registry and sponsor protocol identifiers. Fixed value, but the USDM attribute is not given in the CSVs, so the USDM cell shows to-be-specified</td></tr>
 </tbody>
 </table>
 </div>
@@ -397,15 +398,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 </thead>
 <tbody>
 <tr><td>Study Design masking (masked roles → SEVCO blinding codes)</td><td>StudyRole.<wbr/>masking</td><td colspan="3">ResearchStudy.<wbr/>studyDesign</td><td></td></tr>
-<tr><td>Associated party name — lead-sponsor (organization label)</td><td>StudyRole.<wbr/>label</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
-<tr><td>Associated party name — co-sponsor (organization label)</td><td>StudyRole.<wbr/>label</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
-<tr><td>Associated party reference (points to contained PractitionerRole)</td><td>StudyRole.<wbr/>id</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>reference</td><td></td></tr>
-<tr><td>Associated party reference type</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"PractitionerRole"</code> (only when code.code = "EXT0003")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>type</td><td></td></tr>
-<tr><td>Contained PractitionerRole organization display (role label)</td><td>StudyRole.<wbr/>label</td><td colspan="3">PractitionerRole.<wbr/>organization.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party reference — primary-investigator (points to contained PractitionerRole)</td><td>StudyRole.<wbr/>id</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>reference</td><td></td></tr>
-<tr><td>Associated party reference type — primary-investigator</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"PractitionerRole"</code> (only when code.code = "C19924")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>type</td><td></td></tr>
-<tr><td>Contained PractitionerRole organization display — primary-investigator (role label)</td><td>StudyRole.<wbr/>label</td><td colspan="3">PractitionerRole.<wbr/>organization.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party name — collaborator (organization label)</td><td>StudyRole.<wbr/>label</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
+<tr><td>Associated party role</td><td>StudyRole.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding</td><td></td></tr>
 </tbody>
 </table>
 </div>
@@ -425,7 +418,7 @@ This mapping is a work in progress: it has not been validated yet and may change
 </table>
 </div>
 
-### Code
+### Organization / AssignedPerson
 
 <div class="mapping-scroll">
 <table class="grid">
@@ -435,27 +428,22 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Associated party role code — lead-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party role display — lead-sponsor</td><td>Code.<wbr/>decode</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role system — lead-sponsor</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://hl7.org/fhir/research-study-party-role"</code> (only when code.code = "C70793")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party organization type system — lead-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party organization type code — lead-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party organization type display — lead-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role code — co-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party role display — co-sponsor</td><td>Code.<wbr/>decode</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role system — co-sponsor</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://hl7.org/fhir/research-study-party-role"</code> (only when code.code = "C215669")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party organization type system — co-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party organization type code — co-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party organization type display — co-sponsor</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role code</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party role display</td><td>Code.<wbr/>decode</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role system</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://hl7.org/fhir/research-study-party-role"</code> (only when code.code = "EXT0003")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party role code — primary-investigator</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party role display — primary-investigator</td><td>Code.<wbr/>decode</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role system — primary-investigator</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://hl7.org/fhir/research-study-party-role"</code> (only when code.code = "C19924")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>system</td><td></td></tr>
-<tr><td>Associated party role code — collaborator</td><td>Code.<wbr/>code</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>code</td><td></td></tr>
-<tr><td>Associated party role display — collaborator</td><td>Code.<wbr/>decode</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party role system — collaborator</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"http://hl7.org/fhir/research-study-party-role"</code> (only when code.code = "EXT0004")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>role.<wbr/>coding.<wbr/>system</td><td></td></tr>
+<tr><td>Associated party name (organization label / assigned person name)</td><td>Organization / AssignedPerson.<wbr/>label / personName.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
+</tbody>
+</table>
+</div>
+
+### Organization
+
+<div class="mapping-scroll">
+<table class="grid">
+<colgroup><col class="c-item"/><col class="c-usdm"/><col class="c-fhir"/><col class="c-fhir"/><col class="c-fhir"/><col class="c-notes"/></colgroup>
+<thead>
+<tr><th rowspan="2">Item</th><th rowspan="2">USDM class.attribute</th><th colspan="3">FHIR resourceType.path</th><th rowspan="2">Notes</th></tr>
+<tr><th>R4</th><th>R5</th><th>R6</th></tr>
+</thead>
+<tbody>
+<tr><td>Associated party organization type (classifier)</td><td>Organization.<wbr/>type</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>classifier[0].<wbr/>coding</td><td></td></tr>
 </tbody>
 </table>
 </div>
@@ -470,12 +458,11 @@ This mapping is a work in progress: it has not been validated yet and may change
 <tr><th>R4</th><th>R5</th><th>R6</th></tr>
 </thead>
 <tbody>
-<tr><td>Associated party name (assigned person)</td><td>AssignedPerson.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
-<tr><td>Contained PractitionerRole code text (assigned person job title)</td><td>AssignedPerson.<wbr/>jobTitle</td><td colspan="3">PractitionerRole.<wbr/>code.<wbr/>text</td><td></td></tr>
-<tr><td>Contained PractitionerRole practitioner display (assigned person name)</td><td>AssignedPerson.<wbr/>text</td><td colspan="3">PractitionerRole.<wbr/>practitioner.<wbr/>display</td><td></td></tr>
-<tr><td>Associated party name — primary-investigator (assigned person)</td><td>AssignedPerson.<wbr/>text</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>name</td><td></td></tr>
-<tr><td>Contained PractitionerRole code text — primary-investigator (job title)</td><td>AssignedPerson.<wbr/>jobTitle</td><td colspan="3">PractitionerRole.<wbr/>code.<wbr/>text</td><td></td></tr>
-<tr><td>Contained PractitionerRole practitioner display — primary-investigator (assigned person name)</td><td>AssignedPerson.<wbr/>text</td><td colspan="3">PractitionerRole.<wbr/>practitioner.<wbr/>display</td><td></td></tr>
+<tr><td>Associated party reference (points to the PractitionerRole of the assigned person)</td><td>AssignedPerson.<wbr/>id</td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>reference</td><td></td></tr>
+<tr><td>Associated party reference type</td><td><span style="background-color: #e6f4e6;">Fixed value (not read from USDM): <code>"PractitionerRole"</code> (only when code.code in ["C19924", "C25936", "EXT0003")</span></td><td colspan="3">ResearchStudy.<wbr/>associatedParty.<wbr/>party.<wbr/>type</td><td></td></tr>
+<tr><td>PractitionerRole code text (assigned person job title)</td><td>AssignedPerson.<wbr/>jobTitle</td><td colspan="3">PractitionerRole.<wbr/>code.<wbr/>text</td><td></td></tr>
+<tr><td>PractitionerRole organization display (organization of the assigned person)</td><td>AssignedPerson.<wbr/>organizationId</td><td colspan="3">PractitionerRole.<wbr/>organization.<wbr/>display</td><td></td></tr>
+<tr><td>PractitionerRole practitioner display (assigned person name)</td><td>AssignedPerson.<wbr/>personName.<wbr/>text</td><td colspan="3">PractitionerRole.<wbr/>practitioner.<wbr/>display</td><td></td></tr>
 </tbody>
 </table>
 </div>

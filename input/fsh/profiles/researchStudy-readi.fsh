@@ -70,8 +70,11 @@ Description: "This profile describes a clinical study (e.g. a clinical trial) fo
 * condition.coding ^requirements = "USDM: Indication.codes"
 * identifier.value ^requirements = "USDM: StudyIdentifier.text"
 * identifier.assigner.display ^requirements = "USDM: StudyIdentifier.scope"
-* identifier.system ^requirements = "USDM: StudyIdentifier.to-be-specified"
-* identifier.use ^requirements = "USDM: to-be-specified.to-be-specified"
+* identifier.system ^requirements = "USDM: StudyIdentifier.scopeId"
+* identifier.system ^comment = "Registry identifiers use the registry system (e.g. https://clinicaltrials.gov/nctid, https://euclinicaltrials.eu/clinicalTrialId). Sponsor protocol identifiers use a READi system per sponsor organization: https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/<organization id>."
+* identifier.type ^requirements = "USDM: StudyIdentifier.scopeId"
+* identifier.type ^comment = "NCI Thesaurus (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl): C98714 Clinical Trial Registry Identifier, or C132351 Sponsor Protocol Identifier."
+* identifier.use ^requirements = "USDM: StudyIdentifier.scopeId"
 * primaryPurposeType from $research-study-purpose-type-vs (extensible)
 * title ^requirements = "USDM: StudyTitle.text"
 * objective.name ^requirements = "USDM: Objective.text"
@@ -84,6 +87,5 @@ Description: "This profile describes a clinical study (e.g. a clinical trial) fo
 * site ^requirements = "USDM: StudySite.id"
 * enrollment ^requirements = "USDM: to-be-specified.to-be-specified"
 // Mapped elements without an R4 element or R5 cross-version extension (no requirement assigned):
-// ResearchStudy.identifier.codeableConcept.text <- USDM: StudyIdentifier.to-be-specified (not a FHIR element (identifier.type.text?))
 // ResearchStudy.label.language <- USDM: StudyTitle.extension (R5 ResearchStudy.label has no language)
 // ResearchStudy.purposeType.coding <- USDM: InterventionalStudyDesign.intentTypes; InterventionalStudyDesign.subTypes (not an R5 element (primaryPurposeType?))

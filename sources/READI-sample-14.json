@@ -124,7 +124,7 @@
         "title": "Phase 1/2 Dose Determination and Dose Expansion Study of Cobolimab in Combination with Dostarlimab in Pediatric and Young Adult Participants with Newly Diagnosed and Relapsed/Refractory Tumors (POPSTAR)",
         "description": "The goal of this interventional study is to determine the strength of cobolimab and dostarlimab that is most tolerated in children and young adults who have advanced solid tumors. This study also aims: (a) to check if it is safe to use cobolimab and dostarlimab combination in children and young adults, (b) to see how to manage the side effects that may occur, and (c) the effect of this treatment in participants",
         "meta": {
-          "lastUpdated": "2026-12-07T13:25:17Z",
+          "lastUpdated": "2026-12-08T12:58:57Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -234,6 +234,15 @@
         "identifier": [
           {
             "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
             "value": "2024-511350-41-00",
             "system": "https://euclinicaltrials.eu/clinicalTrialId",
             "assigner": {
@@ -242,10 +251,53 @@
           },
           {
             "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
             "value": "NCT06521567",
             "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "2024-511350-41-00",
+            "system": "https://euclinicaltrials.eu/clinicalTrialId",
+            "assigner": {
+              "display": "EU CT Number"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "219451",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/022cdc8c-6e43-11f1-aed0-025cceb6f5ab",
+            "assigner": {
+              "display": "Glaxosmithkline Research & Development Limited"
             }
           }
         ],
@@ -4279,7 +4331,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-07T13:25:17Z",
+    "lastUpdated": "2026-12-08T12:58:57Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

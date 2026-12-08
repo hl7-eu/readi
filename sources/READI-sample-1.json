@@ -599,7 +599,7 @@
         "title": "Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)",
         "description": "Before enrolling participants, each country was assigned to either cohort 1 (patients receiving only darbepoetin alfa) or cohort 2 (patients receiving any ESA). Cohort 2 was assigned only to those countries in which local regulations did not permit observational study participation by patients receiving a specific agent in a drug class.",
         "meta": {
-          "lastUpdated": "2026-12-07T13:25:19Z",
+          "lastUpdated": "2026-12-08T12:59:00Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -739,10 +739,36 @@
         "identifier": [
           {
             "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
             "value": "NCT01444456",
             "system": "https://clinicaltrials.gov/nctid",
             "assigner": {
               "display": "ClinicalTrials.gov"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "20101123",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/3f756536-59b8-11f1-88c9-06f8a75ca395",
+            "assigner": {
+              "display": "Amgen"
             }
           }
         ],
@@ -4363,7 +4389,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-07T13:25:19Z",
+    "lastUpdated": "2026-12-08T12:59:00Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

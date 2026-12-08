@@ -18,7 +18,7 @@
         "status": "active",
         "title": "Bio-equivalence of Rosuvastatin 10 mg",
         "meta": {
-          "lastUpdated": "2026-12-07T13:26:26Z",
+          "lastUpdated": "2026-12-08T13:00:09Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -26,10 +26,36 @@
         "identifier": [
           {
             "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
             "value": "2023-509661-21-00",
             "system": "https://euclinicaltrials.eu/clinicalTrialId",
             "assigner": {
               "display": "CTIS"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "2023-509661-21-00",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/a4a0e800-59d0-11f1-a711-06f8a75ca395",
+            "assigner": {
+              "display": "Erasmus Universitair Medisch Centrum Rotterdam (Erasmus MC)"
             }
           }
         ],
@@ -483,7 +509,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-07T13:26:26Z",
+    "lastUpdated": "2026-12-08T13:00:09Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

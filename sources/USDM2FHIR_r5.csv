@@ -5,7 +5,8 @@ Study Identifier,"(
   $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
     $label := $lowercase($sv.organizations[id=$id.scopeId].label);
-    ($lookup($systems, $label) or $contains($label, ""roche"")) ? {$id.id: $id.text}
+    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
+    ($lookup($systems, $label) or $isSponsor) ? {$id.id: $id.text}
   )
 )",ResearchStudy,identifier.value,identifier,StudyIdentifier,text
 Study Identifier Organization,"(
@@ -13,23 +14,35 @@ Study Identifier Organization,"(
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
     $org := $sv.organizations[id=$id.scopeId];
     $label := $lowercase($org.label);
-    ($lookup($systems, $label) or $contains($label, ""roche"")) ? {$id.id: $org.label}
+    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
+    ($lookup($systems, $label) or $isSponsor) ? {$id.id: $org.label}
   )
 )",ResearchStudy,identifier.assigner.display,identifier,StudyIdentifier,scope
 Study Identifier system,"(
   $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
-    $label := $lowercase($sv.organizations[id=$id.scopeId].label);
-    $system := $lookup($systems, $label);
+    $system := $lookup($systems, $lowercase($sv.organizations[id=$id.scopeId].label));
+    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
     $system ? {$id.id: $system} :
-      $contains($label, ""roche"") ? {$id.id: ""http://hl7.eu/fhir/ig/readi/sid/roche-protocol-number""}
+      $isSponsor ? {$id.id: ""https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/"" & $id.scopeId}
   )
-)",ResearchStudy,identifier.system,identifier,StudyIdentifier,
+)",ResearchStudy,identifier.system,identifier,StudyIdentifier,scopeId
+Study Identifier type,"(
+  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
+  $nci := ""http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"";
+  (study.versions)@$sv.$sv.studyIdentifiers@$id.(
+    $system := $lookup($systems, $lowercase($sv.organizations[id=$id.scopeId].label));
+    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
+    $system ? {$id.id: {""system"": $nci, ""code"": ""C98714"", ""display"": ""Clinical Trial Registry Identifier""}} :
+      $isSponsor ? {$id.id: {""system"": $nci, ""code"": ""C132351"", ""display"": ""Sponsor Protocol Identifier""}}
+  )
+)",ResearchStudy,identifier.type.coding,identifier,StudyIdentifier,scopeId
 Identifier use,"(
   $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
     $label := $lowercase($sv.organizations[id=$id.scopeId].label);
-    ($lookup($systems, $label) or $contains($label, ""roche"")) ? {$id.id: ""official""}
+    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
+    ($lookup($systems, $label) or $isSponsor) ? {$id.id: ""official""}
   )
 )",ResearchStudy,identifier.use,identifier,,
 Study titles,study.versions.titles.{id: text},ResearchStudy,label.value,label,StudyTitle,text
@@ -52,12 +65,20 @@ Translated title type,"study.versions.titles@$tt.($tt.extensionAttributes.extens
 Translated title language,"study.versions.titles@$tt.($tt.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/Translation/v1/Instance""])@$tr.
 {$tr.id: $tr.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/Translation/v1/Instance/language""].valueCode.code}",ResearchStudy,label.language,label,StudyTitle,extension
 Study description,"study.{""study-description"": description}",ResearchStudy,description,,Study,description
-Minimum Age text,"{""id01"": ""Minimum Age: "" & $min([study.versions.studyDesigns.population.plannedAge.minValue.value,study.versions.studyDesigns.population.cohorts.plannedAge.minValue.value]) &
-"" "" & $distinct(study.versions.studyDesigns.population.plannedAge.minValue.unit.standardCode.decode) &""s""
-&  $substring($distinct(study.versions.studyDesigns.population.cohorts.plannedAge.minValue.unit.standardCode.decode),0,1)}",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
-Maximum Age text,"{""id02"": ""Maximum Age: "" & $max([study.versions.studyDesigns.population.plannedAge.maxValue.value,study.versions.studyDesigns.population.cohorts.plannedAge.maxValue.value]) &
-"" "" & $distinct(study.versions.studyDesigns.population.plannedAge.maxValue.unit.standardCode.decode) &""s""
-&  $substring($distinct(study.versions.studyDesigns.population.cohorts.plannedAge.maxValue.unit.standardCode.decode),0,1)}",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
+Minimum Age text,"(
+  /* shortcut: assumes the same age unit on population and cohorts; compare in days if units ever differ */
+  $ages := study.versions.studyDesigns.population.[plannedAge, cohorts.plannedAge].minValue[$exists(value)];
+  $v := $min($ages.value);
+  $u := $ages[value = $v][0].unit.standardCode.decode;
+  $exists($v) ? {""id01"": ""Minimum Age: "" & $v & ($u ? "" "" & $u & ""s"" : """")}
+)",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
+Maximum Age text,"(
+  /* shortcut: assumes the same age unit on population and cohorts; compare in days if units ever differ */
+  $ages := study.versions.studyDesigns.population.[plannedAge, cohorts.plannedAge].maxValue[$exists(value)];
+  $v := $max($ages.value);
+  $u := $ages[value = $v][0].unit.standardCode.decode;
+  $exists($v) ? {""id02"": ""Maximum Age: "" & $v & ($u ? "" "" & $u & ""s"" : """")}
+)",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
 Includes females code (cohort definitions not included),"""C16576"" in study.versions.studyDesigns.population.plannedSex.code ? {""f01"": {""coding"": {
         ""code"": ""includes-females"",
         ""display"": ""Includes female subjects"",
@@ -595,7 +616,9 @@ Study Design type (from studyType),"study.versions.studyDesigns.studyType.(
 Study Design cohort design (from intervention model),"study.versions.studyDesigns.(
   $Recode := function($c) {
     $c = ""C82640"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01016"", ""display"": ""uncontrolled cohort design""} :
+    $c = ""C142568"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01016"", ""display"": ""uncontrolled cohort design""} :
     $c = ""C82639"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01011"", ""display"": ""parallel cohort design""} :
+    $c = ""C82638"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01011"", ""display"": ""parallel cohort design""} :
     $c = ""C82637"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01012"", ""display"": ""crossover cohort design""} :
     null
   };
@@ -619,10 +642,11 @@ Study Design observational model (from observational model),"study.versions.stud
 Study Design allocation (randomized/non-randomized characteristic),"study.versions.studyDesigns.(
   $Recode := function($c) {
     $c = ""C46079"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01003"", ""display"": ""randomized assignment""} :
+    $c = ""C147145"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01007"", ""display"": ""stratified randomization""} :
     $c = ""C93043"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01005"", ""display"": ""non-randomized assignment""} :
     null
   };
-  $alloc := characteristics[code = ""C46079"" or code = ""C93043""];
+  $alloc := characteristics[code in [""C46079"", ""C147145"", ""C93043""]][0];
   $sevco := $Recode($alloc.code);
   $sevco ? {id & ""_allocation"": {""coding"": [$sevco]}} : null
 )",ResearchStudy,studyDesign,studyDesign,StudyDesign,characteristics
@@ -633,7 +657,7 @@ Study Design masking (masked roles → SEVCO blinding codes),"study.versions.rol
   $Recode := function($c) {
     $c = ""C41189"" ? {""code"": ""SEVCO:01060"", ""display"": ""Blinding of study participants""} :
     $c = ""C17445"" ? {""code"": ""SEVCO:01061"", ""display"": ""Blinding of intervention providers""} :
-    $c = ""C25936"" ? {""code"": ""SEVCO:01063"", ""display"": ""Blinding of investigators""} :
+    $c = ""C25936"" ? {""code"": ""SEVCO:01063"", ""display"": ""Blinding of data analysts""} :
     $c = ""C207599"" ? {""code"": ""SEVCO:01062"", ""display"": ""Blinding of outcome assessors""} :
     null
   };
@@ -672,62 +696,34 @@ Extension age range (artifact-useContext from plannedAge),"study.versions.studyD
     }
   }} : null
 )",ResearchStudy,extension,extension,StudyDesignPopulation,plannedAge
-Associated party name — lead-sponsor (organization label),"study.versions.roles[code.code = ""C70793""].{id: label}",ResearchStudy,associatedParty.name,associatedParty,StudyRole,label
-Associated party role code — lead-sponsor,"study.versions.roles[code.code = ""C70793""].{id: ""lead-sponsor""}",ResearchStudy,associatedParty.role.coding.code,associatedParty,Code,code
-Associated party role display — lead-sponsor,"study.versions.roles[code.code = ""C70793""].{id: ""lead-sponsor""}",ResearchStudy,associatedParty.role.coding.display,associatedParty,Code,decode
-Associated party role system — lead-sponsor,"study.versions.roles[code.code = ""C70793""].{id: ""http://hl7.org/fhir/research-study-party-role""}",ResearchStudy,associatedParty.role.coding.system,associatedParty,,
-Associated party organization type system — lead-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C70793""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    ($t in [""EXT0015"", ""C54149""] or $t = ""C18240"" or $t = ""C199144"") ? ""http://hl7.org/fhir/research-study-party-organization-type"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.system,associatedParty,Code,code
-Associated party organization type code — lead-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C70793""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    $t in [""EXT0015"", ""C54149""] ? ""industry"" : $t = ""C18240"" ? ""academic"" : $t = ""C199144"" ? ""government"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.code,associatedParty,Code,code
-Associated party organization type display — lead-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C70793""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    $t in [""EXT0015"", ""C54149""] ? ""Industry"" : $t = ""C18240"" ? ""Academic"" : $t = ""C199144"" ? ""Government"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.display,associatedParty,Code,code
-Associated party name — co-sponsor (organization label),"study.versions.roles[code.code = ""C215669""].{id: label}",ResearchStudy,associatedParty.name,associatedParty,StudyRole,label
-Associated party role code — co-sponsor,"study.versions.roles[code.code = ""C215669""].{id: ""sponsor""}",ResearchStudy,associatedParty.role.coding.code,associatedParty,Code,code
-Associated party role display — co-sponsor,"study.versions.roles[code.code = ""C215669""].{id: ""sponsor""}",ResearchStudy,associatedParty.role.coding.display,associatedParty,Code,decode
-Associated party role system — co-sponsor,"study.versions.roles[code.code = ""C215669""].{id: ""http://hl7.org/fhir/research-study-party-role""}",ResearchStudy,associatedParty.role.coding.system,associatedParty,,
-Associated party organization type system — co-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C215669""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    ($t in [""EXT0015"", ""C54149""] or $t = ""C18240"" or $t = ""C199144"") ? ""http://hl7.org/fhir/research-study-party-organization-type"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.system,associatedParty,Code,code
-Associated party organization type code — co-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C215669""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    $t in [""EXT0015"", ""C54149""] ? ""industry"" : $t = ""C18240"" ? ""academic"" : $t = ""C199144"" ? ""government"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.code,associatedParty,Code,code
-Associated party organization type display — co-sponsor,"study.versions@$sv.$sv.roles@$r.$r[code.code = ""C215669""].{id: (
-    $t := $sv.organizations[id in $r.organizationIds][0].type.code;
-    $t in [""EXT0015"", ""C54149""] ? ""Industry"" : $t = ""C18240"" ? ""Academic"" : $t = ""C199144"" ? ""Government"" : null
-  )}",ResearchStudy,associatedParty.classifier.coding.display,associatedParty,Code,code
-Associated party name (assigned person),"study.versions.roles[code.code = ""EXT0003""].{id: assignedPersons[0].text}",ResearchStudy,associatedParty.name,associatedParty,AssignedPerson,text
-Associated party role code,"study.versions.roles[code.code = ""EXT0003""].{id: ""sponsor-investigator""}",ResearchStudy,associatedParty.role.coding.code,associatedParty,Code,code
-Associated party role display,"study.versions.roles[code.code = ""EXT0003""].{id: ""sponsor-investigator""}",ResearchStudy,associatedParty.role.coding.display,associatedParty,Code,decode
-Associated party role system,"study.versions.roles[code.code = ""EXT0003""].{id: ""http://hl7.org/fhir/research-study-party-role""}",ResearchStudy,associatedParty.role.coding.system,associatedParty,,
-Associated party reference (points to contained PractitionerRole),"study.versions.roles[code.code = ""EXT0003""].{id: ""#"" & id}",ResearchStudy,associatedParty.party.reference,associatedParty,StudyRole,id
-Associated party reference type,"study.versions.roles[code.code = ""EXT0003""].{id: ""PractitionerRole""}",ResearchStudy,associatedParty.party.type,associatedParty,,
-Contained PractitionerRole id,"study.versions.roles[code.code = ""EXT0003""].{id: id}",PractitionerRole,id,,StudyRole,id
-Contained PractitionerRole code text (assigned person job title),"study.versions.roles[code.code = ""EXT0003""].{id: assignedPersons[0].jobTitle}",PractitionerRole,code.text,code,AssignedPerson,jobTitle
-Contained PractitionerRole organization display (role label),"study.versions.roles[code.code = ""EXT0003""].{id: label}",PractitionerRole,organization.display,,StudyRole,label
-Contained PractitionerRole practitioner display (assigned person name),"study.versions.roles[code.code = ""EXT0003""].{id: assignedPersons[0].text}",PractitionerRole,practitioner.display,,AssignedPerson,text
-Associated party name — primary-investigator (assigned person),"study.versions.roles[code.code = ""C19924""].{id: assignedPersons[0].text}",ResearchStudy,associatedParty.name,associatedParty,AssignedPerson,text
-Associated party role code — primary-investigator,"study.versions.roles[code.code = ""C19924""].{id: ""primary-investigator""}",ResearchStudy,associatedParty.role.coding.code,associatedParty,Code,code
-Associated party role display — primary-investigator,"study.versions.roles[code.code = ""C19924""].{id: ""primary-investigator""}",ResearchStudy,associatedParty.role.coding.display,associatedParty,Code,decode
-Associated party role system — primary-investigator,"study.versions.roles[code.code = ""C19924""].{id: ""http://hl7.org/fhir/research-study-party-role""}",ResearchStudy,associatedParty.role.coding.system,associatedParty,,
-Associated party reference — primary-investigator (points to contained PractitionerRole),"study.versions.roles[code.code = ""C19924""].{id: ""#"" & id}",ResearchStudy,associatedParty.party.reference,associatedParty,StudyRole,id
-Associated party reference type — primary-investigator,"study.versions.roles[code.code = ""C19924""].{id: ""PractitionerRole""}",ResearchStudy,associatedParty.party.type,associatedParty,,
-Contained PractitionerRole id — primary-investigator,"study.versions.roles[code.code = ""C19924""].{id: id}",PractitionerRole,id,,StudyRole,id
-Contained PractitionerRole code text — primary-investigator (job title),"study.versions.roles[code.code = ""C19924""].{id: assignedPersons[0].jobTitle}",PractitionerRole,code.text,code,AssignedPerson,jobTitle
-Contained PractitionerRole organization display — primary-investigator (role label),"study.versions.roles[code.code = ""C19924""].{id: label}",PractitionerRole,organization.display,,StudyRole,label
-Contained PractitionerRole practitioner display — primary-investigator (assigned person name),"study.versions.roles[code.code = ""C19924""].{id: assignedPersons[0].text}",PractitionerRole,practitioner.display,,AssignedPerson,text
-Associated party name — collaborator (organization label),"study.versions.roles[code.code = ""EXT0004""].{id: label}",ResearchStudy,associatedParty.name,associatedParty,StudyRole,label
-Associated party role code — collaborator,"study.versions.roles[code.code = ""EXT0004""].{id: ""collaborator""}",ResearchStudy,associatedParty.role.coding.code,associatedParty,Code,code
-Associated party role display — collaborator,"study.versions.roles[code.code = ""EXT0004""].{id: ""collaborator""}",ResearchStudy,associatedParty.role.coding.display,associatedParty,Code,decode
-Associated party role system — collaborator,"study.versions.roles[code.code = ""EXT0004""].{id: ""http://hl7.org/fhir/research-study-party-role""}",ResearchStudy,associatedParty.role.coding.system,associatedParty,,
+Associated party name (organization label / assigned person name),"study.versions@$sv.$append(
+  $sv.roles[code.code in [""C70793"", ""C215669"", ""EXT0004""]].($r := $; $o := $sv.organizations[id in $r.organizationIds][0].label; {$r.id: $o ? $o : $r.label}),
+  $sv.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: personName.text}
+)",ResearchStudy,associatedParty.name,associatedParty,Organization / AssignedPerson,label / personName.text
+Associated party role,"study.versions@$sv.(
+  $GetCode := function($c) {
+    $c = ""C70793"" ? ""lead-sponsor"" : $c = ""C215669"" ? ""sponsor"" : $c = ""EXT0004"" ? ""collaborator"" :
+    $c in [""C19924"", ""C25936""] ? ""primary-investigator"" : $c = ""EXT0003"" ? ""sponsor-investigator"" : null
+  };
+  $coding := function($c) {{""code"": $GetCode($c), ""display"": $GetCode($c), ""system"": ""http://hl7.org/fhir/research-study-party-role""}};
+  $append(
+    $sv.roles[code.code in [""C70793"", ""C215669"", ""EXT0004""]].{id: $coding(code.code)},
+    $sv.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].($c := code.code; assignedPersons.{id: $coding($c)})
+  )
+)",ResearchStudy,associatedParty.role.coding,associatedParty,StudyRole,code
+Associated party organization type (classifier),"study.versions@$sv.$sv.roles[code.code in [""C70793"", ""C215669"", ""EXT0004""]].(
+  $r := $;
+  $t := $sv.organizations[id in $r.organizationIds][0].type.code;
+  $code := $t in [""EXT0015"", ""C54149""] ? ""industry"" : $t = ""C18240"" ? ""academic"" : $t = ""C199144"" ? ""government"" : null;
+  $display := $t in [""EXT0015"", ""C54149""] ? ""Industry"" : $t = ""C18240"" ? ""Academic"" : $t = ""C199144"" ? ""Government"" : null;
+  $code ? {$r.id: {""code"": $code, ""display"": $display, ""system"": ""http://hl7.org/fhir/research-study-party-organization-type""}}
+)",ResearchStudy,associatedParty.classifier[0].coding,associatedParty,Organization,type
+Associated party reference (points to the PractitionerRole of the assigned person),"study.versions.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: ""#"" & id}",ResearchStudy,associatedParty.party.reference,associatedParty,AssignedPerson,id
+Associated party reference type,"study.versions.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: ""PractitionerRole""}",ResearchStudy,associatedParty.party.type,associatedParty,,
+PractitionerRole id,"study.versions.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: id}",PractitionerRole,id,,AssignedPerson,id
+PractitionerRole code text (assigned person job title),"study.versions.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: jobTitle}",PractitionerRole,code.text,code,AssignedPerson,jobTitle
+PractitionerRole organization display (organization of the assigned person),"study.versions@$sv.$sv.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.($ap := $; {$ap.id: $sv.organizations[id = $ap.organizationId].label})",PractitionerRole,organization.display,,AssignedPerson,organizationId
+PractitionerRole practitioner display (assigned person name),"study.versions.roles[code.code in [""C19924"", ""C25936"", ""EXT0003""]].assignedPersons.{id: personName.text}",PractitionerRole,practitioner.display,,AssignedPerson,personName.text
 Intervention evidence variable id,study.versions.studyInterventions.{id: id},EvidenceVariable,id,,StudyIntervention,id
 Intervention evidence variable meta profile,"study.versions.studyInterventions.{id: ""http://hl7.org/fhir/uv/ebm/StructureDefinition/variable-definition""}",EvidenceVariable,meta.profile,profile,,
 Intervention evidence variable name,study.versions.studyInterventions.{id: label},EvidenceVariable,name,,StudyIntervention,label
