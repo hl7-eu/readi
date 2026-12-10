@@ -24,7 +24,7 @@ Study Identifier system,"(
     $system := $lookup($systems, $lowercase($sv.organizations[id=$id.scopeId].label));
     $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
     $system ? {$id.id: $system} :
-      $isSponsor ? {$id.id: ""https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/"" & $id.scopeId}
+      $isSponsor ? {$id.id: $engineUrl & ""/api/public/fhir/sid/sponsor-protocol/"" & $id.scopeId}
   )
 )",ResearchStudy,identifier.system,identifier,StudyIdentifier,scopeId
 Study Identifier type,"(
