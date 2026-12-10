@@ -15,3 +15,9 @@ Requirements-fromNarrative.json
 .index.json
 /todo/
 /validation-output/
+
+# IG Publisher bootstrap/helper scripts: keep them out of the repository
+# (the IG Publisher refuses committed scripts). Get them from their source if needed.
+/_build.bat
+/_build.sh
+/runJekyll.bat

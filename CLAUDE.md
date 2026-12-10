@@ -49,10 +49,13 @@ Clinical Studies Ecosystem to Drive Health Equity in Europe*.
 | `sources/`                                   | Source material: `USDM2FHIR-GC-notes.xlsx` (the mapping sheet), `READI-sample-1.json` (FEvIR sample, NCT01444456), `fevir-sample-to-r4.py` (converter), `regenerate-mapping-prompt.md`. |
 | `reviews/usdm2fhir-mapping-issues.md`        | Open issues found while mapping (elements with no R4/R5 equivalent, choices to confirm).                                                                                                |
 | `ig-template/`                               | Local IG template giving the IG the look of https://ihi-readi.org/ (based on `fhir.base.template`).                                                                                     |
-| `_build.sh` / `_build.bat`                   | Standard IG Publisher bootstrap scripts.                                                                                                                                                |
-| `runJekyll.bat`                              | Fast rebuild of narrative pages only (Windows; needs a prior full publisher run).                                                                                                       |
+| `Makefile`                                   | Build/validation targets (`make help`); calls the publisher jar directly.                                                                                                               |
 
 Generated and git-ignored: `fsh-generated/`, `output/`, `temp/`, `input-cache/`, `template/`.
+
+**No scripts in the repo:** `_build.sh`, `_build.bat`, `runJekyll.bat` must not be committed (the IG Publisher
+flags committed scripts, and future versions/ci-build will refuse to build). They are git-ignored; local
+copies may exist but stay untracked.
 
 ## How the modelling works
 
@@ -97,11 +100,11 @@ the page title as `h2`).
 # Compile FSH only (fast feedback; output in fsh-generated/)
 sushi .            # npx --yes fsh-sushi@3.21.0 .   (the version used in CI)
 
-# Full IG build (downloads publisher into input-cache/ on first run; needs Java, Jekyll)
-./_build.sh        # or _build.bat on Windows; menu: update the publisher / build
+# Full IG build (needs Java, Jekyll); `make update-publisher` downloads the jar into input-cache/
+make build         # java -jar input-cache/publisher.jar -ig .
 
-# Narrative pages only, after a full build (Windows)
-runJekyll.bat usdm2fhir-mapping
+# Narrative pages only, after a full build
+make jekyll
 
 # Regenerate the R4 sample from the FEvIR source
 python sources/fevir-sample-to-r4.py sources/READI-sample-1.json input/examples/Bundle-readi-sample-1-r4.json
