@@ -8,6 +8,8 @@ Description: "This profile describes a clinical study (e.g. a clinical trial) fo
 * . ^definition = "A clinical study (e.g. a clinical trial) described for the scope of the READI project."
 * identifier 1..
   * ^short = "Study identifier (e.g. EU CT number, NCT number)"
+* identifier.system from ResearchStudyIdentifierSystemVs (extensible)
+  * ^short = "Registry namespace (e.g. ClinicalTrials.gov, CTIS); other systems allowed for sponsor identifiers"
 * title 1..
   * ^short = "Study title"
 * focus ^short = "Drug, device, condition or other focus of the study"
