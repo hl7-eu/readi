@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate input/pagecontent/usdm2fhir-mapping.md from sources/USDM2FHIR_r4|r5|r6.csv.
+"""Generate ig-src/input/pagecontent/usdm2fhir-mapping.md from sources/USDM2FHIR_r4|r5|r6.csv.
 
 sources/USDM2FHIR_notes.csv (Item, Notes, Highlight), matched on the R6 Item, gives the Notes column
 and the cells highlighted by hand. Highlight is a space-separated list of cells (item, usdm, r4, r5,
@@ -17,7 +17,7 @@ import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "input/pagecontent/usdm2fhir-mapping.md"
+OUT = ROOT / "ig-src/input/pagecontent/usdm2fhir-mapping.md"
 TBS = "to-be-specified"
 COLOURS = {  # background colours of the highlighted cells (legend text in LEGEND)
     "yellow": "background-color: #ffff99;",

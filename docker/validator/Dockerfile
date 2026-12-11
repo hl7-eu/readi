@@ -7,11 +7,13 @@ ARG VALIDATOR_VERSION=7.0.3
 # --- Stage 1: compile the FSH into the IG resources the validator loads ---
 FROM node:20-slim AS sushi
 ARG SUSHI_VERSION
-WORKDIR /ig
+WORKDIR /src
 RUN npm install -g fsh-sushi@${SUSHI_VERSION}
-COPY sushi-config.yaml ./
-COPY input/ ./input/
-RUN sushi .
+COPY package.json package-lock.json context-*.json ./
+RUN npm ci --no-audit --no-fund
+COPY scripts/multiversion/ ./scripts/multiversion/
+COPY ig-src/ ./ig-src/
+RUN node scripts/multiversion/preprocess.mjs r4 && sushi igs/readi-r4
 
 # --- Stage 2: validator runtime ---
 FROM eclipse-temurin:17-jre
@@ -27,7 +29,7 @@ RUN apt-get update && apt-get install -y --no-install-recommends curl socat \
     && rm -rf /var/lib/apt/lists/* \
     && curl -sSfL -o ${VALIDATOR_JAR} \
        https://github.com/hapifhir/org.hl7.fhir.core/releases/download/${VALIDATOR_VERSION}/validator_cli.jar
-COPY --from=sushi /ig/fsh-generated/resources /ig/resources
+COPY --from=sushi /src/igs/readi-r4/fsh-generated/resources /ig/resources
 COPY docker/validator/entrypoint.sh /entrypoint.sh
 RUN chmod +x /entrypoint.sh
 

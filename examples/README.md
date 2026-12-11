@@ -16,7 +16,8 @@ They are **not** part of the IG build: the IG Publisher does not read this folde
 
 Every day at 05:00 UTC, if something was pushed since the last run, GitHub Actions:
 
-1. runs SUSHI to generate the current profiles (`fsh-generated/resources`);
+1. generates the R4 IG from `ig-src/` (`npm run preprocess`) and runs SUSHI on it
+   (`igs/readi-r4/fsh-generated/resources`);
 2. validates every file here with the HL7 FHIR Java validator (pinned version);
 3. compares the issues with [scripts/validation/baseline.json](../scripts/validation/baseline.json)
    and writes a report to the run summary (and the `validation-report-*` artifact,
