@@ -1,4 +1,6 @@
-# READI FHIR Implementation Guide – FHIR {{R-code}}
+# {{repo}}
+
+IHI READI Project: Building an Inclusive Clinical Studies Ecosystem to Drive Health Equity in Europe (FHIR {{R-code}})
 
 > **This repository is generated. Do not edit it.**
 > The sources are in [hl7-eu/readi](https://github.com/hl7-eu/readi) (folder `ig-src/`). Every push there
