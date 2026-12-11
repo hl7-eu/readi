@@ -1,7 +1,7 @@
 {
   "validator": "7.0.4",
   "examples": {
-    "examples/Bundle-readi-sample-1-r4.json": [
+    "examples/r4/Bundle-readi-sample-1-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -723,7 +723,7 @@
         "text": "Binding for path Bundle.entry[9].resource/*Group/nct01444456-cohort-2*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-10-r4.json": [
+    "examples/r4/Bundle-readi-sample-10-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -875,7 +875,7 @@
         "text": "Binding for path Bundle.entry[29].resource/*Group/nct07203378-cohort-2*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-2-r4.json": [
+    "examples/r4/Bundle-readi-sample-2-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -2371,7 +2371,7 @@
         "text": "Binding for path Bundle.entry[39].resource/*Group/nct04077723-cohort-3*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-3-r4.json": [
+    "examples/r4/Bundle-readi-sample-3-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -2493,7 +2493,7 @@
         "text": "Binding for path Bundle.entry[11].resource/*Group/nct04710615-cohort-2*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-4-r4.json": [
+    "examples/r4/Bundle-readi-sample-4-r4.json": [
       {
         "severity": "warning",
         "id": "not-found",
@@ -2627,7 +2627,7 @@
         "text": "Binding for path Bundle.entry[7].resource/*Group/nct05841355-cohort-2*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-5-r4.json": [
+    "examples/r4/Bundle-readi-sample-5-r4.json": [
       {
         "severity": "warning",
         "id": "not-found",
@@ -2773,7 +2773,7 @@
         "text": "Binding for path Bundle.entry[11].resource/*Group/nct05160337-cohort-1*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-6-r4.json": [
+    "examples/r4/Bundle-readi-sample-6-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -2931,7 +2931,7 @@
         "text": "Binding for path Bundle.entry[27].resource/*Group/nct06422078-cohort-1*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-7-r4.json": [
+    "examples/r4/Bundle-readi-sample-7-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",
@@ -3935,7 +3935,7 @@
         "text": "Binding for path Bundle.entry[19].resource/*Group/nct04436744-cohort-2*/.code in profile StructureDefinition[http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi] has no source, so can't be checked"
       }
     ],
-    "examples/Bundle-readi-sample-8-r4.json": [
+    "examples/r4/Bundle-readi-sample-8-r4.json": [
       {
         "severity": "warning",
         "id": "not-found",
@@ -4003,7 +4003,7 @@
         "text": "This element does not match any known slice defined in the profile http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi (this may not be a problem, but you should check that it's not intended to match a slice)"
       }
     ],
-    "examples/Bundle-readi-sample-9-r4.json": [
+    "examples/r4/Bundle-readi-sample-9-r4.json": [
       {
         "severity": "warning",
         "id": "UNKNOWN_CODESYSTEM",

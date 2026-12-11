@@ -14,8 +14,8 @@ dropped before the comparison (only counted in the report). Errors cannot be
 suppressed: accept them in the baseline instead.
 
 Usage:
-  report.py results.json --baseline scripts/validation/baseline.json --report report.md
-  report.py results.json --baseline scripts/validation/baseline.json --update-baseline
+  report.py results.json --baseline scripts/validation/baseline-r4.json --report report.md
+  report.py results.json --baseline scripts/validation/baseline-r4.json --update-baseline
 """
 
 import argparse

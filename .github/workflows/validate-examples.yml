@@ -1,7 +1,7 @@
-# Daily non-regression validation of the examples/ folder against the
-# current READI R4 profiles. Independent from the IG build: it generates the R4
-# IG from ig-src/, runs SUSHI on it to obtain the profiles and then the HL7 FHIR
-# Java validator.
+# Daily non-regression validation of examples/r4 and examples/r5 against the
+# current READI R4 / R5 profiles, one job per FHIR version. Independent from the
+# IG build: it generates the IG of that version from ig-src/, runs SUSHI on it to
+# obtain the profiles and then the HL7 FHIR Java validator.
 name: Validate examples
 
 on:
@@ -18,17 +18,17 @@ on:
         type: boolean
         default: false
       tx_server:
-        description: "Terminology server ('default' = repository variable TX_SERVER, else dte-tx.ehealth.fgov.be; 'n/a' = no terminology checks)"
+        description: "Terminology server, /r4 or /r5 is appended per version ('default' = repository variables TX_SERVER / TX_SERVER_R5, else dte-tx.ehealth.fgov.be/r4 and tx.fhir.org/r5; 'n/a' = no terminology checks)"
         type: choice
         default: "default"
         options:
           - "default"
-          - "https://dte-tx.ehealth.fgov.be/r4"
-          - "https://tx.hl7europe.eu/r4"
-          - "https://tx.fhir.org/r4"
+          - "https://dte-tx.ehealth.fgov.be"
+          - "https://tx.hl7europe.eu"
+          - "https://tx.fhir.org"
           - "n/a"
       tx_server_custom:
-        description: "Other terminology server URL (overrides the choice above when set)"
+        description: "Other terminology server base URL, /r4 or /r5 is appended (overrides the choice above when set)"
         type: string
         default: ""
 
@@ -43,14 +43,6 @@ concurrency:
 env:
   VALIDATOR_VERSION: "latest" # or pin a release, e.g. "7.0.3"
   SUSHI_VERSION: "3.21.0"
-  FHIR_VERSION: "4.0.1"
-  # Terminology server: custom input > selected input > repository variable TX_SERVER > dte-tx.ehealth.fgov.be.
-  # Scheduled runs have no inputs, so they use the repository variable or dte-tx.ehealth.fgov.be.
-  TX_SERVER: ${{ inputs.tx_server_custom || (inputs.tx_server != 'default' && inputs.tx_server) || vars.TX_SERVER || 'https://dte-tx.ehealth.fgov.be/r4' }}
-  # Packages the examples need besides the READI profiles
-  EXTRA_IGS: "hl7.fhir.uv.xver-r5.r4#0.1.0 hl7.fhir.uv.extensions.r4#5.2.0"
-  BASELINE: scripts/validation/baseline.json
-  SUPPRESSIONS: scripts/validation/suppressions.txt
 
 jobs:
   check-changes:
@@ -79,6 +71,28 @@ jobs:
     needs: check-changes
     if: needs.check-changes.outputs.run == 'true'
     runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - version: r4
+            fhir_version: "4.0.1"
+            # Terminology server: custom input > selected input > repository variable > default (see inputs)
+            tx_default: ${{ vars.TX_SERVER || 'https://dte-tx.ehealth.fgov.be/r4' }}
+            # Packages the examples need besides the READI profiles
+            extra_igs: "hl7.fhir.uv.xver-r5.r4#0.1.0 hl7.fhir.uv.extensions.r4#5.4.0"
+          - version: r5
+            fhir_version: "5.0.0"
+            tx_default: ${{ vars.TX_SERVER_R5 || 'https://tx.fhir.org/r5' }}
+            extra_igs: "hl7.fhir.uv.extensions.r5#5.4.0"
+    env:
+      FHIR_VERSION: ${{ matrix.fhir_version }}
+      EXTRA_IGS: ${{ matrix.extra_igs }}
+      TX_SERVER: ${{ (inputs.tx_server == 'n/a' && 'n/a') || (inputs.tx_server_custom && format('{0}/{1}', inputs.tx_server_custom, matrix.version)) || (inputs.tx_server && inputs.tx_server != 'default' && format('{0}/{1}', inputs.tx_server, matrix.version)) || matrix.tx_default }}
+      EXAMPLES: examples/${{ matrix.version }}
+      IG_DIR: igs/readi-${{ matrix.version }}
+      BASELINE: scripts/validation/baseline-${{ matrix.version }}.json
+      SUPPRESSIONS: scripts/validation/suppressions-${{ matrix.version }}.txt
     steps:
       - uses: actions/checkout@v4
 
@@ -111,8 +125,8 @@ jobs:
           path: |
             ~/validator
             ~/.fhir/packages
-          key: fhir-${{ env.VALIDATOR_VERSION }}-${{ hashFiles('ig-src/sushi-config*.yaml') }}
-          restore-keys: fhir-${{ env.VALIDATOR_VERSION }}-
+          key: fhir-${{ matrix.version }}-${{ env.VALIDATOR_VERSION }}-${{ hashFiles('ig-src/sushi-config*.yaml') }}
+          restore-keys: fhir-${{ matrix.version }}-${{ env.VALIDATOR_VERSION }}-
 
       - name: Download validator
         run: |
@@ -122,23 +136,23 @@ jobs:
             "https://github.com/hapifhir/org.hl7.fhir.core/releases/download/${VALIDATOR_VERSION}/validator_cli.jar"
           echo "VALIDATOR_JAR=$jar" >> "$GITHUB_ENV"
 
-      - name: Generate the R4 IG and its profiles (SUSHI)
+      - name: Generate the ${{ matrix.version }} IG and its profiles (SUSHI)
         run: |
           npm ci --no-audit --no-fund
-          node scripts/multiversion/preprocess.mjs r4
-          npx --yes fsh-sushi@${SUSHI_VERSION} igs/readi-r4
+          node scripts/multiversion/preprocess.mjs ${{ matrix.version }}
+          npx --yes fsh-sushi@${SUSHI_VERSION} "$IG_DIR"
 
       - name: Run validator
         run: |
           mkdir -p validation-output
-          mapfile -t files < <(find examples -type f \( -name '*.json' -o -name '*.xml' \) | sort)
+          mapfile -t files < <(find "$EXAMPLES" -type f \( -name '*.json' -o -name '*.xml' \) | sort)
           echo "Validating ${#files[@]} examples"
           igs=()
           for ig in $EXTRA_IGS; do igs+=(-ig "$ig"); done
           # The validator exits non-zero when it finds errors; the report step decides pass/fail
           java -Xmx4g -jar "$VALIDATOR_JAR" "${files[@]}" \
             -version "$FHIR_VERSION" \
-            "${igs[@]}" -ig igs/readi-r4/fsh-generated/resources \
+            "${igs[@]}" -ig "$IG_DIR/fsh-generated/resources" \
             -tx "$TX_SERVER" \
             -output validation-output/results.json \
             -html-output validation-output/results.html \
@@ -158,18 +172,19 @@ jobs:
             --suppress "$SUPPRESSIONS" \
             --validator-version "$VALIDATOR_VERSION" \
             --context "Commit=${GITHUB_SHA::7} ($(git log -1 --format='%s' | head -c 80))" \
+            --context "FHIR=${FHIR_VERSION}" \
             --context "Validator=${VALIDATOR_VERSION}" \
             --context "Terminology=${TX_SERVER}" \
             --context "Run=${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             "${extra[@]}"
           if [ "${{ inputs.update_baseline }}" = "true" ]; then
-            cp "$BASELINE" validation-output/baseline.json
+            cp "$BASELINE" "validation-output/$(basename "$BASELINE")"
           fi
 
       - name: Upload report
         if: always()
         uses: actions/upload-artifact@v4
         with:
-          name: validation-report-${{ github.run_number }}
+          name: validation-report-${{ matrix.version }}-${{ github.run_number }}
           path: validation-output/
           retention-days: 90

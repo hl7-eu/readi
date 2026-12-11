@@ -1,17 +1,20 @@
 Extension: GroupCombinationMethod
 Id: group-combinationMethod
 Title: "Group Combination Method"
-Description: "How the characteristics of the Group are combined (e.g. all of, any of) to determine membership. It pre-adopts the FHIR R6 Group.combinationMethod element, not available in FHIR R4 or R5."
+Description: "How the characteristics of the Group are combined (e.g. all of, any of) to determine membership. It pre-adopts the FHIR R6 Group.combinationMethod element, not available in FHIR {% if isR4 %}R4 or {% endif %}R5."
 Context: Group
 * insert SetFmmAndStatusRule (0, draft)
 * . ^isModifier = true
-* . ^isModifierReason = "In FHIR R4 all the characteristics of a Group must be true for an entity to be a member of the group; a combination method other than all-of (e.g. any-of) changes this meaning."
+* . ^isModifierReason = "In FHIR {{R-code}} all the characteristics of a Group must be true for an entity to be a member of the group; a combination method other than all-of (e.g. any-of) changes this meaning."
 * value[x] only code
 * valueCode 1..
-* valueCode from http://hl7.org/fhir/uv/xver/ValueSet/R5-characteristic-combination-for-R4 (required)
+{{R4}}* valueCode from http://hl7.org/fhir/uv/xver/ValueSet/R5-characteristic-combination-for-R4 (required)
+{{R5}}* valueCode from http://hl7.org/fhir/ValueSet/characteristic-combination (required)
   * ^short = "all-of | any-of | at-least | at-most | statistical | net-effect | dataset"
 * valueCode ^requirements = "USDM: to-be-specified.to-be-specified"
 
+{% if isR4 %}
+// R4 only: Group.description is native in FHIR R5
 Extension: GroupDescription
 Id: group-description
 Title: "Group Description"
@@ -21,6 +24,8 @@ Context: Group
 * value[x] only markdown
 * valueMarkdown 1..
 * valueMarkdown ^requirements = "USDM: ExpectedResponse.label"
+
+{% endif %}
 
 Extension: GroupCharacteristicDescription
 Id: group-characteristic-description

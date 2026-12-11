@@ -1,12 +1,23 @@
 # READI test examples
 
 FHIR instances (`.json` / `.xml`) used for the daily non-regression validation
-([.github/workflows/validate-examples.yml](../.github/workflows/validate-examples.yml)).
+([.github/workflows/validate-examples.yml](../.github/workflows/validate-examples.yml)), one folder
+per FHIR version:
+
+| Folder | Validated against | Baseline / suppressions |
+|---|---|---|
+| `r4/` | FHIR 4.0.1 + READI R4 profiles (`igs/readi-r4`) | `scripts/validation/baseline-r4.json`, `suppressions-r4.txt` |
+| `r5/` | FHIR 5.0.0 + READI R5 profiles (`igs/readi-r5`) | `scripts/validation/baseline-r5.json`, `suppressions-r5.txt` |
+
 They are **not** part of the IG build: the IG Publisher does not read this folder.
+
+`r5/readi-engine/` holds the R5 versions of the READI engine samples. Do not edit them by hand:
+they are written by [sources/readi-samples-to-r5.py](../sources/readi-samples-to-r5.py) from the
+R4 samples in `sources/` (refreshed by `sources/update-readi-samples.py`).
 
 ## Conventions
 
-- Put examples in any sub-folder, e.g. `examples/studies/…`, `examples/bundles/…`.
+- Put examples in any sub-folder of `r4/` or `r5/`, e.g. `examples/r4/studies/…`.
 - Every instance should declare the READI profile it claims in `meta.profile`.
 - Examples under a folder named `invalid/` (at any depth) are **negative tests**:
   they must produce at least one error. The run fails if one of them becomes valid.
@@ -16,11 +27,11 @@ They are **not** part of the IG build: the IG Publisher does not read this folde
 
 Every day at 05:00 UTC, if something was pushed since the last run, GitHub Actions:
 
-1. generates the R4 IG from `ig-src/` (`npm run preprocess`) and runs SUSHI on it
-   (`igs/readi-r4/fsh-generated/resources`);
-2. validates every file here with the HL7 FHIR Java validator (pinned version);
-3. compares the issues with [scripts/validation/baseline.json](../scripts/validation/baseline.json)
-   and writes a report to the run summary (and the `validation-report-*` artifact,
+1. for each FHIR version (one job each), generates the IG of that version from `ig-src/`
+   (`npm run preprocess -- r4`) and runs SUSHI on it (`igs/readi-r4/fsh-generated/resources`);
+2. validates every file of the version's folder with the HL7 FHIR Java validator;
+3. compares the issues with the version's baseline (`scripts/validation/baseline-r4.json`)
+   and writes a report to the run summary (and the `validation-report-r4-*` artifact,
    together with the validator's HTML output).
 
 The run **fails** (and GitHub notifies by e-mail) when an error appears that is not
@@ -41,7 +52,7 @@ Refresh the baseline once those changes are understood.
 ## Suppressing warnings
 
 Warnings and information messages that are known and not worth tracking can be listed
-in [scripts/validation/suppressions.txt](../scripts/validation/suppressions.txt), by
+in `scripts/validation/suppressions-r4.txt` / `suppressions-r5.txt`, by
 message id (shown between brackets in the report) or by a regex on the message text,
 optionally restricted to some files. Suppressed messages are only counted in the report.
 Errors cannot be suppressed: accept them in the baseline instead.
@@ -51,8 +62,9 @@ Errors cannot be suppressed: accept them in the baseline instead.
 After adding examples, or once a change in the results is understood and accepted:
 
 1. Actions → *Validate examples* → *Run workflow* with **update_baseline** ticked;
-2. download `baseline.json` from the run's artifact;
-3. commit it as `scripts/validation/baseline.json`.
+2. download `baseline-r4.json` / `baseline-r5.json` from the run's artifacts
+   (`validation-report-r4-*`, `validation-report-r5-*`);
+3. commit it in `scripts/validation/`.
 
 You can run the workflow manually at any time (Actions → *Validate examples* →
 *Run workflow*).

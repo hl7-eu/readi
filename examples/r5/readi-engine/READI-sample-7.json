@@ -1,0 +1,3611 @@
+{
+  "id": "nct04436744-bundle-1",
+  "type": "collection",
+  "resourceType": "Bundle",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/resources/ResearchStudy/nct04436744-researchstudy-1",
+      "resource": {
+        "resourceType": "ResearchStudy",
+        "id": "nct04436744-researchstudy-1",
+        "meta": {
+          "lastUpdated": "2026-12-08T12:58:30Z",
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-readi"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/artifact-useContext",
+            "valueUsageContext": {
+              "code": {
+                "system": "http://terminology.hl7.org/CodeSystem/usage-context-type",
+                "code": "age",
+                "display": "Age Range"
+              },
+              "valueRange": {
+                "low": {
+                  "value": 18,
+                  "unit": "Year"
+                },
+                "high": {
+                  "value": 120,
+                  "unit": "Year"
+                }
+              }
+            }
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-submission",
+                      "display": "Registration submission"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2020-06-16"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2020-06-16"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-posting",
+                      "display": "Registration posting"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2020-06-18"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "primary-outcome-data-collection",
+                      "display": "Primary outcome data collection"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2021-07-06"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2023-01-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "update-submission",
+                      "display": "Update submission"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2023-01-09"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "update-posting",
+                      "display": "Update posting"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2023-02-02"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "NCT04436744",
+            "system": "https://clinicaltrials.gov/nctid",
+            "assigner": {
+              "display": "ClinicalTrials.gov"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "WO42133",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/9cb515b2-59b7-11f1-b94b-06f8a75ca395",
+            "assigner": {
+              "display": "Hoffmann-La Roche"
+            }
+          }
+        ],
+        "name": "NCT04436744 FHIR Transform",
+        "title": "A Randomized, Multicenter, Open-Label, Two-Arm, Phase II, Neoadjuvant Study Evaluating the Efficacy, Safety, and Pharmacokinetics of GDC-9545 Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer",
+        "label": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "official",
+                  "display": "Official title"
+                }
+              ]
+            },
+            "value": "A Randomized, Multicenter, Open-Label, Two-Arm, Phase II, Neoadjuvant Study Evaluating the Efficacy, Safety, and Pharmacokinetics of GDC-9545 Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "short-title",
+                  "display": "Short title"
+                }
+              ]
+            },
+            "value": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Giredestrant Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer (coopERA Breast Cancer)"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "plain-language",
+                  "display": "Plain language title"
+                }
+              ]
+            },
+            "value": "A Study to Evaluate the Efficacy, Safety, and Pharmacokinetics of Giredestrant Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer (coopERA Breast Cancer)"
+          }
+        ],
+        "status": "active",
+        "primaryPurposeType": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
+              "code": "treatment",
+              "display": "Treatment Study"
+            }
+          ]
+        },
+        "phase": {
+          "coding": [
+            {
+              "system": "http://terminology.hl7.org/CodeSystem/research-study-phase",
+              "code": "phase-2",
+              "display": "Phase 2"
+            }
+          ],
+          "text": "Phase 2"
+        },
+        "studyDesign": [
+          {
+            "coding": [
+              {
+                "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                "code": "C98388",
+                "display": "Interventional Study"
+              },
+              {
+                "system": "http://hl7.org/fhir/study-design",
+                "code": "SEVCO:01001",
+                "display": "interventional research"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/study-design",
+                "code": "SEVCO:01011",
+                "display": "parallel cohort design"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "http://hl7.org/fhir/study-design",
+                "code": "SEVCO:01003",
+                "display": "randomized assignment"
+              }
+            ]
+          },
+          {
+            "text": "Design Masking: NONE (Open Label)"
+          }
+        ],
+        "condition": [
+          {
+            "text": "Breast Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D001943",
+                "display": "Breast Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Postmenopausal state",
+            "coding": [
+              {
+                "system": "https://www.unmc.edu/nebraska-lexicon",
+                "code": "76498008",
+                "display": "Postmenopausal state"
+              }
+            ]
+          },
+          {
+            "text": "Oestrogen receptor positive tumour",
+            "coding": [
+              {
+                "system": "https://www.unmc.edu/nebraska-lexicon",
+                "code": "416053008",
+                "display": "Oestrogen receptor positive tumour"
+              }
+            ]
+          }
+        ],
+        "descriptionSummary": "This is a randomized, multicenter, open-label, two-arm, Phase II study to evaluate the efficacy, safety, and pharmacokinetics of giredestrant versus anastrozole (in the window-of-opportunity phase) and giredestrant plus palbociclib compared with anastrozole plus palbociclib (in the neoadjuvant phase) in postmenopausal women with untreated, estrogen receptor (ER)-positive, human epidermal growth factor receptor-2 (HER2)-negative, early breast cancer.\n\nThe study consists of a screening period of up to 28 days, a window-of-opportunity phase for 14 days, followed by a neoadjuvant treatment phase for 16 weeks (four 28-day cycles), surgery, and an end of study visit (28 days after the final dose of study treatment).",
+        "description": "This is a randomized, multicenter, open-label, two-arm, Phase II study to evaluate the efficacy, safety, and pharmacokinetics of giredestrant versus anastrozole (in the window-of-opportunity phase) and giredestrant plus palbociclib compared with anastrozole plus palbociclib (in the neoadjuvant phase) in postmenopausal women with untreated, estrogen receptor (ER)-positive, human epidermal growth factor receptor-2 (HER2)-negative, early breast cancer.\n\nThe study consists of a screening period of up to 28 days, a window-of-opportunity phase for 14 days, followed by a neoadjuvant treatment phase for 16 weeks (four 28-day cycles), surgery, and an end of study visit (28 days after the final dose of study treatment).",
+        "site": [
+          {
+            "reference": "Location/nct04436744-site-1",
+            "type": "Location",
+            "display": "UCLA - Burbank"
+          },
+          {
+            "reference": "Location/nct04436744-site-2",
+            "type": "Location",
+            "display": "UCLA - Laguna Hills"
+          },
+          {
+            "reference": "Location/nct04436744-site-3",
+            "type": "Location",
+            "display": "UCLA Hematology/Oncology-San Luis Obispo"
+          },
+          {
+            "reference": "Location/nct04436744-site-4",
+            "type": "Location",
+            "display": "UCLA Hematology Oncology-Santa Monica"
+          },
+          {
+            "reference": "Location/nct04436744-site-5",
+            "type": "Location",
+            "display": "Torrance Memorial Physician Network/Cancer Care"
+          },
+          {
+            "reference": "Location/nct04436744-site-6",
+            "type": "Location",
+            "display": "Orlando Health Inc."
+          },
+          {
+            "reference": "Location/nct04436744-site-7",
+            "type": "Location",
+            "display": "SCRI Florida Cancer Specialists East"
+          },
+          {
+            "reference": "Location/nct04436744-site-8",
+            "type": "Location",
+            "display": "Saint Barnabas Medical Center Cancer Center"
+          },
+          {
+            "reference": "Location/nct04436744-site-9",
+            "type": "Location",
+            "display": "Tennessee Oncology; Sarah Cannon Research Institute"
+          },
+          {
+            "reference": "Location/nct04436744-site-10",
+            "type": "Location",
+            "display": "Univ of Wisconsin-Madison; Clinical Science Center"
+          },
+          {
+            "reference": "Location/nct04436744-site-11",
+            "type": "Location",
+            "display": "Macquarie University Hospital"
+          },
+          {
+            "reference": "Location/nct04436744-site-12",
+            "type": "Location",
+            "display": "Westmead Hospital; Medical Oncology and Pallative Care"
+          },
+          {
+            "reference": "Location/nct04436744-site-13",
+            "type": "Location",
+            "display": "Hospital do Cancer de Pernambuco - HCP"
+          },
+          {
+            "reference": "Location/nct04436744-site-14",
+            "type": "Location",
+            "display": "Santa Casa de Misericordia de Porto Alegre"
+          },
+          {
+            "reference": "Location/nct04436744-site-15",
+            "type": "Location",
+            "display": "Clinica de Pesquisa e Centro de Estudos em Oncologia Ginecologica e Mamaria Ltda"
+          },
+          {
+            "reference": "Location/nct04436744-site-16",
+            "type": "Location",
+            "display": "Núcleo de Pesquisa São Camilo; ONCOLOGIA CLINICA / QUIMIOTERAPIA"
+          },
+          {
+            "reference": "Location/nct04436744-site-17",
+            "type": "Location",
+            "display": "Universitätsklinikum Dresden"
+          },
+          {
+            "reference": "Location/nct04436744-site-18",
+            "type": "Location",
+            "display": "LUISENKRANKENHAUS; Senological Oncology"
+          },
+          {
+            "reference": "Location/nct04436744-site-19",
+            "type": "Location",
+            "display": "UNIVERSITATSKLINIKUM ERLANGEN; Department of Gynecology and Obstetrics"
+          },
+          {
+            "reference": "Location/nct04436744-site-20",
+            "type": "Location",
+            "display": "Bacs-Kiskun Megyei Korhaz, SZTE AOK Oktato Korhaza, Onkoradiologiai Kozpont; Onkoradiologiai Kozpont"
+          },
+          {
+            "reference": "Location/nct04436744-site-21",
+            "type": "Location",
+            "display": "Tolna Megyei Kórház, Onkológia"
+          },
+          {
+            "reference": "Location/nct04436744-site-22",
+            "type": "Location",
+            "display": "Szpital Morski Im. Pck; Oncology & Radiotherapy Dept"
+          },
+          {
+            "reference": "Location/nct04436744-site-23",
+            "type": "Location",
+            "display": "COZL Oddzial Onkologii Klinicznej z pododdzialem Chemioterapii Dziennej"
+          },
+          {
+            "reference": "Location/nct04436744-site-24",
+            "type": "Location",
+            "display": "Centrum Onkologii - Inst.Im. Marii Sklodowskiej-Curie; Oncology"
+          },
+          {
+            "reference": "Location/nct04436744-site-25",
+            "type": "Location",
+            "display": "DOLNOSLASKIE CENTRUM ONKOLOGII; Oddzial Chirurgii Piersi"
+          },
+          {
+            "reference": "Location/nct04436744-site-26",
+            "type": "Location",
+            "display": "Moscow City Oncology Hospital #62"
+          },
+          {
+            "reference": "Location/nct04436744-site-27",
+            "type": "Location",
+            "display": "Private Healthcare Institution Clinical Hospital RZhD Medicine"
+          },
+          {
+            "reference": "Location/nct04436744-site-28",
+            "type": "Location",
+            "display": "Republican Clinical Oncology Dispensary of Ministry of Healthcare of Tatarstan Republic"
+          },
+          {
+            "reference": "Location/nct04436744-site-29",
+            "type": "Location",
+            "display": "Filial #1 Regional Oncology Dispensary of Nizhniy Novgorod"
+          },
+          {
+            "reference": "Location/nct04436744-site-30",
+            "type": "Location",
+            "display": "FSI \"SRC of Oncology n. a. N.N.Petrov of Rosmedtekhnologiy\""
+          },
+          {
+            "reference": "Location/nct04436744-site-31",
+            "type": "Location",
+            "display": "S-Pb clinical scientific practical center of specialized kinds of medical care (oncological)"
+          },
+          {
+            "reference": "Location/nct04436744-site-32",
+            "type": "Location",
+            "display": "National Cancer Center; Medical Oncology"
+          },
+          {
+            "reference": "Location/nct04436744-site-33",
+            "type": "Location",
+            "display": "Seoul National University Hospital"
+          },
+          {
+            "reference": "Location/nct04436744-site-34",
+            "type": "Location",
+            "display": "Asan Medical Center"
+          },
+          {
+            "reference": "Location/nct04436744-site-35",
+            "type": "Location",
+            "display": "Severance Hospital; Internal Medicine"
+          },
+          {
+            "reference": "Location/nct04436744-site-36",
+            "type": "Location",
+            "display": "Samsung Medical Center"
+          },
+          {
+            "reference": "Location/nct04436744-site-37",
+            "type": "Location",
+            "display": "The Catholic University of Korea Seoul St. Mary's Hospital"
+          },
+          {
+            "reference": "Location/nct04436744-site-38",
+            "type": "Location",
+            "display": "Institutio Catalan De Oncologia"
+          },
+          {
+            "reference": "Location/nct04436744-site-39",
+            "type": "Location",
+            "display": "Complejo Hospitalario de Althaia; Servicio de Oncologia"
+          },
+          {
+            "reference": "Location/nct04436744-site-40",
+            "type": "Location",
+            "display": "Hospital de Jerez de la Frontera; Servicio de Oncologia"
+          },
+          {
+            "reference": "Location/nct04436744-site-41",
+            "type": "Location",
+            "display": "Hospital Universitari Arnau de Vilanova"
+          },
+          {
+            "reference": "Location/nct04436744-site-42",
+            "type": "Location",
+            "display": "Hospital Universitario Puerta de Hierro Majadahonda"
+          },
+          {
+            "reference": "Location/nct04436744-site-43",
+            "type": "Location",
+            "display": "Hospital de Navarra; Servicio de Oncologia"
+          },
+          {
+            "reference": "Location/nct04436744-site-44",
+            "type": "Location",
+            "display": "Hospital Universitari Sant Joan de Reus; Planta baja, color lila"
+          },
+          {
+            "reference": "Location/nct04436744-site-45",
+            "type": "Location",
+            "display": "Hospital Universitario de Canarias;servicio de Oncologia"
+          },
+          {
+            "reference": "Location/nct04436744-site-46",
+            "type": "Location",
+            "display": "Hospital de la Santa Creu i Sant Pau"
+          },
+          {
+            "reference": "Location/nct04436744-site-47",
+            "type": "Location",
+            "display": "Hospital Universitario Quirón Dexeus"
+          },
+          {
+            "reference": "Location/nct04436744-site-48",
+            "type": "Location",
+            "display": "Hospital Universitari Vall d'Hebron"
+          },
+          {
+            "reference": "Location/nct04436744-site-49",
+            "type": "Location",
+            "display": "Hospital Universitario Virgen de las Nieves : Hospital General"
+          },
+          {
+            "reference": "Location/nct04436744-site-50",
+            "type": "Location",
+            "display": "Hospital Clinico San Cecilio"
+          },
+          {
+            "reference": "Location/nct04436744-site-51",
+            "type": "Location",
+            "display": "Hospital Universitario Lucus Augusti"
+          },
+          {
+            "reference": "Location/nct04436744-site-52",
+            "type": "Location",
+            "display": "Hospital Universitario La Paz"
+          },
+          {
+            "reference": "Location/nct04436744-site-53",
+            "type": "Location",
+            "display": "Fundación Jimenez Díaz"
+          },
+          {
+            "reference": "Location/nct04436744-site-54",
+            "type": "Location",
+            "display": "Hosp Univ Fundacion Alcorcon"
+          },
+          {
+            "reference": "Location/nct04436744-site-55",
+            "type": "Location",
+            "display": "Hospital Universitario Virgen de La Arrixaca"
+          },
+          {
+            "reference": "Location/nct04436744-site-56",
+            "type": "Location",
+            "display": "Hospital Universitario Virgen Macarena"
+          },
+          {
+            "reference": "Location/nct04436744-site-57",
+            "type": "Location",
+            "display": "Hospital General Universitario de Valencia"
+          },
+          {
+            "reference": "Location/nct04436744-site-58",
+            "type": "Location",
+            "display": "National Cheng Kung Uni Hospital; Surgery"
+          },
+          {
+            "reference": "Location/nct04436744-site-59",
+            "type": "Location",
+            "display": "National Taiwan Uni Hospital; General Surgery"
+          },
+          {
+            "reference": "Location/nct04436744-site-60",
+            "type": "Location",
+            "display": "Regional Oncology Center of Kharkiv Regional Council; Department of Soft Tissues and Breast Cancer"
+          },
+          {
+            "reference": "Location/nct04436744-site-61",
+            "type": "Location",
+            "display": "Odesa Regional Clinical Hospital; Department of Thoracic Surgery"
+          },
+          {
+            "reference": "Location/nct04436744-site-62",
+            "type": "Location",
+            "display": "Khmelnytsky Regional Antitumor Center; Department of Breast, Skin, Soft Tissues and Bones Tumors"
+          },
+          {
+            "reference": "Location/nct04436744-site-63",
+            "type": "Location",
+            "display": "Municipal institution Dnipropetrovsk City Multifield Clinical Hospital #4; dept. of Chemotherapy"
+          },
+          {
+            "reference": "Location/nct04436744-site-64",
+            "type": "Location",
+            "display": "ME Kryviy Rih Oncology Dispensary of Dnipropetrovs'k Regional Council; Chemotherapy Department"
+          },
+          {
+            "reference": "Location/nct04436744-site-65",
+            "type": "Location",
+            "display": "Kyiv Regional Oncological Dispensary"
+          }
+        ],
+        "classifier": [
+          {
+            "coding": [
+              {
+                "system": "https://fevir.net/resources/CodeSystem/419455",
+                "code": "does-not-include-healthy-volunteers",
+                "display": "Does not include healthy volunteers"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fevir.net/resources/CodeSystem/419455",
+                "code": "includes-females",
+                "display": "Includes female subjects"
+              }
+            ]
+          },
+          {
+            "text": "Minimum Age: 18 Years"
+          },
+          {
+            "text": "IPDSharing: Yes"
+          },
+          {
+            "text": "IPDSharingDescription: Qualified researchers may request access to individual patient level data through the request platform (www.vivli.org). Further details on Roche's criteria for eligible studies are available here (https://vivli.org/ourmember/roche/).\n\nFor further details on Roche's Global Policy on Sharing of Clinical Study Information and how to request access to related clinical study documents, see here (https://www.roche.com/research\\_and\\_development/who\\_we\\_are\\_how\\_we\\_work/clinical\\_trials/our\\_commitment\\_to\\_data\\_sharing.htm)."
+          },
+          {
+            "text": "Oversight Classifier: oversightHasDmc False"
+          },
+          {
+            "text": "Oversight Classifier: isFdaRegulatedDrug True"
+          },
+          {
+            "text": "Oversight Classifier: isFdaRegulatedDevice False"
+          }
+        ],
+        "associatedParty": [
+          {
+            "name": "Hoffmann-La Roche",
+            "role": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-party-role",
+                  "code": "lead-sponsor",
+                  "display": "lead-sponsor"
+                }
+              ]
+            },
+            "classifier": [
+              {
+                "text": "INDUSTRY",
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/research-study-party-organization-type",
+                    "code": "industry",
+                    "display": "Industry"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "Clinical Trials",
+            "role": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-party-role",
+                  "code": "study-chair",
+                  "display": "study-chair"
+                }
+              ]
+            },
+            "party": {
+              "display": "Hoffmann-La Roche"
+            }
+          }
+        ],
+        "progressStatus": [
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-status",
+                  "code": "completed",
+                  "display": "Completed"
+                }
+              ]
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "primary-outcome-data-collection",
+                  "display": "Primary outcome data collection"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2021-07-06"
+            }
+          },
+          {
+            "state": {
+              "text": "Overall study",
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-status",
+                  "code": "active",
+                  "display": "Active"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2021-11-24"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-posting",
+                  "display": "Registration posting"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2020-06-18"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "update-posting",
+                  "display": "Update posting"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2023-02-02"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-submission-qc",
+                  "display": "Registration submission Quality Check"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2020-06-16"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "update-submission",
+                  "display": "Update submission"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2023-01-09"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "record-verification",
+                  "display": "Record Verification"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2023-01-03"
+            }
+          },
+          {
+            "state": {
+              "text": "Overall study",
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-status",
+                  "code": "active",
+                  "display": "Active"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "start": "2020-09-04"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-submission",
+                  "display": "Registration submission"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2020-06-16"
+            }
+          }
+        ],
+        "recruitment": {
+          "targetNumber": 221,
+          "eligibility": {
+            "reference": "Group/nct04436744-eligibility-1",
+            "type": "Group",
+            "display": "USDM Eligibility Criteria for A Randomized, Multicenter, Open-Label, Two-Arm, Phase II, Neoadjuvant Study Evaluating the Efficacy, Safety, and Pharmacokinetics of GDC-9545 Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer"
+          }
+        },
+        "comparisonGroup": [
+          {
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "valueReference": {
+                  "reference": "Group/NCT04436744-comparison-group-0",
+                  "type": "Group",
+                  "display": "Giredestrant + Palbociclib"
+                }
+              }
+            ],
+            "name": "Giredestrant + Palbociclib"
+          },
+          {
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "valueReference": {
+                  "reference": "Group/NCT04436744-comparison-group-1",
+                  "type": "Group",
+                  "display": "Anastrozole + Palbociclib"
+                }
+              }
+            ],
+            "name": "Anastrozole + Palbociclib"
+          }
+        ],
+        "objective": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                  "code": "primary",
+                  "display": "Primary"
+                }
+              ]
+            },
+            "name": "Primary Objective"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                  "code": "secondary",
+                  "display": "Secondary"
+                }
+              ]
+            },
+            "name": "Secondary Objective"
+          }
+        ],
+        "outcomeMeasure": [
+          {
+            "name": "Endpoint_2b6e1c16-b03b-11f1-9bf3-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "primary",
+                    "display": "Primary"
+                  }
+                ]
+              }
+            ],
+            "description": "Relative Percent Change in Ki67 Scores From Baseline to Week 2 [Time Frame: Baseline, Week 2]"
+          },
+          {
+            "name": "Endpoint_2b6e5f28-b03b-11f1-887f-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Overall Response Rate (ORR) by Ultrasound as Determined by the Investigator [Time Frame: Baseline up to Cycle 4 Day 1 (each cycle is 28 days)]"
+          },
+          {
+            "name": "Endpoint_2b6e623e-b03b-11f1-9a45-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Complete Cell Cycle Arrest (CCCA) Rate at Week 2 [Time Frame: Week 2]"
+          },
+          {
+            "name": "Endpoint_2b6e64be-b03b-11f1-b7d4-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Number of Participants With Adverse Events (AEs) With Severity Determined in Accordance With National Cancer Institute Common Terminology Criteria for Adverse Events, Version 5.0 (NCI CTCAE v5.0) [Time Frame: From baseline up to 28 days after the last dose (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e673e-b03b-11f1-8389-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Change From Baseline in Respiratory Rate Over Time [Time Frame: Baseline; Cycles 1-2: Day 1 and Day 15; Cycles 3-4: Day 1; day of surgery (up to 2 weeks after the final dose of study treatment [approximately Week 18]) and end of study (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e69a0-b03b-11f1-9c77-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Change From Baseline in Pulse Rate Over Time [Time Frame: Baseline; Cycles 1-2: Day 1 and Day 15; Cycles 3-4: Day 1; day of surgery (up to 2 weeks after the final dose of study treatment [approximately Week 18]) and end of study (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e6cac-b03b-11f1-9677-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Change From Baseline in Systolic Blood Pressure Over Time [Time Frame: Baseline; Cycles 1-2: Day 1 and Day 15; Cycles 3-4: Day 1; day of surgery (up to 2 weeks after the final dose of study treatment [approximately Week 18]) and end of study (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e6f0e-b03b-11f1-84ab-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Change From Baseline in Diastolic Blood Pressure Over Time [Time Frame: Baseline; Cycles 1-2: Day 1 and Day 15; Cycles 3-4: Day 1; day of surgery (up to 2 weeks after the final dose of study treatment [approximately Week 18]) and end of study (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e717a-b03b-11f1-b4bd-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Change From Baseline in Body Temperature Over Time [Time Frame: Baseline; Cycles 1-2: Day 1 and Day 15; Cycles 3-4: Day 1; day of surgery (up to 2 weeks after the final dose of study treatment [approximately Week 18]) and end of study (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e740e-b03b-11f1-a62e-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Number of Participants With Shifts in Hematology Test Parameters From NCI-CTCAE Grade 0-2 at Baseline to Grade 3-4 at Post-baseline [Time Frame: From baseline up to 28 days after the last dose (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e7670-b03b-11f1-951e-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Number of Participants With Shifts in Blood Chemistry Parameters From NCI-CTCAE Grade 0-2 at Baseline to Grade 3-4 at Post-baseline [Time Frame: From baseline up to 28 days after the last dose (up to approximately 24 weeks)]"
+          },
+          {
+            "name": "Endpoint_2b6e78d2-b03b-11f1-ac98-bea1b45c14a5",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Plasma Concentration of Giredestrant at Specified Timepoints [Time Frame: Window of Opportunity Phase: Day 1 (3 hours Postdose) and Day 15 (Predose) during Cycle 0 (the 15-day period in Window of Opportunity Phase is called Cycle 0 for PK analysis); Neoadjuvant Phase: Cycle 2 Day 1, Predose]"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/nct04436744-eligibility-1",
+      "resource": {
+        "resourceType": "Group",
+        "id": "nct04436744-eligibility-1",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "contained": [
+          {
+            "resourceType": "Group",
+            "id": "nct04436744-exprespnode-1",
+            "meta": {
+              "profile": [
+                "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+              ]
+            },
+            "modifierExtension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "valueCode": "all-of"
+              }
+            ],
+            "name": "ConceptualCohortDefinition: Postmenopausal women age ≥18 years",
+            "type": "person",
+            "membership": "definitional",
+            "description": "Postmenopausal women age ≥18 years",
+            "characteristic": [
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "https://www.unmc.edu/nebraska-lexicon",
+                      "code": "76498008",
+                      "display": "Postmenopausal state"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "Postmenopausal women"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/fhir-types",
+                      "code": "Observation",
+                      "display": "Observation"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "102522009",
+                      "display": "Age 19 to 59 years"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "age ≥18 years"
+                  }
+                ],
+                "exclude": false
+              }
+            ]
+          },
+          {
+            "resourceType": "Group",
+            "id": "nct04436744-exprespnode-2",
+            "meta": {
+              "profile": [
+                "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+              ]
+            },
+            "modifierExtension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "valueCode": "all-of"
+              }
+            ],
+            "name": "ConceptualCohortDefinition: Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/Colleg...",
+            "type": "person",
+            "membership": "definitional",
+            "description": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy",
+            "characteristic": [
+              {
+                "code": {
+                  "text": "Defined by value"
+                },
+                "valueCodeableConcept": {
+                  "text": "≥1% of tumor cells stained positive"
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "≥1% of tumor cells stained positive"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "71388002",
+                      "display": "Procedure (procedure)"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "https://www.unmc.edu/nebraska-lexicon",
+                      "code": "86273004",
+                      "display": "Biopsy"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "the most recent tumor biopsy"
+                  }
+                ],
+                "exclude": false
+              }
+            ]
+          },
+          {
+            "resourceType": "Group",
+            "id": "nct04436744-exprespnode-3",
+            "meta": {
+              "profile": [
+                "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+              ]
+            },
+            "modifierExtension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "valueCode": "all-of"
+              }
+            ],
+            "name": "ConceptualCohortDefinition: Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/Colleg...",
+            "type": "person",
+            "membership": "definitional",
+            "description": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy",
+            "characteristic": [
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "https://www.unmc.edu/nebraska-lexicon",
+                      "code": "416053008",
+                      "display": "Oestrogen receptor positive tumour"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "text": "Defined by Reference"
+                },
+                "valueReference": {
+                  "reference": "#nct04436744-exprespnode-2",
+                  "type": "Group",
+                  "display": "ConceptualCohortDefinition: Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/Colleg..."
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy"
+                  }
+                ],
+                "exclude": false
+              }
+            ]
+          }
+        ],
+        "modifierExtension": [
+          {
+            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+            "valueCode": "all-of"
+          }
+        ],
+        "name": "USDM Eligibility Criteria for A Randomized, Multicenter, Open-Label, Two-Arm, Phase II, Neoadjuvant Study Evaluating the Efficacy, Safety, and Pharmacokinetics of GDC-9545 Plus Palbociclib Compared With Anastrozole Plus Palbociclib for Postmenopausal Women With Estrogen Receptor-Positive and HER2-Negative Untreated Early Breast Cancer",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "description": "Inclusion Criteria:\n\n* Postmenopausal women age ≥18 years\n* Histologically confirmed operable or inoperable invasive breast carcinoma\n* Candidate for neoadjuvant treatment and considered appropriate for endocrine therapy\n* Willingness to undergo breast surgery after neoadjuvant treatment and to provide three mandatory tumor samples\n* Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy\n* Documented progesterone receptor status (positive or negative) as per local assessment\n* Documented human epidermal growth factor receptor-2 (HER2)-negative tumor in accordance to 2018 ASCO/CAP guidelines (Wolff et al. 2018), assessed locally on the most recent tumor biopsy\n* Ki67 score ≥5% analyzed centrally or locally\n* Eastern Cooperative Oncology Group Performance Status 0-1\n* Adequate organ function\n\nExclusion Criteria:\n\n* Stage IV (metastatic) breast cancer\n* Inflammatory breast cancer (cT4d)\n* Bilateral invasive breast cancer\n* History of invasive breast cancer, ductal carcinoma in situ or lobular carcinoma in situ and other malignancy within 5 years prior to screening\n* Previous systemic or local treatment for the primary breast cancer currently under investigation\n* History of any prior treatment with aromatase inhibitors (AIs), tamoxifen, selective estrogen receptor down regulator, or cyclin-dependent kinase 4 and 6 inhibitors\n* Major surgery within 4 weeks prior to randomization\n* Known clinically significant history of liver disease consistent with Child-Pugh Class B or C, including hepatitis\n* Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for entry into this study\n* History of allergy to anastrozole, or palbociclib or any of its excipients\n* Known issues with swallowing oral medication\n* History of documented hemorrhagic diathesis, coagulopathy, or thromboembolism\n* Active cardiac disease or history of cardiac dysfunction\n* Current treatment with medications that are well known to prolong the QT interval\n* Active inflammatory bowel disease or chronic diarrhea, short bowel syndrome, or major upper gastrointestinal surgery including gastric resection\n* Treatment with strong CYP3A4 inhibitors or inducers within 14 days or 5 drug elimination half-lives prior to randomization\n* Known HIV infection\n* Serious infection requiring oral or IV antibiotics, or other clinically significant infection within 14 days prior to screening\n* Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study",
+        "characteristic": [
+          {
+            "code": {
+              "text": "Defined by Reference"
+            },
+            "valueReference": {
+              "reference": "#nct04436744-exprespnode-1",
+              "type": "Group",
+              "display": "ConceptualCohortDefinition: Postmenopausal women age ≥18 years"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Postmenopausal women age ≥18 years"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Histologically confirmed operable or inoperable invasive breast carcinoma"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Histologically confirmed operable or inoperable invasive breast carcinoma"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Candidate for neoadjuvant treatment and considered appropriate for endocrine therapy"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Candidate for neoadjuvant treatment and considered appropriate for endocrine therapy"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Willingness to undergo breast surgery after neoadjuvant treatment and to provide three mandatory tumor samples"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Willingness to undergo breast surgery after neoadjuvant treatment and to provide three mandatory tumor samples"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by Reference"
+            },
+            "valueReference": {
+              "reference": "#nct04436744-exprespnode-3",
+              "type": "Group",
+              "display": "ConceptualCohortDefinition: Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/Colleg..."
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Documented progesterone receptor status (positive or negative) as per local assessment"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Documented progesterone receptor status (positive or negative) as per local assessment"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Documented human epidermal growth factor receptor-2 (HER2)-negative tumor in accordance to 2018 ASCO/CAP guidelines (Wolff et al. 2018), assessed locally on the most recent tumor biopsy"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Documented human epidermal growth factor receptor-2 (HER2)-negative tumor in accordance to 2018 ASCO/CAP guidelines (Wolff et al. 2018), assessed locally on the most recent tumor biopsy"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Ki67 score ≥5% analyzed centrally or locally"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Ki67 score ≥5% analyzed centrally or locally"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Eastern Cooperative Oncology Group Performance Status 0-1"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Eastern Cooperative Oncology Group Performance Status 0-1"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Adequate organ function"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Adequate organ function"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Stage IV (metastatic) breast cancer"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Stage IV (metastatic) breast cancer"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Inflammatory breast cancer (cT4d"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Inflammatory breast cancer (cT4d"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Bilateral invasive breast cancer"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Bilateral invasive breast cancer"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "History of invasive breast cancer, ductal carcinoma in situ or lobular carcinoma in situ and other malignancy within 5 years prior to screening"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "History of invasive breast cancer, ductal carcinoma in situ or lobular carcinoma in situ and other malignancy within 5 years prior to screening"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Previous systemic or local treatment for the primary breast cancer currently under investigation"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Previous systemic or local treatment for the primary breast cancer currently under investigation"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "History of any prior treatment with aromatase inhibitors (AIs), tamoxifen, selective estrogen receptor down regulator, or cyclin-dependent kinase 4 and 6 inhibitors"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "History of any prior treatment with aromatase inhibitors (AIs), tamoxifen, selective estrogen receptor down regulator, or cyclin-dependent kinase 4 and 6 inhibitors"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Major surgery within 4 weeks prior to randomization"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Major surgery within 4 weeks prior to randomization"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Known clinically significant history of liver disease consistent with Child-Pugh Class B or C, including hepatitis"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Known clinically significant history of liver disease consistent with Child-Pugh Class B or C, including hepatitis"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for entry into this study"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for entry into this study"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "History of allergy to anastrozole, or palbociclib or any of its excipients"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "History of allergy to anastrozole, or palbociclib or any of its excipients"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Known issues with swallowing oral medication"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Known issues with swallowing oral medication"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "History of documented hemorrhagic diathesis, coagulopathy, or thromboembolism"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "History of documented hemorrhagic diathesis, coagulopathy, or thromboembolism"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Active cardiac disease or history of cardiac dysfunction"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Active cardiac disease or history of cardiac dysfunction"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Current treatment with medications that are well known to prolong the QT interval"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Current treatment with medications that are well known to prolong the QT interval"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Active inflammatory bowel disease or chronic diarrhea, short bowel syndrome, or major upper gastrointestinal surgery including gastric resection"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Active inflammatory bowel disease or chronic diarrhea, short bowel syndrome, or major upper gastrointestinal surgery including gastric resection"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Treatment with strong CYP3A4 inhibitors or inducers within 14 days or 5 drug elimination half-lives prior to randomization"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Treatment with strong CYP3A4 inhibitors or inducers within 14 days or 5 drug elimination half-lives prior to randomization"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Known HIV infection"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Known HIV infection"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Serious infection requiring oral or IV antibiotics, or other clinically significant infection within 14 days prior to screening"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Serious infection requiring oral or IV antibiotics, or other clinically significant infection within 14 days prior to screening"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study"
+              }
+            ],
+            "exclude": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/NCT04436744-comparison-group-0",
+      "resource": {
+        "resourceType": "Group",
+        "id": "NCT04436744-comparison-group-0",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "name": "Giredestrant + Palbociclib",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "code": {
+          "text": "Experimental"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/NCT04436744-comparison-group-1",
+      "resource": {
+        "resourceType": "Group",
+        "id": "NCT04436744-comparison-group-1",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "name": "Anastrozole + Palbociclib",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "code": {
+          "text": "Active Comparator"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/EvidenceVariable/nct04436744-evidencevariable-1",
+      "resource": {
+        "resourceType": "EvidenceVariable",
+        "id": "nct04436744-evidencevariable-1",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/evidenceVariable-readi"
+          ]
+        },
+        "name": "Nct04436744_evidencevariable_1",
+        "title": "Giredestrant",
+        "status": "active",
+        "characteristic": [
+          {
+            "definitionCodeableConcept": {
+              "text": "Giredestrant"
+            }
+          }
+        ],
+        "handling": "dichotomous",
+        "category": [
+          {
+            "name": "Intervention Type",
+            "valueCodeableConcept": {
+              "text": "DRUG"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/EvidenceVariable/nct04436744-evidencevariable-2",
+      "resource": {
+        "resourceType": "EvidenceVariable",
+        "id": "nct04436744-evidencevariable-2",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/evidenceVariable-readi"
+          ]
+        },
+        "name": "Nct04436744_evidencevariable_2",
+        "title": "Anastrozole",
+        "status": "active",
+        "characteristic": [
+          {
+            "definitionCodeableConcept": {
+              "text": "Anastrozole"
+            }
+          }
+        ],
+        "handling": "dichotomous",
+        "category": [
+          {
+            "name": "Intervention Type",
+            "valueCodeableConcept": {
+              "text": "DRUG"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/EvidenceVariable/nct04436744-evidencevariable-3",
+      "resource": {
+        "resourceType": "EvidenceVariable",
+        "id": "nct04436744-evidencevariable-3",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/evidenceVariable-readi"
+          ]
+        },
+        "name": "Nct04436744_evidencevariable_3",
+        "title": "Palbociclib",
+        "status": "active",
+        "characteristic": [
+          {
+            "definitionCodeableConcept": {
+              "text": "Palbociclib"
+            }
+          }
+        ],
+        "handling": "dichotomous",
+        "category": [
+          {
+            "name": "Intervention Type",
+            "valueCodeableConcept": {
+              "text": "DRUG"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/EvidenceVariable/nct04436744-evidencevariable-4",
+      "resource": {
+        "resourceType": "EvidenceVariable",
+        "id": "nct04436744-evidencevariable-4",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/evidenceVariable-readi"
+          ]
+        },
+        "name": "Nct04436744_evidencevariable_4",
+        "title": "Surgery",
+        "status": "active",
+        "characteristic": [
+          {
+            "definitionCodeableConcept": {
+              "text": "Surgery"
+            }
+          }
+        ],
+        "handling": "dichotomous",
+        "category": [
+          {
+            "name": "Intervention Type",
+            "valueCodeableConcept": {
+              "text": "PROCEDURE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-1",
+      "resource": {
+        "id": "nct04436744-site-1",
+        "resourceType": "Location",
+        "name": "UCLA - Burbank",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Burbank",
+          "state": "California",
+          "country": "United States",
+          "postalCode": "91505"
+        },
+        "position": {
+          "latitude": 34.18084,
+          "longitude": -118.30897
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-2",
+      "resource": {
+        "id": "nct04436744-site-2",
+        "resourceType": "Location",
+        "name": "UCLA - Laguna Hills",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Laguna Hills",
+          "state": "California",
+          "country": "United States",
+          "postalCode": "92653"
+        },
+        "position": {
+          "latitude": 33.61252,
+          "longitude": -117.71283
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-3",
+      "resource": {
+        "id": "nct04436744-site-3",
+        "resourceType": "Location",
+        "name": "UCLA Hematology/Oncology-San Luis Obispo",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "San Luis Obispo",
+          "state": "California",
+          "country": "United States",
+          "postalCode": "93401"
+        },
+        "position": {
+          "latitude": 35.28275,
+          "longitude": -120.65962
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-4",
+      "resource": {
+        "id": "nct04436744-site-4",
+        "resourceType": "Location",
+        "name": "UCLA Hematology Oncology-Santa Monica",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Santa Monica",
+          "state": "California",
+          "country": "United States",
+          "postalCode": "90404"
+        },
+        "position": {
+          "latitude": 34.01949,
+          "longitude": -118.49138
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-5",
+      "resource": {
+        "id": "nct04436744-site-5",
+        "resourceType": "Location",
+        "name": "Torrance Memorial Physician Network/Cancer Care",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Torrance",
+          "state": "California",
+          "country": "United States",
+          "postalCode": "90505"
+        },
+        "position": {
+          "latitude": 33.83585,
+          "longitude": -118.34063
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-6",
+      "resource": {
+        "id": "nct04436744-site-6",
+        "resourceType": "Location",
+        "name": "Orlando Health Inc.",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Orlando",
+          "state": "Florida",
+          "country": "United States",
+          "postalCode": "32806"
+        },
+        "position": {
+          "latitude": 28.53834,
+          "longitude": -81.37924
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-7",
+      "resource": {
+        "id": "nct04436744-site-7",
+        "resourceType": "Location",
+        "name": "SCRI Florida Cancer Specialists East",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "West Palm Beach",
+          "state": "Florida",
+          "country": "United States",
+          "postalCode": "33401"
+        },
+        "position": {
+          "latitude": 26.71534,
+          "longitude": -80.05337
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-8",
+      "resource": {
+        "id": "nct04436744-site-8",
+        "resourceType": "Location",
+        "name": "Saint Barnabas Medical Center Cancer Center",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Livingston",
+          "state": "New Jersey",
+          "country": "United States",
+          "postalCode": "07039"
+        },
+        "position": {
+          "latitude": 40.79593,
+          "longitude": -74.31487
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-9",
+      "resource": {
+        "id": "nct04436744-site-9",
+        "resourceType": "Location",
+        "name": "Tennessee Oncology; Sarah Cannon Research Institute",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Nashville",
+          "state": "Tennessee",
+          "country": "United States",
+          "postalCode": "37203"
+        },
+        "position": {
+          "latitude": 36.16589,
+          "longitude": -86.78444
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-10",
+      "resource": {
+        "id": "nct04436744-site-10",
+        "resourceType": "Location",
+        "name": "Univ of Wisconsin-Madison; Clinical Science Center",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Madison",
+          "state": "Wisconsin",
+          "country": "United States",
+          "postalCode": "53762"
+        },
+        "position": {
+          "latitude": 43.07305,
+          "longitude": -89.40123
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-11",
+      "resource": {
+        "id": "nct04436744-site-11",
+        "resourceType": "Location",
+        "name": "Macquarie University Hospital",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Macquarie Park",
+          "state": "New South Wales",
+          "country": "Australia",
+          "postalCode": "2109"
+        },
+        "position": {
+          "latitude": -33.78105,
+          "longitude": 151.12757
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-12",
+      "resource": {
+        "id": "nct04436744-site-12",
+        "resourceType": "Location",
+        "name": "Westmead Hospital; Medical Oncology and Pallative Care",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Westmead",
+          "state": "New South Wales",
+          "country": "Australia",
+          "postalCode": "2145"
+        },
+        "position": {
+          "latitude": -33.80383,
+          "longitude": 150.98768
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-13",
+      "resource": {
+        "id": "nct04436744-site-13",
+        "resourceType": "Location",
+        "name": "Hospital do Cancer de Pernambuco - HCP",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Recife",
+          "state": "Pernambuco",
+          "country": "Brazil",
+          "postalCode": "50040-000"
+        },
+        "position": {
+          "latitude": -8.05389,
+          "longitude": -34.88111
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-14",
+      "resource": {
+        "id": "nct04436744-site-14",
+        "resourceType": "Location",
+        "name": "Santa Casa de Misericordia de Porto Alegre",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Porto Alegre",
+          "state": "Rio Grande do Sul",
+          "country": "Brazil",
+          "postalCode": "90050-170"
+        },
+        "position": {
+          "latitude": -30.03283,
+          "longitude": -51.23019
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-15",
+      "resource": {
+        "id": "nct04436744-site-15",
+        "resourceType": "Location",
+        "name": "Clinica de Pesquisa e Centro de Estudos em Oncologia Ginecologica e Mamaria Ltda",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil",
+          "postalCode": "01317-001"
+        },
+        "position": {
+          "latitude": -23.5475,
+          "longitude": -46.63611
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-16",
+      "resource": {
+        "id": "nct04436744-site-16",
+        "resourceType": "Location",
+        "name": "Núcleo de Pesquisa São Camilo; ONCOLOGIA CLINICA / QUIMIOTERAPIA",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "São Paulo",
+          "state": "São Paulo",
+          "country": "Brazil",
+          "postalCode": "04014-002"
+        },
+        "position": {
+          "latitude": -23.5475,
+          "longitude": -46.63611
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-17",
+      "resource": {
+        "id": "nct04436744-site-17",
+        "resourceType": "Location",
+        "name": "Universitätsklinikum Dresden",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Dresden",
+          "country": "Germany",
+          "postalCode": "01307"
+        },
+        "position": {
+          "latitude": 51.05089,
+          "longitude": 13.73832
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-18",
+      "resource": {
+        "id": "nct04436744-site-18",
+        "resourceType": "Location",
+        "name": "LUISENKRANKENHAUS; Senological Oncology",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Düsseldorf",
+          "country": "Germany",
+          "postalCode": "40235"
+        },
+        "position": {
+          "latitude": 51.22319,
+          "longitude": 6.77927
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-19",
+      "resource": {
+        "id": "nct04436744-site-19",
+        "resourceType": "Location",
+        "name": "UNIVERSITATSKLINIKUM ERLANGEN; Department of Gynecology and Obstetrics",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Erlangen",
+          "country": "Germany",
+          "postalCode": "91054"
+        },
+        "position": {
+          "latitude": 49.59099,
+          "longitude": 11.00783
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-20",
+      "resource": {
+        "id": "nct04436744-site-20",
+        "resourceType": "Location",
+        "name": "Bacs-Kiskun Megyei Korhaz, SZTE AOK Oktato Korhaza, Onkoradiologiai Kozpont; Onkoradiologiai Kozpont",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Kecskemét",
+          "country": "Hungary",
+          "postalCode": "6000"
+        },
+        "position": {
+          "latitude": 46.90618,
+          "longitude": 19.69128
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-21",
+      "resource": {
+        "id": "nct04436744-site-21",
+        "resourceType": "Location",
+        "name": "Tolna Megyei Kórház, Onkológia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Szekszárd",
+          "country": "Hungary",
+          "postalCode": "7100"
+        },
+        "position": {
+          "latitude": 46.34723,
+          "longitude": 18.71189
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-22",
+      "resource": {
+        "id": "nct04436744-site-22",
+        "resourceType": "Location",
+        "name": "Szpital Morski Im. Pck; Oncology & Radiotherapy Dept",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Gdynia",
+          "country": "Poland",
+          "postalCode": "81-519"
+        },
+        "position": {
+          "latitude": 54.51889,
+          "longitude": 18.53188
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-23",
+      "resource": {
+        "id": "nct04436744-site-23",
+        "resourceType": "Location",
+        "name": "COZL Oddzial Onkologii Klinicznej z pododdzialem Chemioterapii Dziennej",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Lublin",
+          "country": "Poland",
+          "postalCode": "20-090"
+        },
+        "position": {
+          "latitude": 51.25058,
+          "longitude": 22.57009
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-24",
+      "resource": {
+        "id": "nct04436744-site-24",
+        "resourceType": "Location",
+        "name": "Centrum Onkologii - Inst.Im. Marii Sklodowskiej-Curie; Oncology",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Warsaw",
+          "country": "Poland",
+          "postalCode": "02-781"
+        },
+        "position": {
+          "latitude": 52.22977,
+          "longitude": 21.01178
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-25",
+      "resource": {
+        "id": "nct04436744-site-25",
+        "resourceType": "Location",
+        "name": "DOLNOSLASKIE CENTRUM ONKOLOGII; Oddzial Chirurgii Piersi",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Wroclaw",
+          "country": "Poland",
+          "postalCode": "53-413"
+        },
+        "position": {
+          "latitude": 51.10286,
+          "longitude": 17.03006
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-26",
+      "resource": {
+        "id": "nct04436744-site-26",
+        "resourceType": "Location",
+        "name": "Moscow City Oncology Hospital #62",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Moscovskaya Oblast",
+          "state": "Moscow Oblast",
+          "country": "Russia",
+          "postalCode": "143423"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-27",
+      "resource": {
+        "id": "nct04436744-site-27",
+        "resourceType": "Location",
+        "name": "Private Healthcare Institution Clinical Hospital RZhD Medicine",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Saint Petersburg",
+          "state": "Sankt-Peterburg",
+          "country": "Russia",
+          "postalCode": "195271"
+        },
+        "position": {
+          "latitude": 59.93863,
+          "longitude": 30.31413
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-28",
+      "resource": {
+        "id": "nct04436744-site-28",
+        "resourceType": "Location",
+        "name": "Republican Clinical Oncology Dispensary of Ministry of Healthcare of Tatarstan Republic",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Kazan'",
+          "state": "Tatarstan Republic",
+          "country": "Russia",
+          "postalCode": "420029"
+        },
+        "position": {
+          "latitude": 55.78874,
+          "longitude": 49.12214
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-29",
+      "resource": {
+        "id": "nct04436744-site-29",
+        "resourceType": "Location",
+        "name": "Filial #1 Regional Oncology Dispensary of Nizhniy Novgorod",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Nizhny Novgorod",
+          "state": "Niznij Novgorod",
+          "country": "Russia",
+          "postalCode": "603081"
+        },
+        "position": {
+          "latitude": 56.32867,
+          "longitude": 44.00205
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-30",
+      "resource": {
+        "id": "nct04436744-site-30",
+        "resourceType": "Location",
+        "name": "FSI \"SRC of Oncology n. a. N.N.Petrov of Rosmedtekhnologiy\"",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Saint Petersburg",
+          "country": "Russia",
+          "postalCode": "197758"
+        },
+        "position": {
+          "latitude": 59.93863,
+          "longitude": 30.31413
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-31",
+      "resource": {
+        "id": "nct04436744-site-31",
+        "resourceType": "Location",
+        "name": "S-Pb clinical scientific practical center of specialized kinds of medical care (oncological)",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Saint Petersburg",
+          "state": "Sankt-Peterburg",
+          "country": "Russia",
+          "postalCode": "197758"
+        },
+        "position": {
+          "latitude": 59.93863,
+          "longitude": 30.31413
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-32",
+      "resource": {
+        "id": "nct04436744-site-32",
+        "resourceType": "Location",
+        "name": "National Cancer Center; Medical Oncology",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Gyeonggi-do",
+          "country": "South Korea",
+          "postalCode": "410-769"
+        },
+        "position": {
+          "latitude": 37.58944,
+          "longitude": 126.76917
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-33",
+      "resource": {
+        "id": "nct04436744-site-33",
+        "resourceType": "Location",
+        "name": "Seoul National University Hospital",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seoul",
+          "country": "South Korea",
+          "postalCode": "03080"
+        },
+        "position": {
+          "latitude": 37.566,
+          "longitude": 126.9784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-34",
+      "resource": {
+        "id": "nct04436744-site-34",
+        "resourceType": "Location",
+        "name": "Asan Medical Center",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seoul",
+          "country": "South Korea",
+          "postalCode": "05505"
+        },
+        "position": {
+          "latitude": 37.566,
+          "longitude": 126.9784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-35",
+      "resource": {
+        "id": "nct04436744-site-35",
+        "resourceType": "Location",
+        "name": "Severance Hospital; Internal Medicine",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seoul",
+          "country": "South Korea",
+          "postalCode": "110-744"
+        },
+        "position": {
+          "latitude": 37.566,
+          "longitude": 126.9784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-36",
+      "resource": {
+        "id": "nct04436744-site-36",
+        "resourceType": "Location",
+        "name": "Samsung Medical Center",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seoul",
+          "country": "South Korea",
+          "postalCode": "135-710"
+        },
+        "position": {
+          "latitude": 37.566,
+          "longitude": 126.9784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-37",
+      "resource": {
+        "id": "nct04436744-site-37",
+        "resourceType": "Location",
+        "name": "The Catholic University of Korea Seoul St. Mary's Hospital",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seoul",
+          "country": "South Korea",
+          "postalCode": "6591"
+        },
+        "position": {
+          "latitude": 37.566,
+          "longitude": 126.9784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-38",
+      "resource": {
+        "id": "nct04436744-site-38",
+        "resourceType": "Location",
+        "name": "Institutio Catalan De Oncologia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Badalona",
+          "state": "Barcelona",
+          "country": "Spain",
+          "postalCode": "08916"
+        },
+        "position": {
+          "latitude": 41.45004,
+          "longitude": 2.24741
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-39",
+      "resource": {
+        "id": "nct04436744-site-39",
+        "resourceType": "Location",
+        "name": "Complejo Hospitalario de Althaia; Servicio de Oncologia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Manresa",
+          "state": "Barcelona",
+          "country": "Spain",
+          "postalCode": "08243"
+        },
+        "position": {
+          "latitude": 41.72815,
+          "longitude": 1.82399
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-40",
+      "resource": {
+        "id": "nct04436744-site-40",
+        "resourceType": "Location",
+        "name": "Hospital de Jerez de la Frontera; Servicio de Oncologia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Jerez de la Frontera",
+          "state": "Cadiz",
+          "country": "Spain",
+          "postalCode": "11407"
+        },
+        "position": {
+          "latitude": 36.68645,
+          "longitude": -6.13606
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-41",
+      "resource": {
+        "id": "nct04436744-site-41",
+        "resourceType": "Location",
+        "name": "Hospital Universitari Arnau de Vilanova",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Lleida",
+          "state": "Lerida",
+          "country": "Spain",
+          "postalCode": "25198"
+        },
+        "position": {
+          "latitude": 41.61674,
+          "longitude": 0.62218
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-42",
+      "resource": {
+        "id": "nct04436744-site-42",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Puerta de Hierro Majadahonda",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Madrid",
+          "country": "Spain",
+          "postalCode": "28222"
+        },
+        "position": {
+          "latitude": 40.4165,
+          "longitude": -3.70256
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-43",
+      "resource": {
+        "id": "nct04436744-site-43",
+        "resourceType": "Location",
+        "name": "Hospital de Navarra; Servicio de Oncologia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Navarra",
+          "state": "Navarre",
+          "country": "Spain",
+          "postalCode": "31008"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-44",
+      "resource": {
+        "id": "nct04436744-site-44",
+        "resourceType": "Location",
+        "name": "Hospital Universitari Sant Joan de Reus; Planta baja, color lila",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Reus",
+          "state": "Tarragona",
+          "country": "Spain",
+          "postalCode": "43204"
+        },
+        "position": {
+          "latitude": 41.15612,
+          "longitude": 1.10687
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-45",
+      "resource": {
+        "id": "nct04436744-site-45",
+        "resourceType": "Location",
+        "name": "Hospital Universitario de Canarias;servicio de Oncologia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "San Cristóbal de La Laguna",
+          "state": "Tenerife",
+          "country": "Spain",
+          "postalCode": "38320"
+        },
+        "position": {
+          "latitude": 28.4853,
+          "longitude": -16.32014
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-46",
+      "resource": {
+        "id": "nct04436744-site-46",
+        "resourceType": "Location",
+        "name": "Hospital de la Santa Creu i Sant Pau",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Barcelona",
+          "state": "Barcelona",
+          "country": "Spain",
+          "postalCode": "08025"
+        },
+        "position": {
+          "latitude": 41.38879,
+          "longitude": 2.15899
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-47",
+      "resource": {
+        "id": "nct04436744-site-47",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Quirón Dexeus",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Barcelona",
+          "country": "Spain",
+          "postalCode": "08028"
+        },
+        "position": {
+          "latitude": 41.38879,
+          "longitude": 2.15899
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-48",
+      "resource": {
+        "id": "nct04436744-site-48",
+        "resourceType": "Location",
+        "name": "Hospital Universitari Vall d'Hebron",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Barcelona",
+          "country": "Spain",
+          "postalCode": "08035"
+        },
+        "position": {
+          "latitude": 41.38879,
+          "longitude": 2.15899
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-49",
+      "resource": {
+        "id": "nct04436744-site-49",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Virgen de las Nieves : Hospital General",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Granada",
+          "country": "Spain",
+          "postalCode": "18014"
+        },
+        "position": {
+          "latitude": 37.18817,
+          "longitude": -3.60667
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-50",
+      "resource": {
+        "id": "nct04436744-site-50",
+        "resourceType": "Location",
+        "name": "Hospital Clinico San Cecilio",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Granada",
+          "country": "Spain",
+          "postalCode": "18016"
+        },
+        "position": {
+          "latitude": 37.18817,
+          "longitude": -3.60667
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-51",
+      "resource": {
+        "id": "nct04436744-site-51",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Lucus Augusti",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Lugo",
+          "state": "Lugo",
+          "country": "Spain",
+          "postalCode": "27003"
+        },
+        "position": {
+          "latitude": 43.00992,
+          "longitude": -7.55602
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-52",
+      "resource": {
+        "id": "nct04436744-site-52",
+        "resourceType": "Location",
+        "name": "Hospital Universitario La Paz",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Madrid",
+          "country": "Spain",
+          "postalCode": "280146"
+        },
+        "position": {
+          "latitude": 40.4165,
+          "longitude": -3.70256
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-53",
+      "resource": {
+        "id": "nct04436744-site-53",
+        "resourceType": "Location",
+        "name": "Fundación Jimenez Díaz",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Madrid",
+          "country": "Spain",
+          "postalCode": "28040"
+        },
+        "position": {
+          "latitude": 40.4165,
+          "longitude": -3.70256
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-54",
+      "resource": {
+        "id": "nct04436744-site-54",
+        "resourceType": "Location",
+        "name": "Hosp Univ Fundacion Alcorcon",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Madrid",
+          "country": "Spain",
+          "postalCode": "28922"
+        },
+        "position": {
+          "latitude": 40.4165,
+          "longitude": -3.70256
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-55",
+      "resource": {
+        "id": "nct04436744-site-55",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Virgen de La Arrixaca",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "El Palmar",
+          "state": "Murcia",
+          "country": "Spain",
+          "postalCode": "30120"
+        },
+        "position": {
+          "latitude": 37.93939,
+          "longitude": -1.16095
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-56",
+      "resource": {
+        "id": "nct04436744-site-56",
+        "resourceType": "Location",
+        "name": "Hospital Universitario Virgen Macarena",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Seville",
+          "country": "Spain",
+          "postalCode": "41009"
+        },
+        "position": {
+          "latitude": 37.38283,
+          "longitude": -5.97317
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-57",
+      "resource": {
+        "id": "nct04436744-site-57",
+        "resourceType": "Location",
+        "name": "Hospital General Universitario de Valencia",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Valencia",
+          "country": "Spain",
+          "postalCode": "46014"
+        },
+        "position": {
+          "latitude": 39.47391,
+          "longitude": -0.37966
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-58",
+      "resource": {
+        "id": "nct04436744-site-58",
+        "resourceType": "Location",
+        "name": "National Cheng Kung Uni Hospital; Surgery",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Tainan",
+          "country": "Taiwan",
+          "postalCode": "704"
+        },
+        "position": {
+          "latitude": 22.99259,
+          "longitude": 120.20507
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-59",
+      "resource": {
+        "id": "nct04436744-site-59",
+        "resourceType": "Location",
+        "name": "National Taiwan Uni Hospital; General Surgery",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Taipei",
+          "country": "Taiwan",
+          "postalCode": "100"
+        },
+        "position": {
+          "latitude": 25.05306,
+          "longitude": 121.52639
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-60",
+      "resource": {
+        "id": "nct04436744-site-60",
+        "resourceType": "Location",
+        "name": "Regional Oncology Center of Kharkiv Regional Council; Department of Soft Tissues and Breast Cancer",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Kharkiv",
+          "state": "Kharkiv Governorate",
+          "country": "Ukraine",
+          "postalCode": "61070"
+        },
+        "position": {
+          "latitude": 49.98177,
+          "longitude": 36.25475
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-61",
+      "resource": {
+        "id": "nct04436744-site-61",
+        "resourceType": "Location",
+        "name": "Odesa Regional Clinical Hospital; Department of Thoracic Surgery",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Odesa",
+          "state": "Kharkiv Governorate",
+          "country": "Ukraine",
+          "postalCode": "65025"
+        },
+        "position": {
+          "latitude": 46.48572,
+          "longitude": 30.74383
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-62",
+      "resource": {
+        "id": "nct04436744-site-62",
+        "resourceType": "Location",
+        "name": "Khmelnytsky Regional Antitumor Center; Department of Breast, Skin, Soft Tissues and Bones Tumors",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Khmelnytskyi",
+          "state": "Podolia Governorate",
+          "country": "Ukraine",
+          "postalCode": "29009"
+        },
+        "position": {
+          "latitude": 49.41835,
+          "longitude": 26.97936
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-63",
+      "resource": {
+        "id": "nct04436744-site-63",
+        "resourceType": "Location",
+        "name": "Municipal institution Dnipropetrovsk City Multifield Clinical Hospital #4; dept. of Chemotherapy",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Dnipropetrovsk",
+          "country": "Ukraine",
+          "postalCode": "49102"
+        },
+        "position": {
+          "latitude": 48.46664,
+          "longitude": 35.04066
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-64",
+      "resource": {
+        "id": "nct04436744-site-64",
+        "resourceType": "Location",
+        "name": "ME Kryviy Rih Oncology Dispensary of Dnipropetrovs'k Regional Council; Chemotherapy Department",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Kryvyi Rih",
+          "country": "Ukraine",
+          "postalCode": "50048"
+        },
+        "position": {
+          "latitude": 47.90572,
+          "longitude": 33.39404
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct04436744-site-65",
+      "resource": {
+        "id": "nct04436744-site-65",
+        "resourceType": "Location",
+        "name": "Kyiv Regional Oncological Dispensary",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Kyiv",
+          "country": "Ukraine",
+          "postalCode": "04107"
+        },
+        "position": {
+          "latitude": 50.45466,
+          "longitude": 30.5238
+        }
+      }
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-12-08T12:58:30Z",
+    "profile": [
+      "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/bundle-readi"
+    ]
+  }
+}

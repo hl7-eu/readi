@@ -1,0 +1,4150 @@
+{
+  "id": "nct01444456-bundle-1",
+  "type": "collection",
+  "resourceType": "Bundle",
+  "entry": [
+    {
+      "fullUrl": "https://example.org/resources/ResearchStudy/nct01444456-researchstudy-1",
+      "resource": {
+        "resourceType": "ResearchStudy",
+        "id": "nct01444456-researchstudy-1",
+        "meta": {
+          "lastUpdated": "2026-12-08T12:59:00Z",
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-readi"
+          ]
+        },
+        "extension": [
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/artifact-useContext",
+            "valueUsageContext": {
+              "code": {
+                "system": "http://terminology.hl7.org/CodeSystem/usage-context-type",
+                "code": "age",
+                "display": "Age Range"
+              },
+              "valueRange": {
+                "low": {
+                  "value": 18,
+                  "unit": "Year"
+                },
+                "high": {
+                  "value": 120,
+                  "unit": "Year"
+                }
+              }
+            }
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-submission-qc",
+                      "display": "Registration submission Quality Check"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2011-09-29"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-submission",
+                      "display": "Registration submission"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2011-09-29"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "registration-posting",
+                      "display": "Registration posting"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2011-09-30"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "primary-outcome-data-collection",
+                      "display": "Primary outcome data collection"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2013-08-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "record-verification",
+                      "display": "Record Verification"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2017-02-03"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "update-submission",
+                      "display": "Update submission"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2017-02-07"
+                }
+              }
+            ]
+          },
+          {
+            "url": "http://hl7.org/fhir/StructureDefinition/researchStudy-studyRegistration",
+            "extension": [
+              {
+                "url": "activity",
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://hl7.org/fhir/research-study-registration-activity",
+                      "code": "update-posting",
+                      "display": "Update posting"
+                    }
+                  ]
+                }
+              },
+              {
+                "url": "actual",
+                "valueBoolean": true
+              },
+              {
+                "url": "period",
+                "valuePeriod": {
+                  "end": "2017-03-20"
+                }
+              }
+            ]
+          }
+        ],
+        "identifier": [
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "NCT01444456",
+            "system": "https://clinicaltrials.gov/nctid",
+            "assigner": {
+              "display": "ClinicalTrials.gov"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C132351",
+                  "display": "Sponsor Protocol Identifier"
+                }
+              ]
+            },
+            "value": "20101123",
+            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/3f756536-59b8-11f1-88c9-06f8a75ca395",
+            "assigner": {
+              "display": "Amgen"
+            }
+          }
+        ],
+        "name": "NCT01444456 FHIR Transform",
+        "title": "Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)",
+        "label": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "official",
+                  "display": "Official title"
+                }
+              ]
+            },
+            "value": "Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "short-title",
+                  "display": "Short title"
+                }
+              ]
+            },
+            "value": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/title-type",
+                  "code": "plain-language",
+                  "display": "Plain language title"
+                }
+              ]
+            },
+            "value": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
+          }
+        ],
+        "status": "active",
+        "studyDesign": [
+          {
+            "coding": [
+              {
+                "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                "code": "C16084",
+                "display": "Observational Study"
+              },
+              {
+                "system": "http://hl7.org/fhir/study-design",
+                "code": "SEVCO:01002",
+                "display": "observational research"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://clinicaltrials.gov/data-about-studies/study-data-structure#enum-ObservationalModel",
+                "code": "COHORT",
+                "display": "Cohort"
+              }
+            ]
+          }
+        ],
+        "condition": [
+          {
+            "text": "Esophageal Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D004938",
+                "display": "Esophageal Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Ovarian Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D010051",
+                "display": "Ovarian Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Stomach Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D013274",
+                "display": "Stomach Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Lung Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D008175",
+                "display": "Lung Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Breast Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D001943",
+                "display": "Breast Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D009369",
+                "display": "Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Anemia",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D000740",
+                "display": "Anemia"
+              }
+            ]
+          },
+          {
+            "text": "Colorectal Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D015179",
+                "display": "Colorectal Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Urinary Bladder Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D001749",
+                "display": "Urinary Bladder Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Prostatic Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D011471",
+                "display": "Prostatic Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Pancreatic Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D010190",
+                "display": "Pancreatic Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Kidney Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D007680",
+                "display": "Kidney Neoplasms"
+              }
+            ]
+          },
+          {
+            "text": "Endometrial Neoplasms",
+            "coding": [
+              {
+                "system": "http://terminology.hl7.org/CodeSystem/MSH",
+                "code": "D016889",
+                "display": "Endometrial Neoplasms"
+              }
+            ]
+          }
+        ],
+        "descriptionSummary": "This is a multicenter, international, prospective, observational study of patients who are receiving systemic chemotherapy for solid tumour cancers (breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric) and who are receiving darbepoetin alfa (Aranesp®) or other erythropoiesis-stimulating agent (ESA) to treat symptomatic anaemia.\n\nQuality of Life will be assessed electronically with the aim of estimating improvement in quality of life for those patients receiving darbepoetin alfa (Aranesp®) who also have an increase in haemoglobin (Hb) of ≥1 g/dL",
+        "description": "Before enrolling participants, each country was assigned to either cohort 1 (patients receiving only darbepoetin alfa) or cohort 2 (patients receiving any ESA). Cohort 2 was assigned only to those countries in which local regulations did not permit observational study participation by patients receiving a specific agent in a drug class.",
+        "site": [
+          {
+            "reference": "Location/nct01444456-site-1",
+            "type": "Location",
+            "display": "Research Site — Graz, 8042"
+          },
+          {
+            "reference": "Location/nct01444456-site-2",
+            "type": "Location",
+            "display": "Research Site — Innsbruck, 6020"
+          },
+          {
+            "reference": "Location/nct01444456-site-3",
+            "type": "Location",
+            "display": "Research Site — Sankt Pölten, 3100"
+          },
+          {
+            "reference": "Location/nct01444456-site-4",
+            "type": "Location",
+            "display": "Research Site — Vienna, 1090"
+          },
+          {
+            "reference": "Location/nct01444456-site-5",
+            "type": "Location",
+            "display": "Research Site — Vöcklabruck, 4840"
+          },
+          {
+            "reference": "Location/nct01444456-site-6",
+            "type": "Location",
+            "display": "Research Site — Wels, 4600"
+          },
+          {
+            "reference": "Location/nct01444456-site-7",
+            "type": "Location",
+            "display": "Research Site — Aalst, 9300"
+          },
+          {
+            "reference": "Location/nct01444456-site-8",
+            "type": "Location",
+            "display": "Research Site — Bonheiden, 2820"
+          },
+          {
+            "reference": "Location/nct01444456-site-9",
+            "type": "Location",
+            "display": "Research Site — Brasschaat, 2930"
+          },
+          {
+            "reference": "Location/nct01444456-site-10",
+            "type": "Location",
+            "display": "Research Site — Bruges, 8000"
+          },
+          {
+            "reference": "Location/nct01444456-site-11",
+            "type": "Location",
+            "display": "Research Site — Eupen, 4700"
+          },
+          {
+            "reference": "Location/nct01444456-site-12",
+            "type": "Location",
+            "display": "Research Site — Gilly, 6060"
+          },
+          {
+            "reference": "Location/nct01444456-site-13",
+            "type": "Location",
+            "display": "Research Site — Mechelen, 2800"
+          },
+          {
+            "reference": "Location/nct01444456-site-14",
+            "type": "Location",
+            "display": "Research Site — Namur, 5000"
+          },
+          {
+            "reference": "Location/nct01444456-site-15",
+            "type": "Location",
+            "display": "Research Site — Ostend, 8400"
+          },
+          {
+            "reference": "Location/nct01444456-site-16",
+            "type": "Location",
+            "display": "Research Site — Sint-Niklaas, 9100"
+          },
+          {
+            "reference": "Location/nct01444456-site-17",
+            "type": "Location",
+            "display": "Research Site — Verviers, 4800"
+          },
+          {
+            "reference": "Location/nct01444456-site-18",
+            "type": "Location",
+            "display": "Research Site — Aix-en-Provence, 13100"
+          },
+          {
+            "reference": "Location/nct01444456-site-19",
+            "type": "Location",
+            "display": "Research Site — Aix-en-Provence, 13616"
+          },
+          {
+            "reference": "Location/nct01444456-site-20",
+            "type": "Location",
+            "display": "Research Site — Amiens, 80000"
+          },
+          {
+            "reference": "Location/nct01444456-site-21",
+            "type": "Location",
+            "display": "Research Site — Aubagne, 13675"
+          },
+          {
+            "reference": "Location/nct01444456-site-22",
+            "type": "Location",
+            "display": "Research Site — Bayonne, 64100"
+          },
+          {
+            "reference": "Location/nct01444456-site-23",
+            "type": "Location",
+            "display": "Research Site — Besançon, 25030"
+          },
+          {
+            "reference": "Location/nct01444456-site-24",
+            "type": "Location",
+            "display": "Research Site — Bordeaux, 33077"
+          },
+          {
+            "reference": "Location/nct01444456-site-25",
+            "type": "Location",
+            "display": "Research Site — Boulogne Sur Mer Cédex, 62321"
+          },
+          {
+            "reference": "Location/nct01444456-site-26",
+            "type": "Location",
+            "display": "Research Site — Bourg-en-Bresse, 01012"
+          },
+          {
+            "reference": "Location/nct01444456-site-27",
+            "type": "Location",
+            "display": "Research Site — Brive-la-Gaillarde, 19312"
+          },
+          {
+            "reference": "Location/nct01444456-site-28",
+            "type": "Location",
+            "display": "Research Site — Carcassonne, 11890"
+          },
+          {
+            "reference": "Location/nct01444456-site-29",
+            "type": "Location",
+            "display": "Research Site — Clermont-Ferrand, 63000"
+          },
+          {
+            "reference": "Location/nct01444456-site-30",
+            "type": "Location",
+            "display": "Research Site — Clermont-Ferrand, 63011"
+          },
+          {
+            "reference": "Location/nct01444456-site-31",
+            "type": "Location",
+            "display": "Research Site — Colmar, 68024"
+          },
+          {
+            "reference": "Location/nct01444456-site-32",
+            "type": "Location",
+            "display": "Research Site — Dijon, 21034"
+          },
+          {
+            "reference": "Location/nct01444456-site-33",
+            "type": "Location",
+            "display": "Research Site — Draguignan, 83007"
+          },
+          {
+            "reference": "Location/nct01444456-site-34",
+            "type": "Location",
+            "display": "Research Site — La Seyne-sur-Mer, 83500"
+          },
+          {
+            "reference": "Location/nct01444456-site-35",
+            "type": "Location",
+            "display": "Research Site — Le Mans, 72037"
+          },
+          {
+            "reference": "Location/nct01444456-site-36",
+            "type": "Location",
+            "display": "Research Site — Longjumeau, 91161"
+          },
+          {
+            "reference": "Location/nct01444456-site-37",
+            "type": "Location",
+            "display": "Research Site — Marseille, 13009"
+          },
+          {
+            "reference": "Location/nct01444456-site-38",
+            "type": "Location",
+            "display": "Research Site — Marseille, 13331"
+          },
+          {
+            "reference": "Location/nct01444456-site-39",
+            "type": "Location",
+            "display": "Research Site — Mont-de-Marsan, 40000"
+          },
+          {
+            "reference": "Location/nct01444456-site-40",
+            "type": "Location",
+            "display": "Research Site — Montauban, 82013"
+          },
+          {
+            "reference": "Location/nct01444456-site-41",
+            "type": "Location",
+            "display": "Research Site — Nancy, 54100"
+          },
+          {
+            "reference": "Location/nct01444456-site-42",
+            "type": "Location",
+            "display": "Research Site — Orléans, 45000"
+          },
+          {
+            "reference": "Location/nct01444456-site-43",
+            "type": "Location",
+            "display": "Research Site — Paris, 75020"
+          },
+          {
+            "reference": "Location/nct01444456-site-44",
+            "type": "Location",
+            "display": "Research Site — Périgueux, 24004"
+          },
+          {
+            "reference": "Location/nct01444456-site-45",
+            "type": "Location",
+            "display": "Research Site — Pontoise, 95301"
+          },
+          {
+            "reference": "Location/nct01444456-site-46",
+            "type": "Location",
+            "display": "Research Site — Pringy, 74374"
+          },
+          {
+            "reference": "Location/nct01444456-site-47",
+            "type": "Location",
+            "display": "Research Site — Reims, 51056"
+          },
+          {
+            "reference": "Location/nct01444456-site-48",
+            "type": "Location",
+            "display": "Research Site — Reims, 51092"
+          },
+          {
+            "reference": "Location/nct01444456-site-49",
+            "type": "Location",
+            "display": "Research Site — Reims, 51100"
+          },
+          {
+            "reference": "Location/nct01444456-site-50",
+            "type": "Location",
+            "display": "Research Site — Rennes, 35033"
+          },
+          {
+            "reference": "Location/nct01444456-site-51",
+            "type": "Location",
+            "display": "Research Site — Rouen, 76000"
+          },
+          {
+            "reference": "Location/nct01444456-site-52",
+            "type": "Location",
+            "display": "Research Site — Saint-Grégoire, 35768"
+          },
+          {
+            "reference": "Location/nct01444456-site-53",
+            "type": "Location",
+            "display": "Research Site — Saint-Quentin, 02321"
+          },
+          {
+            "reference": "Location/nct01444456-site-54",
+            "type": "Location",
+            "display": "Research Site — Soissons, 02209"
+          },
+          {
+            "reference": "Location/nct01444456-site-55",
+            "type": "Location",
+            "display": "Research Site — Soyaux, 16800"
+          },
+          {
+            "reference": "Location/nct01444456-site-56",
+            "type": "Location",
+            "display": "Research Site — Strasbourg, 67000"
+          },
+          {
+            "reference": "Location/nct01444456-site-57",
+            "type": "Location",
+            "display": "Research Site — Vichy, 03207"
+          },
+          {
+            "reference": "Location/nct01444456-site-58",
+            "type": "Location",
+            "display": "Research Site — Villefranche-sur-Saône, 69400"
+          },
+          {
+            "reference": "Location/nct01444456-site-59",
+            "type": "Location",
+            "display": "Research Site — Villejuif, 94804"
+          },
+          {
+            "reference": "Location/nct01444456-site-60",
+            "type": "Location",
+            "display": "Research Site — Augsburg, 86150"
+          },
+          {
+            "reference": "Location/nct01444456-site-61",
+            "type": "Location",
+            "display": "Research Site — Berlin, 10317"
+          },
+          {
+            "reference": "Location/nct01444456-site-62",
+            "type": "Location",
+            "display": "Research Site — Berlin, 13055"
+          },
+          {
+            "reference": "Location/nct01444456-site-63",
+            "type": "Location",
+            "display": "Research Site — Berlin, 13347"
+          },
+          {
+            "reference": "Location/nct01444456-site-64",
+            "type": "Location",
+            "display": "Research Site — Bremerhaven, 27568"
+          },
+          {
+            "reference": "Location/nct01444456-site-65",
+            "type": "Location",
+            "display": "Research Site — Cologne, 50677"
+          },
+          {
+            "reference": "Location/nct01444456-site-66",
+            "type": "Location",
+            "display": "Research Site — Gelsenkirchen, 45899"
+          },
+          {
+            "reference": "Location/nct01444456-site-67",
+            "type": "Location",
+            "display": "Research Site — Goslar, 38642"
+          },
+          {
+            "reference": "Location/nct01444456-site-68",
+            "type": "Location",
+            "display": "Research Site — Halle, 06110"
+          },
+          {
+            "reference": "Location/nct01444456-site-69",
+            "type": "Location",
+            "display": "Research Site — Mannheim, 68165"
+          },
+          {
+            "reference": "Location/nct01444456-site-70",
+            "type": "Location",
+            "display": "Research Site — Neunkirchen, 66538"
+          },
+          {
+            "reference": "Location/nct01444456-site-71",
+            "type": "Location",
+            "display": "Research Site — Rotenburg (Wümme), 27356"
+          },
+          {
+            "reference": "Location/nct01444456-site-72",
+            "type": "Location",
+            "display": "Research Site — Soest, 59494"
+          },
+          {
+            "reference": "Location/nct01444456-site-73",
+            "type": "Location",
+            "display": "Research Site — Stralsund, 18435"
+          },
+          {
+            "reference": "Location/nct01444456-site-74",
+            "type": "Location",
+            "display": "Research Site — Würselen, 52146"
+          },
+          {
+            "reference": "Location/nct01444456-site-75",
+            "type": "Location",
+            "display": "Research Site — Athens, 11522"
+          },
+          {
+            "reference": "Location/nct01444456-site-76",
+            "type": "Location",
+            "display": "Research Site — Athens, 18547"
+          },
+          {
+            "reference": "Location/nct01444456-site-77",
+            "type": "Location",
+            "display": "Research Site — Chania, 73300"
+          },
+          {
+            "reference": "Location/nct01444456-site-78",
+            "type": "Location",
+            "display": "Research Site — Marousi, 15121"
+          },
+          {
+            "reference": "Location/nct01444456-site-79",
+            "type": "Location",
+            "display": "Research Site — Papagou, 11526"
+          },
+          {
+            "reference": "Location/nct01444456-site-80",
+            "type": "Location",
+            "display": "Research Site — Cefalù PA, 90015"
+          },
+          {
+            "reference": "Location/nct01444456-site-81",
+            "type": "Location",
+            "display": "Research Site — Naples, 80131"
+          },
+          {
+            "reference": "Location/nct01444456-site-82",
+            "type": "Location",
+            "display": "Research Site — Padova, 35128"
+          },
+          {
+            "reference": "Location/nct01444456-site-83",
+            "type": "Location",
+            "display": "Research Site — Roma, 00128"
+          },
+          {
+            "reference": "Location/nct01444456-site-84",
+            "type": "Location",
+            "display": "Research Site — Torino, 10100"
+          },
+          {
+            "reference": "Location/nct01444456-site-85",
+            "type": "Location",
+            "display": "Research Site — Amstelveen, 1186 AM"
+          },
+          {
+            "reference": "Location/nct01444456-site-86",
+            "type": "Location",
+            "display": "Research Site — Dordrecht, 3318 AT"
+          },
+          {
+            "reference": "Location/nct01444456-site-87",
+            "type": "Location",
+            "display": "Research Site — Enschede, 7513 ER"
+          },
+          {
+            "reference": "Location/nct01444456-site-88",
+            "type": "Location",
+            "display": "Research Site — Flushing, 4382 EE"
+          },
+          {
+            "reference": "Location/nct01444456-site-89",
+            "type": "Location",
+            "display": "Research Site — Leiderdorp, 2353 GA"
+          },
+          {
+            "reference": "Location/nct01444456-site-90",
+            "type": "Location",
+            "display": "Research Site — Purmerend, 1441 RN"
+          },
+          {
+            "reference": "Location/nct01444456-site-91",
+            "type": "Location",
+            "display": "Research Site — Roosendaal, 4708 AE"
+          },
+          {
+            "reference": "Location/nct01444456-site-92",
+            "type": "Location",
+            "display": "Research Site — Zutphen, 7207 AE"
+          },
+          {
+            "reference": "Location/nct01444456-site-93",
+            "type": "Location",
+            "display": "Research Site — Bialystok, 15-027"
+          },
+          {
+            "reference": "Location/nct01444456-site-94",
+            "type": "Location",
+            "display": "Research Site — Gdansk, 80-402"
+          },
+          {
+            "reference": "Location/nct01444456-site-95",
+            "type": "Location",
+            "display": "Research Site — Konin, 62-500"
+          },
+          {
+            "reference": "Location/nct01444456-site-96",
+            "type": "Location",
+            "display": "Research Site — Koszalin, 75-581"
+          },
+          {
+            "reference": "Location/nct01444456-site-97",
+            "type": "Location",
+            "display": "Research Site — Krakow, 31-531"
+          },
+          {
+            "reference": "Location/nct01444456-site-98",
+            "type": "Location",
+            "display": "Research Site — Lubin, 59-300"
+          },
+          {
+            "reference": "Location/nct01444456-site-99",
+            "type": "Location",
+            "display": "Research Site — Olsztyn, 10-228"
+          },
+          {
+            "reference": "Location/nct01444456-site-100",
+            "type": "Location",
+            "display": "Research Site — Poznan, 61-878"
+          },
+          {
+            "reference": "Location/nct01444456-site-101",
+            "type": "Location",
+            "display": "Research Site — Warsaw, 04-125"
+          },
+          {
+            "reference": "Location/nct01444456-site-102",
+            "type": "Location",
+            "display": "Research Site — Wałbrzych, 58-309"
+          },
+          {
+            "reference": "Location/nct01444456-site-103",
+            "type": "Location",
+            "display": "Research Site — Wroclaw, 50-981"
+          },
+          {
+            "reference": "Location/nct01444456-site-104",
+            "type": "Location",
+            "display": "Research Site — Wroclaw, 51-124"
+          },
+          {
+            "reference": "Location/nct01444456-site-105",
+            "type": "Location",
+            "display": "Research Site — Alba Iulia, 510077"
+          },
+          {
+            "reference": "Location/nct01444456-site-106",
+            "type": "Location",
+            "display": "Research Site — Baia Mare, 430031"
+          },
+          {
+            "reference": "Location/nct01444456-site-107",
+            "type": "Location",
+            "display": "Research Site — Brasov, 500366"
+          },
+          {
+            "reference": "Location/nct01444456-site-108",
+            "type": "Location",
+            "display": "Research Site — Bucharest, 011171"
+          },
+          {
+            "reference": "Location/nct01444456-site-109",
+            "type": "Location",
+            "display": "Research Site — Bucharest, 020947"
+          },
+          {
+            "reference": "Location/nct01444456-site-110",
+            "type": "Location",
+            "display": "Research Site — Bucharest, 022328"
+          },
+          {
+            "reference": "Location/nct01444456-site-111",
+            "type": "Location",
+            "display": "Research Site — Bucharest, 030442"
+          },
+          {
+            "reference": "Location/nct01444456-site-112",
+            "type": "Location",
+            "display": "Research Site — Bucharest, 050659"
+          },
+          {
+            "reference": "Location/nct01444456-site-113",
+            "type": "Location",
+            "display": "Research Site — Cluj-Napoca, 400058"
+          },
+          {
+            "reference": "Location/nct01444456-site-114",
+            "type": "Location",
+            "display": "Research Site — Oradea, 410469"
+          },
+          {
+            "reference": "Location/nct01444456-site-115",
+            "type": "Location",
+            "display": "Research Site — Râmnicu Vâlcea, 240156"
+          },
+          {
+            "reference": "Location/nct01444456-site-116",
+            "type": "Location",
+            "display": "Research Site — Târgu Mureş, 540142"
+          },
+          {
+            "reference": "Location/nct01444456-site-117",
+            "type": "Location",
+            "display": "Research Site — Timișoara, 300167"
+          }
+        ],
+        "classifier": [
+          {
+            "coding": [
+              {
+                "system": "https://fevir.net/resources/CodeSystem/419455",
+                "code": "does-not-include-healthy-volunteers",
+                "display": "Does not include healthy volunteers"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fevir.net/resources/CodeSystem/419455",
+                "code": "includes-females",
+                "display": "Includes female subjects"
+              }
+            ]
+          },
+          {
+            "coding": [
+              {
+                "system": "https://fevir.net/resources/CodeSystem/419455",
+                "code": "includes-males",
+                "display": "Includes male subjects"
+              }
+            ]
+          },
+          {
+            "text": "Minimum Age: 18 Years"
+          },
+          {
+            "text": "Study Population Source: Adults with either breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer who will receive darbepoetin alfa (Aranesp®) or other erythropoiesis-stimulating agent (ESA) for the treatment of symptomatic chemotherapy-induced anaemia (CIA) in routine clinical practice."
+          },
+          {
+            "text": "Oversight Classifier: oversightHasDmc False"
+          }
+        ],
+        "associatedParty": [
+          {
+            "name": "Amgen",
+            "role": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-party-role",
+                  "code": "lead-sponsor",
+                  "display": "lead-sponsor"
+                }
+              ]
+            },
+            "classifier": [
+              {
+                "text": "INDUSTRY",
+                "coding": [
+                  {
+                    "system": "http://hl7.org/fhir/research-study-party-organization-type",
+                    "code": "industry",
+                    "display": "Industry"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "name": "MD",
+            "role": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-party-role",
+                  "code": "study-chair",
+                  "display": "study-chair"
+                }
+              ]
+            },
+            "party": {
+              "display": "Amgen"
+            }
+          }
+        ],
+        "progressStatus": [
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-status",
+                  "code": "completed",
+                  "display": "Completed"
+                }
+              ]
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "record-verification",
+                  "display": "Record Verification"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2017-02-03"
+            }
+          },
+          {
+            "state": {
+              "text": "Overall study",
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-status",
+                  "code": "active",
+                  "display": "Active"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "start": "2011-10-03"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "primary-outcome-data-collection",
+                  "display": "Primary outcome data collection"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2013-08-03"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-posting",
+                  "display": "Registration posting"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2011-09-30"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "update-posting",
+                  "display": "Update posting"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2017-03-20"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-submission",
+                  "display": "Registration submission"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2011-09-29"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "registration-submission-qc",
+                  "display": "Registration submission Quality Check"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2011-09-29"
+            }
+          },
+          {
+            "state": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/research-study-registration-activity",
+                  "code": "update-submission",
+                  "display": "Update submission"
+                }
+              ]
+            },
+            "actual": true,
+            "period": {
+              "end": "2017-02-07"
+            }
+          }
+        ],
+        "recruitment": {
+          "targetNumber": 1262,
+          "eligibility": {
+            "reference": "Group/nct01444456-eligibility-1",
+            "type": "Group",
+            "display": "USDM Eligibility Criteria for Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)"
+          }
+        },
+        "comparisonGroup": [
+          {
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "valueReference": {
+                  "reference": "Group/NCT01444456-comparison-group-0",
+                  "type": "Group",
+                  "display": "Cohort 1: Darbepoetin alfa"
+                }
+              }
+            ],
+            "name": "Cohort 1: Darbepoetin alfa",
+            "description": "Participants receiving systemic chemotherapy for solid tumors who also received darbepoetin alfa (Aranesp®) to treat symptomatic anemia according to routine institutional practice."
+          },
+          {
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "valueReference": {
+                  "reference": "Group/NCT01444456-comparison-group-1",
+                  "type": "Group",
+                  "display": "Cohort 2: Any ESA"
+                }
+              }
+            ],
+            "name": "Cohort 2: Any ESA",
+            "description": "Participants receiving systemic chemotherapy for solid tumors who also received darbepoetin alfa (Aranesp®) or another erythropoiesis-stimulating agent (ESA) to treat symptomatic anemia according to routine institutional practice."
+          }
+        ],
+        "objective": [
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                  "code": "primary",
+                  "display": "Primary"
+                }
+              ]
+            },
+            "name": "Primary Objective"
+          },
+          {
+            "type": {
+              "coding": [
+                {
+                  "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                  "code": "secondary",
+                  "display": "Secondary"
+                }
+              ]
+            },
+            "name": "Secondary Objective"
+          }
+        ],
+        "outcomeMeasure": [
+          {
+            "name": "Endpoint_90d28ce0-7062-11f1-b807-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "primary",
+                    "display": "Primary"
+                  }
+                ]
+              }
+            ],
+            "description": "Percentage of Participants Receiving Darbepoetin Alfa With Improvement in Patient Perceived Fatigue (PPF) and Increase in Hemoglobin ≥ 1 g/dL [Time Frame: Baseline to Week 9 (Treatment Day 57). Due to the observational nature of the study and variation in ESA dosing schedules, assessments closest to day 57 and within Days 43 to 70 (inclusive) were used to calculate the Week 9 visit results.]"
+          },
+          {
+            "name": "Endpoint_90d29208-7062-11f1-8b0e-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Percentage of Participants by Tumor Type With Improvement in Patient Perceived Fatigue (PPF) and Increase in Hemoglobin ≥ 1 g/dL [Time Frame: Baseline to Week 9]"
+          },
+          {
+            "name": "Endpoint_90d296a4-7062-11f1-93fb-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Mean Change From Baseline in FACT-F Score for Participants With a VAS Improvement of 5 ± 3 Points [Time Frame: Baseline and Week 9]"
+          },
+          {
+            "name": "Endpoint_90d29bae-7062-11f1-9f0c-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Time to First Increase in Hemoglobin [Time Frame: From Baseline until Week 9]"
+          },
+          {
+            "name": "Endpoint_90d2a0ae-7062-11f1-9012-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Percentage of Participants With Improvement in Patient-perceived Fatigue (PPF) at Any Time [Time Frame: From Baseline to Week 13]"
+          },
+          {
+            "name": "Endpoint_90d2a54a-7062-11f1-8559-025cceb6f5ab",
+            "type": [
+              {
+                "coding": [
+                  {
+                    "system": "http://terminology.hl7.org/CodeSystem/research-study-objective-type",
+                    "code": "secondary",
+                    "display": "Secondary"
+                  }
+                ]
+              }
+            ],
+            "description": "Percentage of Participants With Increase in Hemoglobin ≥ 1 g/dL at Any Time [Time Frame: From Baseline to Week 13]"
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/nct01444456-eligibility-1",
+      "resource": {
+        "resourceType": "Group",
+        "id": "nct01444456-eligibility-1",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "modifierExtension": [
+          {
+            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+            "valueCode": "all-of"
+          }
+        ],
+        "name": "USDM Eligibility Criteria for Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "description": "Inclusion Criteria:\n\n* Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer\n* Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment\n* Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia.\n\nExclusion Criteria:\n\n* Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment\n* Known primary benign or malignant haematologic disorder which can cause anaemia\n* Known hypersensitivity to ESAs",
+        "characteristic": [
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia"
+              }
+            ],
+            "exclude": false
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Known primary benign or malignant haematologic disorder which can cause anaemia"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Known primary benign or malignant haematologic disorder which can cause anaemia"
+              }
+            ],
+            "exclude": true
+          },
+          {
+            "code": {
+              "text": "Defined by value"
+            },
+            "valueCodeableConcept": {
+              "text": "Known hypersensitivity to ESAs"
+            },
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "valueMarkdown": "Known hypersensitivity to ESAs"
+              }
+            ],
+            "exclude": true
+          }
+        ]
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/NCT01444456-comparison-group-0",
+      "resource": {
+        "resourceType": "Group",
+        "id": "NCT01444456-comparison-group-0",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "name": "Cohort 1: Darbepoetin alfa",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "code": {
+          "text": "Other"
+        },
+        "description": "Participants receiving systemic chemotherapy for solid tumors who also received darbepoetin alfa (Aranesp®) to treat symptomatic anemia according to routine institutional practice."
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Group/NCT01444456-comparison-group-1",
+      "resource": {
+        "resourceType": "Group",
+        "id": "NCT01444456-comparison-group-1",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-readi"
+          ]
+        },
+        "name": "Cohort 2: Any ESA",
+        "active": true,
+        "type": "person",
+        "membership": "definitional",
+        "code": {
+          "text": "Other"
+        },
+        "description": "Participants receiving systemic chemotherapy for solid tumors who also received darbepoetin alfa (Aranesp®) or another erythropoiesis-stimulating agent (ESA) to treat symptomatic anemia according to routine institutional practice."
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-1",
+      "resource": {
+        "id": "nct01444456-site-1",
+        "resourceType": "Location",
+        "name": "Research Site — Graz, 8042",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Graz",
+          "country": "Austria",
+          "postalCode": "8042"
+        },
+        "position": {
+          "latitude": 47.06733,
+          "longitude": 15.44197
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-2",
+      "resource": {
+        "id": "nct01444456-site-2",
+        "resourceType": "Location",
+        "name": "Research Site — Innsbruck, 6020",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Innsbruck",
+          "country": "Austria",
+          "postalCode": "6020"
+        },
+        "position": {
+          "latitude": 47.26266,
+          "longitude": 11.39454
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-3",
+      "resource": {
+        "id": "nct01444456-site-3",
+        "resourceType": "Location",
+        "name": "Research Site — Sankt Pölten, 3100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Sankt Pölten",
+          "country": "Austria",
+          "postalCode": "3100"
+        },
+        "position": {
+          "latitude": 48.20762,
+          "longitude": 15.63725
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-4",
+      "resource": {
+        "id": "nct01444456-site-4",
+        "resourceType": "Location",
+        "name": "Research Site — Vienna, 1090",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Vienna",
+          "country": "Austria",
+          "postalCode": "1090"
+        },
+        "position": {
+          "latitude": 48.20849,
+          "longitude": 16.37208
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-5",
+      "resource": {
+        "id": "nct01444456-site-5",
+        "resourceType": "Location",
+        "name": "Research Site — Vöcklabruck, 4840",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Vöcklabruck",
+          "country": "Austria",
+          "postalCode": "4840"
+        },
+        "position": {
+          "latitude": 48.00279,
+          "longitude": 13.65652
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-6",
+      "resource": {
+        "id": "nct01444456-site-6",
+        "resourceType": "Location",
+        "name": "Research Site — Wels, 4600",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Wels",
+          "country": "Austria",
+          "postalCode": "4600"
+        },
+        "position": {
+          "latitude": 48.16667,
+          "longitude": 14.03333
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-7",
+      "resource": {
+        "id": "nct01444456-site-7",
+        "resourceType": "Location",
+        "name": "Research Site — Aalst, 9300",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Aalst",
+          "country": "Belgium",
+          "postalCode": "9300"
+        },
+        "position": {
+          "latitude": 50.93604,
+          "longitude": 4.0355
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-8",
+      "resource": {
+        "id": "nct01444456-site-8",
+        "resourceType": "Location",
+        "name": "Research Site — Bonheiden, 2820",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bonheiden",
+          "country": "Belgium",
+          "postalCode": "2820"
+        },
+        "position": {
+          "latitude": 51.02261,
+          "longitude": 4.54714
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-9",
+      "resource": {
+        "id": "nct01444456-site-9",
+        "resourceType": "Location",
+        "name": "Research Site — Brasschaat, 2930",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Brasschaat",
+          "country": "Belgium",
+          "postalCode": "2930"
+        },
+        "position": {
+          "latitude": 51.2912,
+          "longitude": 4.49182
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-10",
+      "resource": {
+        "id": "nct01444456-site-10",
+        "resourceType": "Location",
+        "name": "Research Site — Bruges, 8000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bruges",
+          "country": "Belgium",
+          "postalCode": "8000"
+        },
+        "position": {
+          "latitude": 51.20892,
+          "longitude": 3.22424
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-11",
+      "resource": {
+        "id": "nct01444456-site-11",
+        "resourceType": "Location",
+        "name": "Research Site — Eupen, 4700",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Eupen",
+          "country": "Belgium",
+          "postalCode": "4700"
+        },
+        "position": {
+          "latitude": 50.6279,
+          "longitude": 6.03647
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-12",
+      "resource": {
+        "id": "nct01444456-site-12",
+        "resourceType": "Location",
+        "name": "Research Site — Gilly, 6060",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Gilly",
+          "country": "Belgium",
+          "postalCode": "6060"
+        },
+        "position": {
+          "latitude": 50.42449,
+          "longitude": 4.4789
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-13",
+      "resource": {
+        "id": "nct01444456-site-13",
+        "resourceType": "Location",
+        "name": "Research Site — Mechelen, 2800",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Mechelen",
+          "country": "Belgium",
+          "postalCode": "2800"
+        },
+        "position": {
+          "latitude": 51.02574,
+          "longitude": 4.47762
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-14",
+      "resource": {
+        "id": "nct01444456-site-14",
+        "resourceType": "Location",
+        "name": "Research Site — Namur, 5000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Namur",
+          "country": "Belgium",
+          "postalCode": "5000"
+        },
+        "position": {
+          "latitude": 50.4669,
+          "longitude": 4.86746
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-15",
+      "resource": {
+        "id": "nct01444456-site-15",
+        "resourceType": "Location",
+        "name": "Research Site — Ostend, 8400",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Ostend",
+          "country": "Belgium",
+          "postalCode": "8400"
+        },
+        "position": {
+          "latitude": 51.21551,
+          "longitude": 2.927
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-16",
+      "resource": {
+        "id": "nct01444456-site-16",
+        "resourceType": "Location",
+        "name": "Research Site — Sint-Niklaas, 9100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Sint-Niklaas",
+          "country": "Belgium",
+          "postalCode": "9100"
+        },
+        "position": {
+          "latitude": 51.16509,
+          "longitude": 4.1437
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-17",
+      "resource": {
+        "id": "nct01444456-site-17",
+        "resourceType": "Location",
+        "name": "Research Site — Verviers, 4800",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Verviers",
+          "country": "Belgium",
+          "postalCode": "4800"
+        },
+        "position": {
+          "latitude": 50.58907,
+          "longitude": 5.86241
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-18",
+      "resource": {
+        "id": "nct01444456-site-18",
+        "resourceType": "Location",
+        "name": "Research Site — Aix-en-Provence, 13100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Aix-en-Provence",
+          "country": "France",
+          "postalCode": "13100"
+        },
+        "position": {
+          "latitude": 43.5283,
+          "longitude": 5.44973
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-19",
+      "resource": {
+        "id": "nct01444456-site-19",
+        "resourceType": "Location",
+        "name": "Research Site — Aix-en-Provence, 13616",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Aix-en-Provence",
+          "country": "France",
+          "postalCode": "13616"
+        },
+        "position": {
+          "latitude": 43.5283,
+          "longitude": 5.44973
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-20",
+      "resource": {
+        "id": "nct01444456-site-20",
+        "resourceType": "Location",
+        "name": "Research Site — Amiens, 80000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Amiens",
+          "country": "France",
+          "postalCode": "80000"
+        },
+        "position": {
+          "latitude": 49.9,
+          "longitude": 2.3
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-21",
+      "resource": {
+        "id": "nct01444456-site-21",
+        "resourceType": "Location",
+        "name": "Research Site — Aubagne, 13675",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Aubagne",
+          "country": "France",
+          "postalCode": "13675"
+        },
+        "position": {
+          "latitude": 43.29276,
+          "longitude": 5.57067
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-22",
+      "resource": {
+        "id": "nct01444456-site-22",
+        "resourceType": "Location",
+        "name": "Research Site — Bayonne, 64100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bayonne",
+          "country": "France",
+          "postalCode": "64100"
+        },
+        "position": {
+          "latitude": 43.49316,
+          "longitude": -1.473
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-23",
+      "resource": {
+        "id": "nct01444456-site-23",
+        "resourceType": "Location",
+        "name": "Research Site — Besançon, 25030",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Besançon",
+          "country": "France",
+          "postalCode": "25030"
+        },
+        "position": {
+          "latitude": 47.24878,
+          "longitude": 6.01815
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-24",
+      "resource": {
+        "id": "nct01444456-site-24",
+        "resourceType": "Location",
+        "name": "Research Site — Bordeaux, 33077",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bordeaux",
+          "country": "France",
+          "postalCode": "33077"
+        },
+        "position": {
+          "latitude": 44.84124,
+          "longitude": -0.58046
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-25",
+      "resource": {
+        "id": "nct01444456-site-25",
+        "resourceType": "Location",
+        "name": "Research Site — Boulogne Sur Mer Cédex, 62321",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Boulogne Sur Mer Cédex",
+          "country": "France",
+          "postalCode": "62321"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-26",
+      "resource": {
+        "id": "nct01444456-site-26",
+        "resourceType": "Location",
+        "name": "Research Site — Bourg-en-Bresse, 01012",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bourg-en-Bresse",
+          "country": "France",
+          "postalCode": "01012"
+        },
+        "position": {
+          "latitude": 46.20574,
+          "longitude": 5.2258
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-27",
+      "resource": {
+        "id": "nct01444456-site-27",
+        "resourceType": "Location",
+        "name": "Research Site — Brive-la-Gaillarde, 19312",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Brive-la-Gaillarde",
+          "country": "France",
+          "postalCode": "19312"
+        },
+        "position": {
+          "latitude": 45.1589,
+          "longitude": 1.53326
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-28",
+      "resource": {
+        "id": "nct01444456-site-28",
+        "resourceType": "Location",
+        "name": "Research Site — Carcassonne, 11890",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Carcassonne",
+          "country": "France",
+          "postalCode": "11890"
+        },
+        "position": {
+          "latitude": 43.21649,
+          "longitude": 2.34863
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-29",
+      "resource": {
+        "id": "nct01444456-site-29",
+        "resourceType": "Location",
+        "name": "Research Site — Clermont-Ferrand, 63000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "postalCode": "63000"
+        },
+        "position": {
+          "latitude": 45.77969,
+          "longitude": 3.08682
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-30",
+      "resource": {
+        "id": "nct01444456-site-30",
+        "resourceType": "Location",
+        "name": "Research Site — Clermont-Ferrand, 63011",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Clermont-Ferrand",
+          "country": "France",
+          "postalCode": "63011"
+        },
+        "position": {
+          "latitude": 45.77969,
+          "longitude": 3.08682
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-31",
+      "resource": {
+        "id": "nct01444456-site-31",
+        "resourceType": "Location",
+        "name": "Research Site — Colmar, 68024",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Colmar",
+          "country": "France",
+          "postalCode": "68024"
+        },
+        "position": {
+          "latitude": 48.08078,
+          "longitude": 7.35584
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-32",
+      "resource": {
+        "id": "nct01444456-site-32",
+        "resourceType": "Location",
+        "name": "Research Site — Dijon, 21034",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Dijon",
+          "country": "France",
+          "postalCode": "21034"
+        },
+        "position": {
+          "latitude": 47.31344,
+          "longitude": 5.01391
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-33",
+      "resource": {
+        "id": "nct01444456-site-33",
+        "resourceType": "Location",
+        "name": "Research Site — Draguignan, 83007",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Draguignan",
+          "country": "France",
+          "postalCode": "83007"
+        },
+        "position": {
+          "latitude": 43.53692,
+          "longitude": 6.46458
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-34",
+      "resource": {
+        "id": "nct01444456-site-34",
+        "resourceType": "Location",
+        "name": "Research Site — La Seyne-sur-Mer, 83500",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "La Seyne-sur-Mer",
+          "country": "France",
+          "postalCode": "83500"
+        },
+        "position": {
+          "latitude": 43.10322,
+          "longitude": 5.87816
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-35",
+      "resource": {
+        "id": "nct01444456-site-35",
+        "resourceType": "Location",
+        "name": "Research Site — Le Mans, 72037",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Le Mans",
+          "country": "France",
+          "postalCode": "72037"
+        },
+        "position": {
+          "latitude": 48.0021,
+          "longitude": 0.20251
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-36",
+      "resource": {
+        "id": "nct01444456-site-36",
+        "resourceType": "Location",
+        "name": "Research Site — Longjumeau, 91161",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Longjumeau",
+          "country": "France",
+          "postalCode": "91161"
+        },
+        "position": {
+          "latitude": 48.69307,
+          "longitude": 2.29431
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-37",
+      "resource": {
+        "id": "nct01444456-site-37",
+        "resourceType": "Location",
+        "name": "Research Site — Marseille, 13009",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Marseille",
+          "country": "France",
+          "postalCode": "13009"
+        },
+        "position": {
+          "latitude": 43.29695,
+          "longitude": 5.38107
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-38",
+      "resource": {
+        "id": "nct01444456-site-38",
+        "resourceType": "Location",
+        "name": "Research Site — Marseille, 13331",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Marseille",
+          "country": "France",
+          "postalCode": "13331"
+        },
+        "position": {
+          "latitude": 43.29695,
+          "longitude": 5.38107
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-39",
+      "resource": {
+        "id": "nct01444456-site-39",
+        "resourceType": "Location",
+        "name": "Research Site — Mont-de-Marsan, 40000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Mont-de-Marsan",
+          "country": "France",
+          "postalCode": "40000"
+        },
+        "position": {
+          "latitude": 43.89022,
+          "longitude": -0.49713
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-40",
+      "resource": {
+        "id": "nct01444456-site-40",
+        "resourceType": "Location",
+        "name": "Research Site — Montauban, 82013",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Montauban",
+          "country": "France",
+          "postalCode": "82013"
+        },
+        "position": {
+          "latitude": 44.01759,
+          "longitude": 1.3542
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-41",
+      "resource": {
+        "id": "nct01444456-site-41",
+        "resourceType": "Location",
+        "name": "Research Site — Nancy, 54100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Nancy",
+          "country": "France",
+          "postalCode": "54100"
+        },
+        "position": {
+          "latitude": 48.68439,
+          "longitude": 6.18496
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-42",
+      "resource": {
+        "id": "nct01444456-site-42",
+        "resourceType": "Location",
+        "name": "Research Site — Orléans, 45000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Orléans",
+          "country": "France",
+          "postalCode": "45000"
+        },
+        "position": {
+          "latitude": 47.90248,
+          "longitude": 1.90407
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-43",
+      "resource": {
+        "id": "nct01444456-site-43",
+        "resourceType": "Location",
+        "name": "Research Site — Paris, 75020",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Paris",
+          "country": "France",
+          "postalCode": "75020"
+        },
+        "position": {
+          "latitude": 48.85341,
+          "longitude": 2.3488
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-44",
+      "resource": {
+        "id": "nct01444456-site-44",
+        "resourceType": "Location",
+        "name": "Research Site — Périgueux, 24004",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Périgueux",
+          "country": "France",
+          "postalCode": "24004"
+        },
+        "position": {
+          "latitude": 45.18691,
+          "longitude": 0.71439
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-45",
+      "resource": {
+        "id": "nct01444456-site-45",
+        "resourceType": "Location",
+        "name": "Research Site — Pontoise, 95301",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Pontoise",
+          "country": "France",
+          "postalCode": "95301"
+        },
+        "position": {
+          "latitude": 49.05,
+          "longitude": 2.1
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-46",
+      "resource": {
+        "id": "nct01444456-site-46",
+        "resourceType": "Location",
+        "name": "Research Site — Pringy, 74374",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Pringy",
+          "country": "France",
+          "postalCode": "74374"
+        },
+        "position": {
+          "latitude": 45.94622,
+          "longitude": 6.12608
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-47",
+      "resource": {
+        "id": "nct01444456-site-47",
+        "resourceType": "Location",
+        "name": "Research Site — Reims, 51056",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Reims",
+          "country": "France",
+          "postalCode": "51056"
+        },
+        "position": {
+          "latitude": 49.26526,
+          "longitude": 4.02853
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-48",
+      "resource": {
+        "id": "nct01444456-site-48",
+        "resourceType": "Location",
+        "name": "Research Site — Reims, 51092",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Reims",
+          "country": "France",
+          "postalCode": "51092"
+        },
+        "position": {
+          "latitude": 49.26526,
+          "longitude": 4.02853
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-49",
+      "resource": {
+        "id": "nct01444456-site-49",
+        "resourceType": "Location",
+        "name": "Research Site — Reims, 51100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Reims",
+          "country": "France",
+          "postalCode": "51100"
+        },
+        "position": {
+          "latitude": 49.26526,
+          "longitude": 4.02853
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-50",
+      "resource": {
+        "id": "nct01444456-site-50",
+        "resourceType": "Location",
+        "name": "Research Site — Rennes, 35033",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Rennes",
+          "country": "France",
+          "postalCode": "35033"
+        },
+        "position": {
+          "latitude": 48.11109,
+          "longitude": -1.67431
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-51",
+      "resource": {
+        "id": "nct01444456-site-51",
+        "resourceType": "Location",
+        "name": "Research Site — Rouen, 76000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Rouen",
+          "country": "France",
+          "postalCode": "76000"
+        },
+        "position": {
+          "latitude": 49.44313,
+          "longitude": 1.09932
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-52",
+      "resource": {
+        "id": "nct01444456-site-52",
+        "resourceType": "Location",
+        "name": "Research Site — Saint-Grégoire, 35768",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Saint-Grégoire",
+          "country": "France",
+          "postalCode": "35768"
+        },
+        "position": {
+          "latitude": 48.15101,
+          "longitude": -1.68579
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-53",
+      "resource": {
+        "id": "nct01444456-site-53",
+        "resourceType": "Location",
+        "name": "Research Site — Saint-Quentin, 02321",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Saint-Quentin",
+          "country": "France",
+          "postalCode": "02321"
+        },
+        "position": {
+          "latitude": 49.84889,
+          "longitude": 3.28757
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-54",
+      "resource": {
+        "id": "nct01444456-site-54",
+        "resourceType": "Location",
+        "name": "Research Site — Soissons, 02209",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Soissons",
+          "country": "France",
+          "postalCode": "02209"
+        },
+        "position": {
+          "latitude": 49.38167,
+          "longitude": 3.32361
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-55",
+      "resource": {
+        "id": "nct01444456-site-55",
+        "resourceType": "Location",
+        "name": "Research Site — Soyaux, 16800",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Soyaux",
+          "country": "France",
+          "postalCode": "16800"
+        },
+        "position": {
+          "latitude": 45.64052,
+          "longitude": 0.19752
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-56",
+      "resource": {
+        "id": "nct01444456-site-56",
+        "resourceType": "Location",
+        "name": "Research Site — Strasbourg, 67000",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Strasbourg",
+          "country": "France",
+          "postalCode": "67000"
+        },
+        "position": {
+          "latitude": 48.58392,
+          "longitude": 7.74553
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-57",
+      "resource": {
+        "id": "nct01444456-site-57",
+        "resourceType": "Location",
+        "name": "Research Site — Vichy, 03207",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Vichy",
+          "country": "France",
+          "postalCode": "03207"
+        },
+        "position": {
+          "latitude": 46.12709,
+          "longitude": 3.42577
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-58",
+      "resource": {
+        "id": "nct01444456-site-58",
+        "resourceType": "Location",
+        "name": "Research Site — Villefranche-sur-Saône, 69400",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Villefranche-sur-Saône",
+          "country": "France",
+          "postalCode": "69400"
+        },
+        "position": {
+          "latitude": 45.98967,
+          "longitude": 4.71961
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-59",
+      "resource": {
+        "id": "nct01444456-site-59",
+        "resourceType": "Location",
+        "name": "Research Site — Villejuif, 94804",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Villejuif",
+          "country": "France",
+          "postalCode": "94804"
+        },
+        "position": {
+          "latitude": 48.7939,
+          "longitude": 2.35992
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-60",
+      "resource": {
+        "id": "nct01444456-site-60",
+        "resourceType": "Location",
+        "name": "Research Site — Augsburg, 86150",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Augsburg",
+          "country": "Germany",
+          "postalCode": "86150"
+        },
+        "position": {
+          "latitude": 48.37154,
+          "longitude": 10.89851
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-61",
+      "resource": {
+        "id": "nct01444456-site-61",
+        "resourceType": "Location",
+        "name": "Research Site — Berlin, 10317",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Berlin",
+          "country": "Germany",
+          "postalCode": "10317"
+        },
+        "position": {
+          "latitude": 52.52437,
+          "longitude": 13.41053
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-62",
+      "resource": {
+        "id": "nct01444456-site-62",
+        "resourceType": "Location",
+        "name": "Research Site — Berlin, 13055",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Berlin",
+          "country": "Germany",
+          "postalCode": "13055"
+        },
+        "position": {
+          "latitude": 52.52437,
+          "longitude": 13.41053
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-63",
+      "resource": {
+        "id": "nct01444456-site-63",
+        "resourceType": "Location",
+        "name": "Research Site — Berlin, 13347",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Berlin",
+          "country": "Germany",
+          "postalCode": "13347"
+        },
+        "position": {
+          "latitude": 52.52437,
+          "longitude": 13.41053
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-64",
+      "resource": {
+        "id": "nct01444456-site-64",
+        "resourceType": "Location",
+        "name": "Research Site — Bremerhaven, 27568",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bremerhaven",
+          "country": "Germany",
+          "postalCode": "27568"
+        },
+        "position": {
+          "latitude": 53.55357,
+          "longitude": 8.57553
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-65",
+      "resource": {
+        "id": "nct01444456-site-65",
+        "resourceType": "Location",
+        "name": "Research Site — Cologne, 50677",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Cologne",
+          "country": "Germany",
+          "postalCode": "50677"
+        },
+        "position": {
+          "latitude": 50.93333,
+          "longitude": 6.95
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-66",
+      "resource": {
+        "id": "nct01444456-site-66",
+        "resourceType": "Location",
+        "name": "Research Site — Gelsenkirchen, 45899",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Gelsenkirchen",
+          "country": "Germany",
+          "postalCode": "45899"
+        },
+        "position": {
+          "latitude": 51.50508,
+          "longitude": 7.09654
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-67",
+      "resource": {
+        "id": "nct01444456-site-67",
+        "resourceType": "Location",
+        "name": "Research Site — Goslar, 38642",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Goslar",
+          "country": "Germany",
+          "postalCode": "38642"
+        },
+        "position": {
+          "latitude": 51.90425,
+          "longitude": 10.42766
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-68",
+      "resource": {
+        "id": "nct01444456-site-68",
+        "resourceType": "Location",
+        "name": "Research Site — Halle, 06110",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Halle",
+          "country": "Germany",
+          "postalCode": "06110"
+        },
+        "position": {
+          "latitude": 51.48158,
+          "longitude": 11.97947
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-69",
+      "resource": {
+        "id": "nct01444456-site-69",
+        "resourceType": "Location",
+        "name": "Research Site — Mannheim, 68165",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Mannheim",
+          "country": "Germany",
+          "postalCode": "68165"
+        },
+        "position": {
+          "latitude": 49.4891,
+          "longitude": 8.46694
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-70",
+      "resource": {
+        "id": "nct01444456-site-70",
+        "resourceType": "Location",
+        "name": "Research Site — Neunkirchen, 66538",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Neunkirchen",
+          "country": "Germany",
+          "postalCode": "66538"
+        },
+        "position": {
+          "latitude": 49.34449,
+          "longitude": 7.18045
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-71",
+      "resource": {
+        "id": "nct01444456-site-71",
+        "resourceType": "Location",
+        "name": "Research Site — Rotenburg (Wümme), 27356",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Rotenburg (Wümme)",
+          "country": "Germany",
+          "postalCode": "27356"
+        },
+        "position": {
+          "latitude": 53.11032,
+          "longitude": 9.4036
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-72",
+      "resource": {
+        "id": "nct01444456-site-72",
+        "resourceType": "Location",
+        "name": "Research Site — Soest, 59494",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Soest",
+          "country": "Germany",
+          "postalCode": "59494"
+        },
+        "position": {
+          "latitude": 51.57558,
+          "longitude": 8.10619
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-73",
+      "resource": {
+        "id": "nct01444456-site-73",
+        "resourceType": "Location",
+        "name": "Research Site — Stralsund, 18435",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Stralsund",
+          "country": "Germany",
+          "postalCode": "18435"
+        },
+        "position": {
+          "latitude": 54.30911,
+          "longitude": 13.0818
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-74",
+      "resource": {
+        "id": "nct01444456-site-74",
+        "resourceType": "Location",
+        "name": "Research Site — Würselen, 52146",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Würselen",
+          "country": "Germany",
+          "postalCode": "52146"
+        },
+        "position": {
+          "latitude": 50.81809,
+          "longitude": 6.1347
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-75",
+      "resource": {
+        "id": "nct01444456-site-75",
+        "resourceType": "Location",
+        "name": "Research Site — Athens, 11522",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Athens",
+          "country": "Greece",
+          "postalCode": "11522"
+        },
+        "position": {
+          "latitude": 37.98376,
+          "longitude": 23.72784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-76",
+      "resource": {
+        "id": "nct01444456-site-76",
+        "resourceType": "Location",
+        "name": "Research Site — Athens, 18547",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Athens",
+          "country": "Greece",
+          "postalCode": "18547"
+        },
+        "position": {
+          "latitude": 37.98376,
+          "longitude": 23.72784
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-77",
+      "resource": {
+        "id": "nct01444456-site-77",
+        "resourceType": "Location",
+        "name": "Research Site — Chania, 73300",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Chania",
+          "country": "Greece",
+          "postalCode": "73300"
+        },
+        "position": {
+          "latitude": 35.51124,
+          "longitude": 24.02921
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-78",
+      "resource": {
+        "id": "nct01444456-site-78",
+        "resourceType": "Location",
+        "name": "Research Site — Marousi, 15121",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Marousi",
+          "country": "Greece",
+          "postalCode": "15121"
+        },
+        "position": {
+          "latitude": 38.05,
+          "longitude": 23.8
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-79",
+      "resource": {
+        "id": "nct01444456-site-79",
+        "resourceType": "Location",
+        "name": "Research Site — Papagou, 11526",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Papagou",
+          "country": "Greece",
+          "postalCode": "11526"
+        },
+        "position": {
+          "latitude": 37.98642,
+          "longitude": 23.79347
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-80",
+      "resource": {
+        "id": "nct01444456-site-80",
+        "resourceType": "Location",
+        "name": "Research Site — Cefalù PA, 90015",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Cefalù PA",
+          "country": "Italy",
+          "postalCode": "90015"
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-81",
+      "resource": {
+        "id": "nct01444456-site-81",
+        "resourceType": "Location",
+        "name": "Research Site — Naples, 80131",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Naples",
+          "country": "Italy",
+          "postalCode": "80131"
+        },
+        "position": {
+          "latitude": 40.85216,
+          "longitude": 14.26811
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-82",
+      "resource": {
+        "id": "nct01444456-site-82",
+        "resourceType": "Location",
+        "name": "Research Site — Padova, 35128",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Padova",
+          "country": "Italy",
+          "postalCode": "35128"
+        },
+        "position": {
+          "latitude": 45.50094,
+          "longitude": 9.23458
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-83",
+      "resource": {
+        "id": "nct01444456-site-83",
+        "resourceType": "Location",
+        "name": "Research Site — Roma, 00128",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Roma",
+          "country": "Italy",
+          "postalCode": "00128"
+        },
+        "position": {
+          "latitude": 44.99364,
+          "longitude": 11.10642
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-84",
+      "resource": {
+        "id": "nct01444456-site-84",
+        "resourceType": "Location",
+        "name": "Research Site — Torino, 10100",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Torino",
+          "country": "Italy",
+          "postalCode": "10100"
+        },
+        "position": {
+          "latitude": 44.88856,
+          "longitude": 11.99138
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-85",
+      "resource": {
+        "id": "nct01444456-site-85",
+        "resourceType": "Location",
+        "name": "Research Site — Amstelveen, 1186 AM",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Amstelveen",
+          "country": "Netherlands",
+          "postalCode": "1186 AM"
+        },
+        "position": {
+          "latitude": 52.30083,
+          "longitude": 4.86389
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-86",
+      "resource": {
+        "id": "nct01444456-site-86",
+        "resourceType": "Location",
+        "name": "Research Site — Dordrecht, 3318 AT",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Dordrecht",
+          "country": "Netherlands",
+          "postalCode": "3318 AT"
+        },
+        "position": {
+          "latitude": 51.81,
+          "longitude": 4.67361
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-87",
+      "resource": {
+        "id": "nct01444456-site-87",
+        "resourceType": "Location",
+        "name": "Research Site — Enschede, 7513 ER",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Enschede",
+          "country": "Netherlands",
+          "postalCode": "7513 ER"
+        },
+        "position": {
+          "latitude": 52.21833,
+          "longitude": 6.89583
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-88",
+      "resource": {
+        "id": "nct01444456-site-88",
+        "resourceType": "Location",
+        "name": "Research Site — Flushing, 4382 EE",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Flushing",
+          "country": "Netherlands",
+          "postalCode": "4382 EE"
+        },
+        "position": {
+          "latitude": 51.4425,
+          "longitude": 3.57361
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-89",
+      "resource": {
+        "id": "nct01444456-site-89",
+        "resourceType": "Location",
+        "name": "Research Site — Leiderdorp, 2353 GA",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Leiderdorp",
+          "country": "Netherlands",
+          "postalCode": "2353 GA"
+        },
+        "position": {
+          "latitude": 52.15833,
+          "longitude": 4.52917
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-90",
+      "resource": {
+        "id": "nct01444456-site-90",
+        "resourceType": "Location",
+        "name": "Research Site — Purmerend, 1441 RN",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Purmerend",
+          "country": "Netherlands",
+          "postalCode": "1441 RN"
+        },
+        "position": {
+          "latitude": 52.505,
+          "longitude": 4.95972
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-91",
+      "resource": {
+        "id": "nct01444456-site-91",
+        "resourceType": "Location",
+        "name": "Research Site — Roosendaal, 4708 AE",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Roosendaal",
+          "country": "Netherlands",
+          "postalCode": "4708 AE"
+        },
+        "position": {
+          "latitude": 51.53083,
+          "longitude": 4.46528
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-92",
+      "resource": {
+        "id": "nct01444456-site-92",
+        "resourceType": "Location",
+        "name": "Research Site — Zutphen, 7207 AE",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Zutphen",
+          "country": "Netherlands",
+          "postalCode": "7207 AE"
+        },
+        "position": {
+          "latitude": 52.13833,
+          "longitude": 6.20139
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-93",
+      "resource": {
+        "id": "nct01444456-site-93",
+        "resourceType": "Location",
+        "name": "Research Site — Bialystok, 15-027",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bialystok",
+          "country": "Poland",
+          "postalCode": "15-027"
+        },
+        "position": {
+          "latitude": 53.13333,
+          "longitude": 23.16433
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-94",
+      "resource": {
+        "id": "nct01444456-site-94",
+        "resourceType": "Location",
+        "name": "Research Site — Gdansk, 80-402",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Gdansk",
+          "country": "Poland",
+          "postalCode": "80-402"
+        },
+        "position": {
+          "latitude": 54.35227,
+          "longitude": 18.64912
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-95",
+      "resource": {
+        "id": "nct01444456-site-95",
+        "resourceType": "Location",
+        "name": "Research Site — Konin, 62-500",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Konin",
+          "country": "Poland",
+          "postalCode": "62-500"
+        },
+        "position": {
+          "latitude": 52.22338,
+          "longitude": 18.25121
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-96",
+      "resource": {
+        "id": "nct01444456-site-96",
+        "resourceType": "Location",
+        "name": "Research Site — Koszalin, 75-581",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Koszalin",
+          "country": "Poland",
+          "postalCode": "75-581"
+        },
+        "position": {
+          "latitude": 54.19438,
+          "longitude": 16.17222
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-97",
+      "resource": {
+        "id": "nct01444456-site-97",
+        "resourceType": "Location",
+        "name": "Research Site — Krakow, 31-531",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Krakow",
+          "country": "Poland",
+          "postalCode": "31-531"
+        },
+        "position": {
+          "latitude": 50.06143,
+          "longitude": 19.93658
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-98",
+      "resource": {
+        "id": "nct01444456-site-98",
+        "resourceType": "Location",
+        "name": "Research Site — Lubin, 59-300",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Lubin",
+          "country": "Poland",
+          "postalCode": "59-300"
+        },
+        "position": {
+          "latitude": 51.40089,
+          "longitude": 16.20149
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-99",
+      "resource": {
+        "id": "nct01444456-site-99",
+        "resourceType": "Location",
+        "name": "Research Site — Olsztyn, 10-228",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Olsztyn",
+          "country": "Poland",
+          "postalCode": "10-228"
+        },
+        "position": {
+          "latitude": 53.78376,
+          "longitude": 20.49272
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-100",
+      "resource": {
+        "id": "nct01444456-site-100",
+        "resourceType": "Location",
+        "name": "Research Site — Poznan, 61-878",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Poznan",
+          "country": "Poland",
+          "postalCode": "61-878"
+        },
+        "position": {
+          "latitude": 52.40692,
+          "longitude": 16.92993
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-101",
+      "resource": {
+        "id": "nct01444456-site-101",
+        "resourceType": "Location",
+        "name": "Research Site — Warsaw, 04-125",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Warsaw",
+          "country": "Poland",
+          "postalCode": "04-125"
+        },
+        "position": {
+          "latitude": 52.22977,
+          "longitude": 21.01178
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-102",
+      "resource": {
+        "id": "nct01444456-site-102",
+        "resourceType": "Location",
+        "name": "Research Site — Wałbrzych, 58-309",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Wałbrzych",
+          "country": "Poland",
+          "postalCode": "58-309"
+        },
+        "position": {
+          "latitude": 50.77141,
+          "longitude": 16.28432
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-103",
+      "resource": {
+        "id": "nct01444456-site-103",
+        "resourceType": "Location",
+        "name": "Research Site — Wroclaw, 50-981",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Wroclaw",
+          "country": "Poland",
+          "postalCode": "50-981"
+        },
+        "position": {
+          "latitude": 51.10286,
+          "longitude": 17.03006
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-104",
+      "resource": {
+        "id": "nct01444456-site-104",
+        "resourceType": "Location",
+        "name": "Research Site — Wroclaw, 51-124",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Wroclaw",
+          "country": "Poland",
+          "postalCode": "51-124"
+        },
+        "position": {
+          "latitude": 51.10286,
+          "longitude": 17.03006
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-105",
+      "resource": {
+        "id": "nct01444456-site-105",
+        "resourceType": "Location",
+        "name": "Research Site — Alba Iulia, 510077",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Alba Iulia",
+          "country": "Romania",
+          "postalCode": "510077"
+        },
+        "position": {
+          "latitude": 46.06667,
+          "longitude": 23.58333
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-106",
+      "resource": {
+        "id": "nct01444456-site-106",
+        "resourceType": "Location",
+        "name": "Research Site — Baia Mare, 430031",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Baia Mare",
+          "country": "Romania",
+          "postalCode": "430031"
+        },
+        "position": {
+          "latitude": 47.65729,
+          "longitude": 23.56808
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-107",
+      "resource": {
+        "id": "nct01444456-site-107",
+        "resourceType": "Location",
+        "name": "Research Site — Brasov, 500366",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Brasov",
+          "country": "Romania",
+          "postalCode": "500366"
+        },
+        "position": {
+          "latitude": 45.64861,
+          "longitude": 25.60613
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-108",
+      "resource": {
+        "id": "nct01444456-site-108",
+        "resourceType": "Location",
+        "name": "Research Site — Bucharest, 011171",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bucharest",
+          "country": "Romania",
+          "postalCode": "011171"
+        },
+        "position": {
+          "latitude": 44.43225,
+          "longitude": 26.10626
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-109",
+      "resource": {
+        "id": "nct01444456-site-109",
+        "resourceType": "Location",
+        "name": "Research Site — Bucharest, 020947",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bucharest",
+          "country": "Romania",
+          "postalCode": "020947"
+        },
+        "position": {
+          "latitude": 44.43225,
+          "longitude": 26.10626
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-110",
+      "resource": {
+        "id": "nct01444456-site-110",
+        "resourceType": "Location",
+        "name": "Research Site — Bucharest, 022328",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bucharest",
+          "country": "Romania",
+          "postalCode": "022328"
+        },
+        "position": {
+          "latitude": 44.43225,
+          "longitude": 26.10626
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-111",
+      "resource": {
+        "id": "nct01444456-site-111",
+        "resourceType": "Location",
+        "name": "Research Site — Bucharest, 030442",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bucharest",
+          "country": "Romania",
+          "postalCode": "030442"
+        },
+        "position": {
+          "latitude": 44.43225,
+          "longitude": 26.10626
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-112",
+      "resource": {
+        "id": "nct01444456-site-112",
+        "resourceType": "Location",
+        "name": "Research Site — Bucharest, 050659",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Bucharest",
+          "country": "Romania",
+          "postalCode": "050659"
+        },
+        "position": {
+          "latitude": 44.43225,
+          "longitude": 26.10626
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-113",
+      "resource": {
+        "id": "nct01444456-site-113",
+        "resourceType": "Location",
+        "name": "Research Site — Cluj-Napoca, 400058",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Cluj-Napoca",
+          "country": "Romania",
+          "postalCode": "400058"
+        },
+        "position": {
+          "latitude": 46.76667,
+          "longitude": 23.6
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-114",
+      "resource": {
+        "id": "nct01444456-site-114",
+        "resourceType": "Location",
+        "name": "Research Site — Oradea, 410469",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Oradea",
+          "country": "Romania",
+          "postalCode": "410469"
+        },
+        "position": {
+          "latitude": 47.0458,
+          "longitude": 21.91833
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-115",
+      "resource": {
+        "id": "nct01444456-site-115",
+        "resourceType": "Location",
+        "name": "Research Site — Râmnicu Vâlcea, 240156",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Râmnicu Vâlcea",
+          "country": "Romania",
+          "postalCode": "240156"
+        },
+        "position": {
+          "latitude": 45.1,
+          "longitude": 24.36667
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-116",
+      "resource": {
+        "id": "nct01444456-site-116",
+        "resourceType": "Location",
+        "name": "Research Site — Târgu Mureş, 540142",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Târgu Mureş",
+          "country": "Romania",
+          "postalCode": "540142"
+        },
+        "position": {
+          "latitude": 46.54245,
+          "longitude": 24.55747
+        }
+      }
+    },
+    {
+      "fullUrl": "https://example.org/resources/Location/nct01444456-site-117",
+      "resource": {
+        "id": "nct01444456-site-117",
+        "resourceType": "Location",
+        "name": "Research Site — Timișoara, 300167",
+        "meta": {
+          "profile": [
+            "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/location-readi"
+          ]
+        },
+        "address": {
+          "city": "Timișoara",
+          "country": "Romania",
+          "postalCode": "300167"
+        },
+        "position": {
+          "latitude": 45.75372,
+          "longitude": 21.22571
+        }
+      }
+    }
+  ],
+  "meta": {
+    "lastUpdated": "2026-12-08T12:59:00Z",
+    "profile": [
+      "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/bundle-readi"
+    ]
+  }
+}
