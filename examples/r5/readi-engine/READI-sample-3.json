@@ -319,7 +319,7 @@
             {
               "system": "http://terminology.hl7.org/CodeSystem/research-study-purpose-type",
               "code": "health-services-research",
-              "display": "Health Services Research Study"
+              "display": "Health Services Research"
             }
           ]
         },
