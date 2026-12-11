@@ -960,7 +960,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT04436744-comparison-group-0",
                   "type": "Group",
@@ -973,7 +973,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT04436744-comparison-group-1",
                   "type": "Group",
@@ -1215,7 +1215,7 @@
             },
             "modifierExtension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
                 "valueCode": "all-of"
               }
             ],
@@ -1245,7 +1245,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-relativeTime",
                     "extension": [
                       {
                         "url": "contextCode",
@@ -1275,7 +1275,7 @@
                     ]
                   },
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Postmenopausal women"
                   }
                 ],
@@ -1302,7 +1302,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-relativeTime",
                     "extension": [
                       {
                         "url": "contextCode",
@@ -1332,7 +1332,7 @@
                     ]
                   },
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "age ≥18 years"
                   }
                 ],
@@ -1350,7 +1350,7 @@
             },
             "modifierExtension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
                 "valueCode": "all-of"
               }
             ],
@@ -1368,7 +1368,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "≥1% of tumor cells stained positive"
                   }
                 ],
@@ -1395,7 +1395,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-relativeTime",
                     "extension": [
                       {
                         "url": "contextCode",
@@ -1425,7 +1425,7 @@
                     ]
                   },
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "the most recent tumor biopsy"
                   }
                 ],
@@ -1443,7 +1443,7 @@
             },
             "modifierExtension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
                 "valueCode": "all-of"
               }
             ],
@@ -1473,7 +1473,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-relativeTime",
                     "extension": [
                       {
                         "url": "contextCode",
@@ -1503,7 +1503,7 @@
                     ]
                   },
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor"
                   }
                 ],
@@ -1520,7 +1520,7 @@
                 },
                 "extension": [
                   {
-                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                     "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy"
                   }
                 ],
@@ -1531,7 +1531,7 @@
         ],
         "modifierExtension": [
           {
-            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+            "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
             "valueCode": "all-of"
           }
         ],
@@ -1552,7 +1552,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Postmenopausal women age ≥18 years"
               }
             ],
@@ -1567,7 +1567,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Histologically confirmed operable or inoperable invasive breast carcinoma"
               }
             ],
@@ -1582,7 +1582,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Candidate for neoadjuvant treatment and considered appropriate for endocrine therapy"
               }
             ],
@@ -1597,7 +1597,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Willingness to undergo breast surgery after neoadjuvant treatment and to provide three mandatory tumor samples"
               }
             ],
@@ -1614,7 +1614,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Documented estrogen receptor (ER)-positive tumor in accordance to American Society of Clinical Oncology (ASCO)/College of American Pathologists (CAP) guidelines (Allison et al.2020), assessed locally and defined as ≥1% of tumor cells stained positive on the basis of the most recent tumor biopsy"
               }
             ],
@@ -1629,7 +1629,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Documented progesterone receptor status (positive or negative) as per local assessment"
               }
             ],
@@ -1644,7 +1644,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Documented human epidermal growth factor receptor-2 (HER2)-negative tumor in accordance to 2018 ASCO/CAP guidelines (Wolff et al. 2018), assessed locally on the most recent tumor biopsy"
               }
             ],
@@ -1659,7 +1659,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Ki67 score ≥5% analyzed centrally or locally"
               }
             ],
@@ -1674,7 +1674,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Eastern Cooperative Oncology Group Performance Status 0-1"
               }
             ],
@@ -1689,7 +1689,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Adequate organ function"
               }
             ],
@@ -1704,7 +1704,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Stage IV (metastatic) breast cancer"
               }
             ],
@@ -1719,7 +1719,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Inflammatory breast cancer (cT4d"
               }
             ],
@@ -1734,7 +1734,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Bilateral invasive breast cancer"
               }
             ],
@@ -1749,7 +1749,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "History of invasive breast cancer, ductal carcinoma in situ or lobular carcinoma in situ and other malignancy within 5 years prior to screening"
               }
             ],
@@ -1764,7 +1764,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Previous systemic or local treatment for the primary breast cancer currently under investigation"
               }
             ],
@@ -1779,7 +1779,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "History of any prior treatment with aromatase inhibitors (AIs), tamoxifen, selective estrogen receptor down regulator, or cyclin-dependent kinase 4 and 6 inhibitors"
               }
             ],
@@ -1794,7 +1794,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Major surgery within 4 weeks prior to randomization"
               }
             ],
@@ -1809,7 +1809,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known clinically significant history of liver disease consistent with Child-Pugh Class B or C, including hepatitis"
               }
             ],
@@ -1824,7 +1824,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Other severe acute or chronic medical or psychiatric condition or laboratory abnormality that may increase the risk associated with study participation or investigational product administration or may interfere with the interpretation of study results and, in the judgment of the investigator, would make the patient inappropriate for entry into this study"
               }
             ],
@@ -1839,7 +1839,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "History of allergy to anastrozole, or palbociclib or any of its excipients"
               }
             ],
@@ -1854,7 +1854,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known issues with swallowing oral medication"
               }
             ],
@@ -1869,7 +1869,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "History of documented hemorrhagic diathesis, coagulopathy, or thromboembolism"
               }
             ],
@@ -1884,7 +1884,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Active cardiac disease or history of cardiac dysfunction"
               }
             ],
@@ -1899,7 +1899,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Current treatment with medications that are well known to prolong the QT interval"
               }
             ],
@@ -1914,7 +1914,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Active inflammatory bowel disease or chronic diarrhea, short bowel syndrome, or major upper gastrointestinal surgery including gastric resection"
               }
             ],
@@ -1929,7 +1929,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Treatment with strong CYP3A4 inhibitors or inducers within 14 days or 5 drug elimination half-lives prior to randomization"
               }
             ],
@@ -1944,7 +1944,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known HIV infection"
               }
             ],
@@ -1959,7 +1959,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Serious infection requiring oral or IV antibiotics, or other clinically significant infection within 14 days prior to screening"
               }
             ],
@@ -1974,7 +1974,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Any serious medical condition or abnormality in clinical laboratory tests that, in the investigator's judgment, precludes the patient's safe participation in and completion of the study"
               }
             ],

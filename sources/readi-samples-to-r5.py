@@ -31,7 +31,8 @@ array holds a single Bundle. This script fetches it and converts it to FHIR R5:
 
 READI extensions with no R5 element (R6 pre-adoptions such as group-combinationMethod,
 group-characteristic-description, group-characteristic-relativeTime, researchStudy-arm-eligibility,
-researchStudy-arm-targetNumber, quantity-cdisc-unit) are kept unchanged.
+researchStudy-arm-targetNumber, quantity-cdisc-unit) are kept, with their URL moved to the R5 canonical
+(the R5 IG defines them as http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/<id>).
 Anything the script does not know how to convert is reported on stderr.
 """
 import argparse
@@ -378,10 +379,26 @@ def order(res, keys):
     return out
 
 
+def fix_extension_urls(node):
+    """Move READI extension URLs (at any depth) to the R5 canonical."""
+    if isinstance(node, list):
+        for item in node:
+            fix_extension_urls(item)
+    elif isinstance(node, dict):
+        for key in ("extension", "modifierExtension"):
+            for ext in node.get(key, []):
+                url = ext.get("url", "")
+                if url.startswith(READI):
+                    ext["url"] = READI_R5 + url[len(READI):]
+        for value in node.values():
+            fix_extension_urls(value)
+
+
 def convert_bundle(bundle, log):
     fix_meta(bundle)
     for entry in bundle.get("entry", []):
         entry["resource"] = convert_resource(entry["resource"], log)
+    fix_extension_urls(bundle)
     return bundle
 
 

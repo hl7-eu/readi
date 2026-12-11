@@ -312,7 +312,7 @@
         },
         "modifierExtension": [
           {
-            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+            "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
             "valueCode": "all-of"
           }
         ],
