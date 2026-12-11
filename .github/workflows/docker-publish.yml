@@ -5,8 +5,10 @@ on:
     branches:
       - master
     paths:
-      - 'input/fsh/**'
-      - 'sushi-config.yaml'
+      - 'ig-src/**'
+      - 'context-*.json'
+      - 'scripts/multiversion/**'
+      - 'package*.json'
       - 'docker/validator/**'
       - '.github/workflows/docker-publish.yml'
   workflow_dispatch:

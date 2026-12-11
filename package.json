@@ -1,0 +1,16 @@
+{
+  "name": "readi-multi-version",
+  "private": true,
+  "description": "Generates the version-specific READI IGs (igs/readi-r4, igs/readi-r5) from ig-src/ and builds them",
+  "type": "module",
+  "scripts": {
+    "preprocess": "node scripts/multiversion/preprocess.mjs",
+    "build": "node scripts/multiversion/build.mjs"
+  },
+  "devDependencies": {
+    "liquidjs": "10.31.0"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

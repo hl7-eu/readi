@@ -1,0 +1,123 @@
+# Generates the version-specific READI IGs from ig-src/ and publishes them to their own repositories
+# (hl7-eu/readi-r4, hl7-eu/readi-r5), into a branch with the same name as the branch pushed here.
+# The FHIR auto-builder then builds them at https://build.fhir.org/ig/hl7-eu/readi-r4 (and -r5).
+#
+# Only the versions enabled in scripts/multiversion/preprocess.mjs (VERSIONS) are built and deployed.
+# A deployment happens only when SUSHI compiles every enabled version without errors.
+#
+# Needs the repository secret DEPLOY_TOKEN: a token with "Contents: read and write" on the target
+# repositories. The repository variable DEPLOY_OWNER can redirect the deployment to another owner
+# (default: the owner of this repository).
+name: Deploy version-specific IGs
+
+on:
+  push:
+    branches-ignore:
+      - "dependabot/**"
+    paths:
+      - "ig-src/**"
+      - "context-*.json"
+      - "scripts/multiversion/**"
+      - "package.json"
+      - "package-lock.json"
+      - ".github/workflows/deploy-igs.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: deploy-igs-${{ github.ref_name }}
+  cancel-in-progress: true
+
+env:
+  SUSHI_VERSION: "3.21.0"
+
+jobs:
+  versions:
+    runs-on: ubuntu-latest
+    outputs:
+      list: ${{ steps.list.outputs.list }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --no-audit --no-fund
+      - id: list
+        run: echo "list=$(node scripts/multiversion/preprocess.mjs --list)" >> "$GITHUB_OUTPUT"
+
+  check:
+    needs: versions
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ${{ fromJSON(needs.versions.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --no-audit --no-fund
+      - name: Generate the ${{ matrix.version }} IG
+        run: node scripts/multiversion/preprocess.mjs ${{ matrix.version }}
+      - name: SUSHI
+        run: npx --yes fsh-sushi@${SUSHI_VERSION} "igs/readi-${{ matrix.version }}"
+
+  deploy:
+    needs: [versions, check]
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        version: ${{ fromJSON(needs.versions.outputs.list) }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - run: npm ci --no-audit --no-fund
+      - name: Generate the ${{ matrix.version }} IG
+        run: node scripts/multiversion/preprocess.mjs ${{ matrix.version }}
+
+      - name: Publish to the target repository
+        env:
+          DEPLOY_TOKEN: ${{ secrets.DEPLOY_TOKEN }}
+          OWNER: ${{ vars.DEPLOY_OWNER || github.repository_owner }}
+          BRANCH: ${{ github.ref_name }}
+          VERSION: ${{ matrix.version }}
+        run: |
+          set -euo pipefail
+          repo=$(node -p "require('./context-${VERSION^^}.json').repo")
+          if [ -z "${DEPLOY_TOKEN}" ]; then
+            echo "::error::Secret DEPLOY_TOKEN is not set: it needs write access to ${OWNER}/${repo}."
+            exit 1
+          fi
+          git clone --quiet "https://x-access-token:${DEPLOY_TOKEN}@github.com/${OWNER}/${repo}.git" target
+          cd target
+          if git ls-remote --exit-code --heads origin "${BRANCH}" > /dev/null; then
+            git fetch --quiet origin "${BRANCH}"
+            git checkout --quiet -B "${BRANCH}" FETCH_HEAD
+          elif git rev-parse --quiet --verify HEAD > /dev/null; then
+            git checkout --quiet -B "${BRANCH}"
+          else
+            git checkout --quiet --orphan "${BRANCH}"   # empty target repository
+          fi
+          cd ..
+          # The target is an exact copy of the generated IG
+          rsync -a --delete --exclude .git "igs/readi-${VERSION}/" target/
+          cd target
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No changes for ${OWNER}/${repo} (${BRANCH})."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          subject=$(git -C .. log -1 --format=%s)
+          git commit --quiet -m "${subject}" \
+            -m "Generated from ${GITHUB_REPOSITORY}@${GITHUB_SHA} (ig-src/, ${VERSION})." \
+            -m "${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/commit/${GITHUB_SHA}"
+          git push --quiet origin "HEAD:${BRANCH}"
+          echo "Published to https://github.com/${OWNER}/${repo}/tree/${BRANCH}" >> "$GITHUB_STEP_SUMMARY"

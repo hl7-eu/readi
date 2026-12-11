@@ -1,6 +1,7 @@
 # Daily non-regression validation of the examples/ folder against the
-# current READI profiles. Independent from the IG build: it only runs SUSHI
-# to obtain the profiles and then the HL7 FHIR Java validator.
+# current READI R4 profiles. Independent from the IG build: it generates the R4
+# IG from ig-src/, runs SUSHI on it to obtain the profiles and then the HL7 FHIR
+# Java validator.
 name: Validate examples
 
 on:
@@ -110,7 +111,7 @@ jobs:
           path: |
             ~/validator
             ~/.fhir/packages
-          key: fhir-${{ env.VALIDATOR_VERSION }}-${{ hashFiles('sushi-config.yaml') }}
+          key: fhir-${{ env.VALIDATOR_VERSION }}-${{ hashFiles('ig-src/sushi-config*.yaml') }}
           restore-keys: fhir-${{ env.VALIDATOR_VERSION }}-
 
       - name: Download validator
@@ -121,8 +122,11 @@ jobs:
             "https://github.com/hapifhir/org.hl7.fhir.core/releases/download/${VALIDATOR_VERSION}/validator_cli.jar"
           echo "VALIDATOR_JAR=$jar" >> "$GITHUB_ENV"
 
-      - name: Generate profiles (SUSHI)
-        run: npx --yes fsh-sushi@${SUSHI_VERSION} .
+      - name: Generate the R4 IG and its profiles (SUSHI)
+        run: |
+          npm ci --no-audit --no-fund
+          node scripts/multiversion/preprocess.mjs r4
+          npx --yes fsh-sushi@${SUSHI_VERSION} igs/readi-r4
 
       - name: Run validator
         run: |
@@ -134,7 +138,7 @@ jobs:
           # The validator exits non-zero when it finds errors; the report step decides pass/fail
           java -Xmx4g -jar "$VALIDATOR_JAR" "${files[@]}" \
             -version "$FHIR_VERSION" \
-            "${igs[@]}" -ig fsh-generated/resources \
+            "${igs[@]}" -ig igs/readi-r4/fsh-generated/resources \
             -tx "$TX_SERVER" \
             -output validation-output/results.json \
             -html-output validation-output/results.html \

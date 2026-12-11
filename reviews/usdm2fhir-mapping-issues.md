@@ -3,12 +3,12 @@
 Date: 2026-10-18
 
 Source: `sources/USDM2FHIR-GC-notes.xlsx` (sheet "USDM2FHIR map"), as rendered in
-`input/pagecontent/usdm2fhir-mapping.md`.
+`ig-src/input/pagecontent/usdm2fhir-mapping.md`.
 
 Context: the mapping is used to assign `^requirements` (USDM class.attribute) to the elements of the
 R4 profiles (`ResearchStudyReadi`, `GroupReadi`, `EvidenceVariableReadi`). R5 elements are pre-adopted
 through the cross-version extensions of `hl7.fhir.uv.xver-r5.r4` 0.1.0 (aliases in
-`input/fsh/alias-extensions.fsh`).
+`ig-src/input/fsh/alias-extensions.fsh`).
 
 ## 1. Mapped elements with no R4 element and no R5 cross-version extension
 
