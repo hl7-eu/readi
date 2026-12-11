@@ -24,7 +24,7 @@ const SRC = path.join(ROOT, "ig-src");
 // Add r5 to `enabled` once ig-src/ has its R5 content: CI builds and deploys the enabled versions only.
 export const VERSIONS = {
   r4: { context: "context-R4.json", dir: "igs/readi-r4", enabled: true },
-  r5: { context: "context-R5.json", dir: "igs/readi-r5", enabled: false },
+  r5: { context: "context-R5.json", dir: "igs/readi-r5", enabled: true },
 };
 // Kept between runs: publisher caches, and fsh-generated/ (SUSHI cleans it itself; kept for -no-sushi builds)
 const KEEP = new Set(["input-cache", "temp", "template", "fsh-generated"]);

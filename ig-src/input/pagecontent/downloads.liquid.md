@@ -6,7 +6,7 @@ Download the entire implementation guide [here](../full-ig.zip).
 
 The following file contains all the value sets, profiles, extensions, list of pages and urls in the IG, etc. defined as part of this Implementation Guide:
 
-- [NPM Package](../package.tgz) (FHIR R4)
+- [NPM Package](../package.tgz) (FHIR {{R-code}})
 
 <!-- Re-enable once examples are added to the guide
 ### Examples
