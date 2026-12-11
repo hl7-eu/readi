@@ -98,6 +98,10 @@ R5 elements are used natively, and only R6 elements need local extensions):
 
 Every local extension/profile uses `* insert SetFmmAndStatusRule (0, draft)`.
 
+Local extensions have the same URL in R4 and R5 (`http://hl7.eu/fhir/ig/readi/StructureDefinition/<id>`):
+each one uses `* insert ReadiExtensionUrl(<id>)`, and in R5 the URL must also be listed under
+`special-url` in `ig-src/sushi-config.liquid.yaml` (else the IG Publisher reports a URL mismatch).
+
 ### Traceability to USDM
 Elements are annotated with `^requirements = "USDM: <Class>.<attribute>"`. Keep this in sync with
 `usdm2fhir-mapping.md`. Rows that could not be mapped are listed as comments at the end of each profile

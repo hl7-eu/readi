@@ -700,7 +700,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT07203378-comparison-group-0",
                   "type": "Group",
@@ -713,7 +713,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT07203378-comparison-group-1",
                   "type": "Group",
@@ -1153,7 +1153,7 @@
         },
         "modifierExtension": [
           {
-            "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
+            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
             "valueCode": "all-of"
           }
         ],

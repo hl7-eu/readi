@@ -64,6 +64,17 @@ parameters: # see https://confluence.hl7.org/display/FHIR/Implementation+Guide+P
   # i18n-lang:
   #   - it
   translation-sources: input/translations
+{% if isR5 %}
+  # READI extensions keep the same URL in every FHIR version (http://hl7.eu/fhir/ig/readi/...),
+  # which differs from this IG's canonical: declare each one (RuleSet ReadiExtensionUrl).
+  special-url:
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-duration
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-targetNumber
+    - http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility
+{% endif %}
 
 {% if isR4 %}
 resources:

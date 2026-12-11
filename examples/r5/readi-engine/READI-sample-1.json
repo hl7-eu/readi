@@ -1273,7 +1273,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT01444456-comparison-group-0",
                   "type": "Group",
@@ -1287,7 +1287,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/NCT01444456-comparison-group-1",
                   "type": "Group",
@@ -1431,7 +1431,7 @@
         },
         "modifierExtension": [
           {
-            "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
+            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
             "valueCode": "all-of"
           }
         ],
@@ -1450,7 +1450,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
               }
             ],
@@ -1465,7 +1465,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Expected to receive at least 8 additional weeks of a given regimen of myelosuppressive chemotherapy after enrolment"
               }
             ],
@@ -1480,7 +1480,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Starting treatment with either darbepoetin alfa (in Cohort 1 countries) or any ESA (in Cohort 2 countries) as per European Summary of Product Characteristics (SPC) for symptomatic anaemia"
               }
             ],
@@ -1495,7 +1495,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Received any ESA treatment or Red Blood Cell (RBC) transfusion within 28 days prior to enrolment"
               }
             ],
@@ -1510,7 +1510,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known primary benign or malignant haematologic disorder which can cause anaemia"
               }
             ],
@@ -1525,7 +1525,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Known hypersensitivity to ESAs"
               }
             ],

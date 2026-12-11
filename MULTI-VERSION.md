@@ -103,6 +103,16 @@ the columns aligned. In `sushi-config.yaml` and `ig.ini`, where `//` is not a co
 **Inline values:** `{{fhirVersion}}`, `{{R-code}}`, `{{ig-suffix}}`, e.g.
 `canonical: http://hl7.eu/fhir/ig/readi{{ig-suffix}}`.
 
+### Extension URLs
+
+The extensions defined by this guide have the **same URL in every FHIR version**,
+`http://hl7.eu/fhir/ig/readi/StructureDefinition/<id>`, so the same instance data works with the R4 and
+the R5 IG. Each extension sets it with `* insert ReadiExtensionUrl(<id>)` (in
+`ig-src/input/fsh/rulesSet/rulesSet-common.fsh`). Because that URL differs from the R5 canonical, the R5
+`sushi-config` lists it under the `special-url` parameter; otherwise the IG Publisher reports a URL mismatch.
+**When you add an extension**, insert the RuleSet and add its URL to `special-url`.
+Profiles, value sets and the other artefacts keep the canonical of their version (`…/readi-r5/…` in R5).
+
 ### Jekyll expressions in a `.liquid.` page
 
 Pages are rendered twice by Liquid: by the preprocessing, then by Jekyll in the IG Publisher. The

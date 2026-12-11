@@ -1800,7 +1800,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/2024-512278-92-00-comparison-group-0",
                   "type": "Group",
@@ -1814,7 +1814,7 @@
           {
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-arm-eligibility",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-arm-eligibility",
                 "valueReference": {
                   "reference": "Group/2024-512278-92-00-comparison-group-1",
                   "type": "Group",
@@ -2066,7 +2066,7 @@
         },
         "modifierExtension": [
           {
-            "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-combinationMethod",
+            "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
             "valueCode": "all-of"
           }
         ],
@@ -2085,7 +2085,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has weight of <35kg"
               }
             ],
@@ -2100,7 +2100,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has documented diagnostic Right Heart Catheterization, with the diagnosis of World Health Organization (WHO) Pulmonary Atrial Hypertension (PAH) Group 1 in any of the following subtypes: Idiopathic PAH, Heritable PAH, Drug/toxin-induced PAH, PAH associated with connective tissue disease, PAH associated with simple, congenital systemic-to-pulmonary shunts at least 1 year following repair"
               }
             ],
@@ -2115,7 +2115,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has systemic PAH classified as WHO Functional Class II or III"
               }
             ],
@@ -2130,7 +2130,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has diagnosis of Pulmonary Hypertension WHO Groups 2, 3, 4, or 5"
               }
             ],
@@ -2145,7 +2145,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a diagnosis of the following PAH Group 1 subtypes: Human Immunodeficiency Virus (HIV)-associated PAH, PAH associated with portal hypertension, Exclusion in PAH Group 1 also includes: schistosomiasis-associated PAH, pulmonary veno occlusive disease and pulmonary capillary hemangiomatosis"
               }
             ],
@@ -2160,7 +2160,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has uncontrolled systemic hypertension"
               }
             ],
@@ -2175,7 +2175,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a history of pneumonectomy"
               }
             ],
@@ -2190,7 +2190,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a history of known pericardial constriction"
               }
             ],
@@ -2205,7 +2205,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a history of restrictive cardiomyopathy"
               }
             ],
@@ -2220,7 +2220,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a history of atrial septostomy (within 180 days prior to study start)"
               }
             ],
@@ -2235,7 +2235,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has personal or family history of long QT syndrome"
               }
             ],
@@ -2250,7 +2250,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has history of coronary artery disease (myocardial infarction, percutaneous coronary intervention, coronary artery bypass, graft surgery, or cardiac anginal chest pain) (within 6 months prior to study start)"
               }
             ],
@@ -2265,7 +2265,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a cerebrovascular accident (within 3 months prior to study start)"
               }
             ],
@@ -2280,7 +2280,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has significant (>2+ regurgitation) mitral regurgitation or aortic regurgitation valvular disease"
               }
             ],
@@ -2295,7 +2295,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has untreated more than mild obstructive sleep apnea"
               }
             ],
@@ -2310,7 +2310,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has known malignancy that is progressing or has required active treatment within the past 5 years"
               }
             ],
@@ -2325,7 +2325,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has recently started (within 12 months prior to study start) or has plans to start weight loss medication or enter a weight loss program during the study period"
               }
             ],
@@ -2340,7 +2340,7 @@
             },
             "extension": [
               {
-                "url": "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/group-characteristic-description",
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
                 "valueMarkdown": "Has a previous (within 3 years) or planned (during the study) obesity treatment with surgery or a weight-loss device"
               }
             ],

@@ -7,6 +7,7 @@ Id: researchStudy-arm-targetNumber
 {{R4}}Context: ResearchStudy.arm
 {{R5}}Context: ResearchStudy.comparisonGroup
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(researchStudy-arm-targetNumber)
 * value[x] only unsignedInt
 * valueUnsignedInt 1..
 * valueUnsignedInt ^requirements = "USDM: studyCohort.plannedEnrollmentNumber"
@@ -20,6 +21,7 @@ Id: researchStudy-arm-eligibility
 {{R4}}Context: ResearchStudy.arm
 {{R5}}Context: ResearchStudy.comparisonGroup
 * insert SetFmmAndStatusRule (0, draft)
+* insert ReadiExtensionUrl(researchStudy-arm-eligibility)
 * value[x] only Reference(GroupReadi)
 * valueReference 1..
 * valueReference ^requirements = "USDM: StudyCohort.to-be-specified"
