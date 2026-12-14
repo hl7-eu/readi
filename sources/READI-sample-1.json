@@ -599,7 +599,7 @@
         "title": "Electronic Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia: An International Prospective Observational Study (eAQUA)",
         "description": "Before enrolling participants, each country was assigned to either cohort 1 (patients receiving only darbepoetin alfa) or cohort 2 (patients receiving any ESA). Cohort 2 was assigned only to those countries in which local regulations did not permit observational study participation by patients receiving a specific agent in a drug class.",
         "meta": {
-          "lastUpdated": "2026-12-08T12:59:00Z",
+          "lastUpdated": "2026-12-14T08:58:27Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -734,6 +734,116 @@
                 "display": "Endometrial Neoplasms"
               }
             ]
+          },
+          {
+            "text": "Malignant neoplasm of urinary bladder",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "399326009",
+                "display": "Malignant neoplasm of urinary bladder"
+              }
+            ]
+          },
+          {
+            "text": "Malignant tumor of pancreas",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "363418001",
+                "display": "Malignant tumor of pancreas"
+              }
+            ]
+          },
+          {
+            "text": "Endometrial carcinoma",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "254878006",
+                "display": "Endometrial carcinoma"
+              }
+            ]
+          },
+          {
+            "text": "Primary malignant neoplasm of breast",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "372137005",
+                "display": "Primary malignant neoplasm of breast"
+              }
+            ]
+          },
+          {
+            "text": "Carcinoma of stomach",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "372143007",
+                "display": "Carcinoma of stomach"
+              }
+            ]
+          },
+          {
+            "text": "Malignant tumor of esophagus",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "363402007",
+                "display": "Malignant tumor of esophagus"
+              }
+            ]
+          },
+          {
+            "text": "Malignant tumor of kidney",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "363518003",
+                "display": "Malignant tumor of kidney"
+              }
+            ]
+          },
+          {
+            "text": "Malignant colorectal neoplasm",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "1286877004",
+                "display": "Malignant colorectal neoplasm"
+              }
+            ]
+          },
+          {
+            "text": "Malignant neoplasm of lung",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "363358000",
+                "display": "Malignant neoplasm of lung"
+              }
+            ]
+          },
+          {
+            "text": "Malignant neoplasm of ovary",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "363443007",
+                "display": "Malignant neoplasm of ovary"
+              }
+            ]
+          },
+          {
+            "text": "Malignant neoplasm of prostate",
+            "coding": [
+              {
+                "system": "http://snomed.info/sct",
+                "code": "399068003",
+                "display": "Malignant neoplasm of prostate"
+              }
+            ]
           }
         ],
         "identifier": [
@@ -766,7 +876,7 @@
               ]
             },
             "value": "20101123",
-            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/3f756536-59b8-11f1-88c9-06f8a75ca395",
+            "system": "https://readi-engine.io/api/public/fhir/sid/sponsor-protocol/3f756536-59b8-11f1-88c9-06f8a75ca395",
             "assigner": {
               "display": "Amgen"
             }
@@ -1020,7 +1130,7 @@
               },
               {
                 "url": "value",
-                "valueString": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
+                "valueString": "Electronic study of quality of life in people with symptoms from anaemia caused by chemotherapy"
               }
             ]
           },
@@ -1041,7 +1151,7 @@
               },
               {
                 "url": "value",
-                "valueString": "Assessment of Quality of Life in Patients With Symptomatic Chemotherapy-induced Anaemia"
+                "valueString": "Electronic study of quality of life in people with symptoms from anaemia caused by chemotherapy"
               }
             ]
           },
@@ -1051,7 +1161,7 @@
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.descriptionSummary",
-            "valueMarkdown": "This is a multicenter, international, prospective, observational study of patients who are receiving systemic chemotherapy for solid tumour cancers (breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric) and who are receiving darbepoetin alfa (Aranesp®) or other erythropoiesis-stimulating agent (ESA) to treat symptomatic anaemia.\n\nQuality of Life will be assessed electronically with the aim of estimating improvement in quality of life for those patients receiving darbepoetin alfa (Aranesp®) who also have an increase in haemoglobin (Hb) of ≥1 g/dL"
+            "valueMarkdown": "Before people joined the study, each country was placed into either cohort 1 or cohort 2. A cohort is a group in the study. Cohort 1 included patients receiving only darbepoetin alfa. Cohort 2 included patients receiving any erythropoiesis-stimulating agent (ESA), which is a medicine that helps the body make red blood cells. Cohort 2 was used only in countries where local rules did not allow an observational study for patients receiving a specific medicine in that drug class"
           },
           {
             "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
@@ -1679,10 +1789,12 @@
         "characteristic": [
           {
             "code": {
-              "text": "Defined by value"
+              "text": "Defined by Reference"
             },
-            "valueCodeableConcept": {
-              "text": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
+            "valueReference": {
+              "reference": "#nct01444456-exprespnode-1",
+              "type": "Group",
+              "display": "ConceptualCohortDefinition: Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or ga..."
             },
             "extension": [
               {
@@ -1768,7 +1880,717 @@
             "exclude": true
           }
         ],
-        "active": true
+        "active": true,
+        "contained": [
+          {
+            "resourceType": "Group",
+            "id": "nct01444456-exprespnode-1",
+            "meta": {
+              "profile": [
+                "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-readi"
+              ]
+            },
+            "name": "ConceptualCohortDefinition: Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or ga...",
+            "type": "person",
+            "actual": false,
+            "extension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-description",
+                "valueMarkdown": "Diagnosed with breast, colorectal, ovarian, prostate, lung, bladder, endometrial, renal, pancreatic, esophageal or gastric cancer"
+              }
+            ],
+            "modifierExtension": [
+              {
+                "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-combinationMethod",
+                "valueCode": "any-of"
+              }
+            ],
+            "characteristic": [
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "372137005",
+                      "display": "Primary malignant neoplasm of breast"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C50.9",
+                      "display": "Malignant neoplasm of breast of unspecified site"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "breast cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "1286877004",
+                      "display": "Malignant colorectal neoplasm"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C18.9",
+                      "display": "Malignant neoplasm of colon, unspecified"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "colorectal cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "363443007",
+                      "display": "Malignant neoplasm of ovary"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C56.9",
+                      "display": "Malignant neoplasm of unspecified ovary"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "ovarian cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "399068003",
+                      "display": "Malignant neoplasm of prostate"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C61",
+                      "display": "Malignant neoplasm of prostate"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "prostate cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "363358000",
+                      "display": "Malignant neoplasm of lung"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C34.90",
+                      "display": "Malignant neoplasm of unspecified part of unspecified bronchus or lung"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "lung cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "399326009",
+                      "display": "Malignant neoplasm of urinary bladder"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C67.9",
+                      "display": "Malignant neoplasm of bladder, unspecified"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "bladder cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "254878006",
+                      "display": "Endometrial carcinoma"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C54.1",
+                      "display": "Malignant neoplasm of endometrium"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "endometrial cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "363518003",
+                      "display": "Malignant tumor of kidney"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C64.9",
+                      "display": "Malignant neoplasm of unspecified kidney, except renal pelvis"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "renal cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "363418001",
+                      "display": "Malignant tumor of pancreas"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C25.9",
+                      "display": "Malignant neoplasm of pancreas, unspecified"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "pancreatic cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "363402007",
+                      "display": "Malignant tumor of esophagus"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C15.9",
+                      "display": "Malignant neoplasm of esophagus, unspecified"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "esophageal cancer"
+                  }
+                ],
+                "exclude": false
+              },
+              {
+                "code": {
+                  "coding": [
+                    {
+                      "system": "http://loinc.org",
+                      "code": "75323-6",
+                      "display": "Condition"
+                    }
+                  ]
+                },
+                "valueCodeableConcept": {
+                  "coding": [
+                    {
+                      "system": "http://snomed.info/sct",
+                      "code": "372143007",
+                      "display": "Carcinoma of stomach"
+                    },
+                    {
+                      "system": "http://hl7.org/fhir/sid/icd-10-cm",
+                      "code": "C16.9",
+                      "display": "Malignant neoplasm of stomach, unspecified"
+                    }
+                  ]
+                },
+                "extension": [
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-relativeTime",
+                    "extension": [
+                      {
+                        "url": "contextCode",
+                        "valueCodeableConcept": {
+                          "coding": [
+                            {
+                              "system": "http://snomed.info/sct",
+                              "code": "709491003",
+                              "display": "Enrollment in clinical trial"
+                            }
+                          ]
+                        }
+                      },
+                      {
+                        "url": "offsetRange",
+                        "valueRange": {
+                          "low": {
+                            "value": 0,
+                            "unit": "d"
+                          },
+                          "high": {
+                            "value": 0,
+                            "unit": "d"
+                          }
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "url": "http://hl7.eu/fhir/ig/readi/StructureDefinition/group-characteristic-description",
+                    "valueMarkdown": "gastric cancer"
+                  }
+                ],
+                "exclude": false
+              }
+            ]
+          }
+        ]
       }
     },
     {
@@ -4389,7 +5211,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08T12:59:00Z",
+    "lastUpdated": "2026-12-14T08:58:27Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

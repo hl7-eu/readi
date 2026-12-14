@@ -124,7 +124,7 @@
         "title": "Phase 1/2 Dose Determination and Dose Expansion Study of Cobolimab in Combination with Dostarlimab in Pediatric and Young Adult Participants with Newly Diagnosed and Relapsed/Refractory Tumors (POPSTAR)",
         "description": "The goal of this interventional study is to determine the strength of cobolimab and dostarlimab that is most tolerated in children and young adults who have advanced solid tumors. This study also aims: (a) to check if it is safe to use cobolimab and dostarlimab combination in children and young adults, (b) to see how to manage the side effects that may occur, and (c) the effect of this treatment in participants",
         "meta": {
-          "lastUpdated": "2026-12-08T12:58:57Z",
+          "lastUpdated": "2026-12-14T08:58:24Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -295,7 +295,7 @@
               ]
             },
             "value": "219451",
-            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/022cdc8c-6e43-11f1-aed0-025cceb6f5ab",
+            "system": "https://readi-engine.io/api/public/fhir/sid/sponsor-protocol/022cdc8c-6e43-11f1-aed0-025cceb6f5ab",
             "assigner": {
               "display": "Glaxosmithkline Research & Development Limited"
             }
@@ -790,6 +790,18 @@
                   "system": "http://hl7.org/fhir/study-design",
                   "code": "SEVCO:01001",
                   "display": "interventional research"
+                }
+              ]
+            }
+          },
+          {
+            "url": "http://hl7.org/fhir/5.0/StructureDefinition/extension-ResearchStudy.studyDesign",
+            "valueCodeableConcept": {
+              "coding": [
+                {
+                  "system": "http://hl7.org/fhir/study-design",
+                  "code": "SEVCO:01016",
+                  "display": "uncontrolled cohort design"
                 }
               ]
             }
@@ -4331,7 +4343,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08T12:58:57Z",
+    "lastUpdated": "2026-12-14T08:58:24Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

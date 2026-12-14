@@ -66,18 +66,22 @@ Translated title language,"study.versions.titles@$tt.($tt.extensionAttributes.ex
 {$tr.id: $tr.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/Translation/v1/Instance/language""].valueCode.code}",ResearchStudy,label.language,label,StudyTitle,extension
 Study description,"study.{""study-description"": description}",ResearchStudy,description,,Study,description
 Minimum Age text,"(
-  /* shortcut: assumes the same age unit on population and cohorts; compare in days if units ever differ */
+  /* compare in years: Year C29848, Month C29846, Week C29844, Day C25301; unknown unit counts as years */
+  $perYear := {""C29848"": 1, ""C29846"": 12, ""C29844"": 52.1775, ""C25301"": 365.25};
+  $years := function($a){ $a.value / ($lookup($perYear, $a.unit.standardCode.code) ? $lookup($perYear, $a.unit.standardCode.code) : 1) };
   $ages := study.versions.studyDesigns.population.[plannedAge, cohorts.plannedAge].minValue[$exists(value)];
-  $v := $min($ages.value);
-  $u := $ages[value = $v][0].unit.standardCode.decode;
-  $exists($v) ? {""id01"": ""Minimum Age: "" & $v & ($u ? "" "" & $u & ""s"" : """")}
+  $limit := $min($ages.$years($));
+  $a := $ages[$years($) = $limit][0];
+  $a ? {""id01"": ""Minimum Age: "" & $a.value & ($a.unit.standardCode.decode ? "" "" & $a.unit.standardCode.decode & ""s"" : """")}
 )",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
 Maximum Age text,"(
-  /* shortcut: assumes the same age unit on population and cohorts; compare in days if units ever differ */
+  /* compare in years: Year C29848, Month C29846, Week C29844, Day C25301; unknown unit counts as years */
+  $perYear := {""C29848"": 1, ""C29846"": 12, ""C29844"": 52.1775, ""C25301"": 365.25};
+  $years := function($a){ $a.value / ($lookup($perYear, $a.unit.standardCode.code) ? $lookup($perYear, $a.unit.standardCode.code) : 1) };
   $ages := study.versions.studyDesigns.population.[plannedAge, cohorts.plannedAge].maxValue[$exists(value)];
-  $v := $max($ages.value);
-  $u := $ages[value = $v][0].unit.standardCode.decode;
-  $exists($v) ? {""id02"": ""Maximum Age: "" & $v & ($u ? "" "" & $u & ""s"" : """")}
+  $limit := $max($ages.$years($));
+  $a := $ages[$years($) = $limit][0];
+  $a ? {""id02"": ""Maximum Age: "" & $a.value & ($a.unit.standardCode.decode ? "" "" & $a.unit.standardCode.decode & ""s"" : """")}
 )",ResearchStudy,classifier.text,classifier,StudyDesignPopulation,plannedAge
 Includes females code (cohort definitions not included),"""C16576"" in study.versions.studyDesigns.population.plannedSex.code ? {""f01"": {""coding"": {
         ""code"": ""includes-females"",
@@ -134,10 +138,11 @@ Outcome measurement name,study.versions.studyDesigns.objectives@$ob.$ob.endpoint
 Outcome measurement description,study.versions.studyDesigns.objectives@$ob.$ob.endpoints.{$ob.id: description},ResearchStudy,objective.outcomeMeasure.description,objective;outcomeMeasure,Endpoint,description
 Outcome measurement reference or display,"study.versions@$sv.$sv.studyDesigns.objectives@$ob.$ob.endpoints.(
     $bcId := extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/EndpointReference/v1/forAssessment""].valueId;
-    $bcId ? {$ob.id: $merge([
-        {""reference"": ""#"" & $bcId, ""type"": ""EvidenceVariable""},
-        description ? {} : {""display"": $sv.biomedicalConcepts[id=$bcId].label}
-    ])})",ResearchStudy,objective.outcomeMeasure.endpoint,objective;outcomeMeasure,Endpoint,forAssessment (extension)
+    $bcId ? {$ob.id: {
+        ""reference"": ""#"" & $bcId,
+        ""type"": ""EvidenceVariable"",
+        ""display"": description ? () : $sv.biomedicalConcepts[id=$bcId].label
+    }})",ResearchStudy,objective.outcomeMeasure.endpoint,objective;outcomeMeasure,Endpoint,forAssessment (extension)
 Endpoint level,"study.versions.studyDesigns.objectives@$ob.$ob.endpoints.(
     $firstWord := function($s) {$split($s, "" "")[0]};
     $titleCase := function($s) {$join($split($lowercase($s), "" "")@$w.($uppercase($substring($w, 0, 1)) & $substring($w, 1)),"" "")};
@@ -277,15 +282,11 @@ Eligibility criteria code,"study.versions.studyDesigns.eligibilityCriteria.{id: 
 Eligibility criteria valueCodeableConcept text,"study.versions@$sv.(
   $sv.studyDesigns.eligibilityCriteria@$ex.$ex.
   ($respIdNos := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes[valueId=$ex.id]].(id);
-  $nodeIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(descendantResponseIds[$ in $respIdNos])>0)].{$ex.id : ""Group""};
     $respIdNos ? {} :   {$ex.id: $sv.eligibilityCriterionItems[id=$ex.criterionItemId].text}))",Group,characteristic.valueCodeableConcept.text,characteristic,EligibilityCriterionItem,text
 Exclusion criterion true/false?,"study.versions.studyDesigns.eligibilityCriteria.{id: category.code=""C25370""}",Group,characteristic.exclude,characteristic,EligibilityCriterion,category
 Group references,"study.versions@$sv.(
   $sv.studyDesigns.eligibilityCriteria@$ex.$ex.
   ($respIdNos := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes[valueId=$ex.id]].(id);
-  $nodeIdNos := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(descendantResponseIds[$ in $respIdNos])>0)].id;
-  $refIds := $sv.extensionAttributes.extensionAttributes@$cl.$cl.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes[valueId in $respIds]].($cl.id);
-  $superNodeIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes[valueId in $nodeIdNos or valueId in $refIds]].{$ex.id : $cl.id};
   $nodeIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(descendantResponseIds[$ in $respIdNos])>0)].{$ex.id : ""#"" & id};
   $childIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance""].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" & ""/childArray""].extensionAttributes.valueId;
   $rootIds := $sv.extensionAttributes.extensionAttributes[valueExtensionClass.url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (valueExtensionClass.extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(valueExtensionClass.descendantResponseIds[$ in $respIdNos])>0) and $not(id in $childIds)].valueExtensionClass.id;
@@ -325,11 +326,12 @@ Group timing range - direct,"study.versions@$sv.(
   $sv.studyDesigns.eligibilityCriteria@$ex.
   $ex.
   (
-  $toDays := function($d) {
-    $contains($d, ""W"") ? $number($replace($replace($d, ""P"", """"), ""W"", """")) * 7 :
-    $contains($d, ""Y"") ? $number($replace($replace($d, ""P"", """"), ""Y"", """")) * 365 :
-    $contains($d, ""M"") ? $number($replace($replace($d, ""P"", """"), ""M"", """")) * 30 :
-    $number($replace($replace($d, ""P"", """"), ""D"", """"))  };
+  /* ISO 8601 duration -> days (1M = 30d, 1Y = 365d; time part as a fraction of a day) */
+  $toDays := function($d) {(
+    $g := $match($d, /^P(?:(\d+(?:\.\d+)?)Y)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+(?:\.\d+)?)W)?(?:(\d+(?:\.\d+)?)D)?(?:T(?:(\d+(?:\.\d+)?)H)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+(?:\.\d+)?)S)?)?$/).groups;
+    $n := function($i) {$g[$i] ? $number($g[$i]) : 0};
+    $g ? $n(0)*365 + $n(1)*30 + $n(2)*7 + $n(3) + $n(4)/24 + $n(5)/1440 + $n(6)/86400
+  )};
   $lowDays := function($t, $v, $l) { $t = ""C201357"" ? -($toDays($v) + $toDays($l)) :    $t = ""C201356"" ? $toDays($v) - $toDays($l) :    0};
   $highDays := function($t, $v, $u) { $t = ""C201357"" ? -$toDays($v) + $toDays($u) :    $t = ""C201356"" ? $toDays($v) + $toDays($u) :    0  };
   $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes[valueId=$ex.id]].id;
@@ -386,9 +388,7 @@ Loinc Code of assessment - direct,"study.versions@$sv.(
   $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes[valueId=$ex.id]].
   (extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/forAssessment""])@$as.$as.{$ex.id :
   $sv.biomedicalConcepts[id=$as.valueId].code.(
-    $exists(standardCodeAliases) and $count(standardCodeAliases) > 0
-      ? standardCodeAliases{""code"": code, ""display"": decode, ""system"": codeSystem}
-      : standardCode.{""code"": code, ""display"": decode, ""system"": codeSystem})} ))",Group,characteristic.code.coding,characteristic,BiomedicalConcept,code
+    [standardCode, standardCodeAliases].{""code"": code, ""display"": decode, ""system"": codeSystem})} ))",Group,characteristic.code.coding,characteristic;coding,BiomedicalConcept,code
 "expected response min value unit code (UCUM, from standardCodeAliases) - direct","study.versions@$sv.(
   $sv.studyDesigns.eligibilityCriteria@$ex.
   $ex.
@@ -449,11 +449,8 @@ eligibility criteria subgroup referenced id,"study.versions@$sv.(
   $sv.studyDesigns.eligibilityCriteria@$ex.$ex.
   (
   $respIdNos := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes[valueId=$ex.id]].(id);
-  $nodeIdNos := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(descendantResponseIds[$ in $respIdNos])>0)].id;
-  $refIds := $sv.extensionAttributes.extensionAttributes@$cl.$cl.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes[valueId in $respIds]].($cl.id);
-  $superNodeIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes[valueId in $nodeIdNos or valueId in $refIds]].{$cl.id : $cl.id};
   $nodeIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and (extensionAttributes.extensionAttributes[valueId in $respIdNos] or $count(descendantResponseIds[$ in $respIdNos])>0)].{""#"" & id : id};
-    $append($superNodeIds, $nodeIds) ))",Group,id,,ExpectedResponse,id
+    $nodeIds ))",Group,id,,ExpectedResponse,id
 eligibility criteria - response combination method,"study.versions@$sv.$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance""].(
   $nodeOperator := extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance/operator""].valueString;
   $GetMethod := function($m){$m=""AND""? ""all-of"" : $m=""OR"" ? ""any-of"" : ""unknown""};
@@ -461,7 +458,6 @@ eligibility criteria - response combination method,"study.versions@$sv.$sv.exten
 "expected response label (set to ""Node"" for combinations)","study.versions@$sv.
     $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance""].{""#"" & id: ""Node""}",Group,description,,ExpectedResponse,label
 expected response range,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.
 ( $GetMinResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.minValue.value};
@@ -471,7 +467,6 @@ expected response range,"study.versions@$sv.(
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : {""low"" :  $GetMinResult(valueId) ? {""value"" : $GetMinResult(valueId), ""unit"" : $GetMinUnit(valueId) },
                                                       ""high"" :  $GetMaxResult(valueId) ? {""value"" : $GetMaxResult(valueId), ""unit"" : $GetMaxUnit(valueId) }}})))",Group,characteristic.valueRange,characteristic,ExpectedResponse,value
 expected response description - node,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResultDesc := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/description""]
         .valueString};
@@ -479,24 +474,22 @@ expected response description - node,"study.versions@$sv.(
         .valueString};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $GetResultDesc(valueId) ? $GetResultDesc(valueId) : $GetResultLabel(valueId) })))",Group,characteristic.description,characteristic,ExpectedResponse,description
 Expected response value code - via nodes,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/codes""]
         .valueCode.{""code"":$trim(code), ""display"": decode, ""system"": codeSystem}};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueCodeableConcept.coding,characteristic,ExpectedResponse,codes
 expected response quantity response - via nodes,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""]
         .valueQuantity.{""value"":value, ""unit"": unit.standardCode.decode}};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueQuantity,characteristic,ExpectedResponse,value
 Group timing range - node,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
-  $toDays := function($d) {
-    $contains($d, ""W"") ? $number($replace($replace($d, ""P"", """"), ""W"", """")) * 7 :
-    $contains($d, ""Y"") ? $number($replace($replace($d, ""P"", """"), ""Y"", """")) * 365 :
-    $contains($d, ""M"") ? $number($replace($replace($d, ""P"", """"), ""M"", """")) * 30 :
-    $number($replace($replace($d, ""P"", """"), ""D"", """"))  };
+  /* ISO 8601 duration -> days (1M = 30d, 1Y = 365d; time part as a fraction of a day) */
+  $toDays := function($d) {(
+    $g := $match($d, /^P(?:(\d+(?:\.\d+)?)Y)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+(?:\.\d+)?)W)?(?:(\d+(?:\.\d+)?)D)?(?:T(?:(\d+(?:\.\d+)?)H)?(?:(\d+(?:\.\d+)?)M)?(?:(\d+(?:\.\d+)?)S)?)?$/).groups;
+    $n := function($i) {$g[$i] ? $number($g[$i]) : 0};
+    $g ? $n(0)*365 + $n(1)*30 + $n(2)*7 + $n(3) + $n(4)/24 + $n(5)/1440 + $n(6)/86400
+  )};
   $lowDays := function($t, $v, $l) { $t = ""C201357"" ? -($toDays($v) + $toDays($l)) :    $t = ""C201356"" ? $toDays($v) - $toDays($l) :    0};
   $highDays := function($t, $v, $u) { $t = ""C201357"" ? -$toDays($v) + $toDays($u) :    $t = ""C201356"" ? $toDays($v) + $toDays($u) :    0  };
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
@@ -508,7 +501,6 @@ Group timing range - node,"study.versions@$sv.(
               ""high"": {""value"" : $sv.studyDesigns.scheduleTimelines.timings[id = $GetResult($tm.valueId)].($highDays(type.code,value,windowUpper)),
                       ""unit"" : ""d""}}})))",Group,characteristic.relativeTime.offsetRange,characteristic,ExpectedResponse,atTiming
 Group timing context - nodes,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/atTiming""]
         .valueId};
@@ -536,66 +528,54 @@ Group duration - nodes,"study.versions@$sv.(
         $GetDur := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/durationUntilTiming""].valueId};
     (extensionAttributes.extensionAttributes)@$tm.({""#"" & $nd.id : $GetAt($tm.valueId) and $GetDur($tm.valueId) ? $dur($sv.studyDesigns.scheduleTimelines.timings[id = $GetAt($tm.valueId)], $sv.studyDesigns.scheduleTimelines.timings[id = $GetDur($tm.valueId)])})))",Group,characteristic.durationDuration,characteristic,ExpectedResponse,durationUntilTiming
 Exclusion criterion true or false?,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].
     extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/category""].valueCode.(code=""C25370"")};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $GetResult(valueId) })))",Group,characteristic.exclude,characteristic,ExpectedResponse,category
 Loinc Code of assessment,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/forAssessment""]
         .valueId};
-  (extensionAttributes.extensionAttributes)@$in.({""#"" & $nd.id :  $sv.biomedicalConcepts[id=$GetResult($in.valueId) ].code.(standardCodeAliases ? standardCodeAliases{""code"": code, ""display"": decode, ""system"": codeSystem} : standardCode.{""code"": code, ""display"": decode, ""system"": codeSystem})})))",Group,characteristic.code.coding,characteristic,BiomedicalConcept,code
+  (extensionAttributes.extensionAttributes)@$in.({""#"" & $nd.id :  $sv.biomedicalConcepts[id=$GetResult($in.valueId) ].code.{""coding"": [standardCode, standardCodeAliases].{""code"": code, ""display"": decode, ""system"": codeSystem}}})))",Group,characteristic.code,characteristic,BiomedicalConcept,code
 "expected response min value unit code (UCUM, from standardCodeAliases) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.minValue.unit.standardCodeAliases[codeSystem=""UCUM""].code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.low.code,characteristic,ExpectedResponse,value
 "expected response min value unit standard code (NCI, moved to an extension by fhir_version.py) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.minValue.unit.standardCode.code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.low.standardCode,characteristic,ExpectedResponse,value
 "expected response min value is inclusive (flag, removed by fhir_version.py) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.minValue.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/Operator/v1/isInclusive""].valueBoolean};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.low.isInclusive,characteristic,ExpectedResponse,value
 "expected response max value unit code (UCUM, from standardCodeAliases) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.maxValue.unit.standardCodeAliases[codeSystem=""UCUM""].code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.high.code,characteristic,ExpectedResponse,value
 "expected response max value unit standard code (NCI, moved to an extension by fhir_version.py) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.maxValue.unit.standardCode.code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.high.standardCode,characteristic,ExpectedResponse,value
 "expected response max value is inclusive (flag, removed by fhir_version.py) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueRange.maxValue.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/Operator/v1/isInclusive""].valueBoolean};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueRange.high.isInclusive,characteristic,ExpectedResponse,value
 "expected response unit code (UCUM, from standardCodeAliases) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueQuantity.unit.standardCodeAliases[codeSystem=""UCUM""].code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueQuantity.code,characteristic,ExpectedResponse,value
 "expected response unit standard code (NCI, moved to an extension by fhir_version.py) - via nodes","study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.( $GetResult := function($id){$sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and id=$id].extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance/value""].valueQuantity.unit.standardCode.code};
   extensionAttributes.extensionAttributes.({""#"" & $nd.id : $exists($GetResult(valueId)) ? $GetResult(valueId) : "" ""})))",Group,characteristic.valueQuantity.standardCode,characteristic,ExpectedResponse,value
 sub-node reference (nested Group) - via nodes,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.(
       $pad := $nd.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" & ""/responseArray""].extensionAttributes.("""");
       $kids := $nd.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" & ""/childArray""].extensionAttributes.valueId;
       $kids ? {""#"" & $nd.id : $append($pad, $kids.($k := $; ""#"" & $sv.extensionAttributes.extensionAttributes[id=$k].valueExtensionClass.id))} ))",Group,characteristic.valueReference.reference,characteristic,ExpResponseNode,childArray
 sub-node reference type - via nodes,"study.versions@$sv.(
-    $respIds := $sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpectedResponse/v1/Instance"" and extensionAttributes].id;
     ($sv.extensionAttributes.extensionAttributes.valueExtensionClass[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" and extensionAttributes.extensionAttributes])@$nd.
     $nd.(
       $pad := $nd.extensionAttributes[url=""//ExtensionLibrary/USDMv4_0/ExpResponseNode/v1/Instance"" & ""/responseArray""].extensionAttributes.("""");
@@ -671,15 +651,16 @@ Study Design masking (masked roles → SEVCO blinding codes),"study.versions.rol
   (code.code = ""C41189"" or code.code = ""C17445"" or code.code = ""C25936"" or code.code = ""C207599"")
   and masking.isMasked = true
 ].(
+  /* SEVCO has no investigator-blinding code: Investigator keeps its NCI code (studyDesign binding is preferred) */
   $Recode := function($c) {
-    $c = ""C41189"" ? {""code"": ""SEVCO:01060"", ""display"": ""Blinding of study participants""} :
-    $c = ""C17445"" ? {""code"": ""SEVCO:01061"", ""display"": ""Blinding of intervention providers""} :
-    $c = ""C25936"" ? {""code"": ""SEVCO:01063"", ""display"": ""Blinding of data analysts""} :
-    $c = ""C207599"" ? {""code"": ""SEVCO:01062"", ""display"": ""Blinding of outcome assessors""} :
+    $c = ""C41189"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01060"", ""display"": ""Blinding of study participants""} :
+    $c = ""C17445"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01061"", ""display"": ""Blinding of intervention providers""} :
+    $c = ""C25936"" ? {""system"": ""http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"", ""code"": ""C25936"", ""display"": ""Investigator""} :
+    $c = ""C207599"" ? {""system"": ""http://hl7.org/fhir/study-design"", ""code"": ""SEVCO:01062"", ""display"": ""Blinding of outcome assessors""} :
     null
   };
   $sevco := $Recode(code.code);
-  $sevco ? {id: {""coding"": [{""system"": ""http://hl7.org/fhir/study-design"", ""code"": $sevco.code, ""display"": $sevco.display}]}} : null
+  $sevco ? {id: {""coding"": [$sevco]}} : null
 )",ResearchStudy,studyDesign,studyDesign,StudyRole,masking
 Study Design masking (open label — no masked role found),"study.versions.(
   $maskingRoles := roles[
