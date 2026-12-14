@@ -2,47 +2,35 @@ Item,USDM JSONata path,FHIR resourceType,FHIR path,FHIR Index level,USDM class,U
 Condition label,study.versions.studyDesigns.indications.{id: label},ResearchStudy,condition.text,condition,Indication,label
 Condition code,"study.versions.studyDesigns.indications.{id: {""code"": $trim(codes.code), ""display"": codes.decode, ""system"": codes.codeSystem}}",ResearchStudy,condition.coding,condition,Indication,codes
 Study Identifier,"(
-  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
-    $label := $lowercase($sv.organizations[id=$id.scopeId].label);
-    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
-    ($lookup($systems, $label) or $isSponsor) ? {$id.id: $id.text}
+    {$id.id: $id.text}
   )
 )",ResearchStudy,identifier.value,identifier,StudyIdentifier,text
 Study Identifier Organization,"(
-  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
-    $org := $sv.organizations[id=$id.scopeId];
-    $label := $lowercase($org.label);
-    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
-    ($lookup($systems, $label) or $isSponsor) ? {$id.id: $org.label}
+    {$id.id: $sv.organizations[id=$id.scopeId].label}
   )
 )",ResearchStudy,identifier.assigner.display,identifier,StudyIdentifier,scope
 Study Identifier system,"(
-  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
+  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""isrctn"": ""https://www.isrctn.com/ISRCTN""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
     $system := $lookup($systems, $lowercase($sv.organizations[id=$id.scopeId].label));
-    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
-    $system ? {$id.id: $system} :
-      $isSponsor ? {$id.id: $engineUrl & ""/api/public/fhir/sid/sponsor-protocol/"" & $id.scopeId}
+    {$id.id: $system ? $system : $engineUrl & ""/api/public/fhir/sid/organization/"" & $id.scopeId}
   )
 )",ResearchStudy,identifier.system,identifier,StudyIdentifier,scopeId
 Study Identifier type,"(
-  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
+  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""isrctn"": ""https://www.isrctn.com/ISRCTN""};
   $nci := ""http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl"";
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
     $system := $lookup($systems, $lowercase($sv.organizations[id=$id.scopeId].label));
     $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
-    $system ? {$id.id: {""system"": $nci, ""code"": ""C98714"", ""display"": ""Clinical Trial Registry Identifier""}} :
-      $isSponsor ? {$id.id: {""system"": $nci, ""code"": ""C132351"", ""display"": ""Sponsor Protocol Identifier""}}
+    $registry := {""system"": $nci, ""code"": ""C98714"", ""display"": ""Clinical Trial Registry Identifier""};
+    {$id.id: ($system or $not($isSponsor)) ? $registry : {""system"": $nci, ""code"": ""C132351"", ""display"": ""Sponsor Protocol Identifier""}}
   )
 )",ResearchStudy,identifier.type.coding,identifier,StudyIdentifier,scopeId
 Identifier use,"(
-  $systems := {""clinicaltrials.gov"": ""https://clinicaltrials.gov/nctid"", ""ctis"": ""https://euclinicaltrials.eu/clinicalTrialId"", ""who"": ""http://www.who.int/ictrp/unambiguous_identification/utn"", ""isrctn"": ""https://www.isrctn.com/ISRCTN"", ""eudract"": ""http://www.clinicaltrialsregister.eu"", ""drks"": ""http://www.drks.de""};
   (study.versions)@$sv.$sv.studyIdentifiers@$id.(
-    $label := $lowercase($sv.organizations[id=$id.scopeId].label);
-    $isSponsor := $id.scopeId in $sv.roles[code.code=""C70793""].organizationIds;
-    ($lookup($systems, $label) or $isSponsor) ? {$id.id: ""official""}
+    {$id.id: ""official""}
   )
 )",ResearchStudy,identifier.use,identifier,,
 Study titles,study.versions.titles.{id: text},ResearchStudy,label.value,label,StudyTitle,text

@@ -9,7 +9,7 @@
         "resourceType": "ResearchStudy",
         "id": "nct04710615-researchstudy-1",
         "meta": {
-          "lastUpdated": "2026-12-08T12:58:14Z",
+          "lastUpdated": "2026-12-14T10:03:01Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-readi"
           ]
@@ -255,7 +255,7 @@
               ]
             },
             "value": "CHUBX 2019/33",
-            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/13542c8a-59b8-11f1-8efd-06f8a75ca395",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/13542c8a-59b8-11f1-8efd-06f8a75ca395",
             "assigner": {
               "display": "University Hospital, Bordeaux"
             }
@@ -995,7 +995,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08T12:58:14Z",
+    "lastUpdated": "2026-12-14T10:03:01Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/bundle-readi"
     ]

@@ -13,7 +13,8 @@ They are **not** part of the IG build: the IG Publisher does not read this folde
 
 `r5/readi-engine/` holds the R5 versions of the READI engine samples. Do not edit them by hand:
 they are written by [sources/readi-samples-to-r5.py](../sources/readi-samples-to-r5.py) from the
-R4 samples in `sources/` (refreshed by `sources/update-readi-samples.py`).
+R4 samples in `sources/` (refreshed by `sources/update-readi-samples.py`), or with `--fetch` from the R5 Bundles the
+READI engine builds itself (`/api/public/clinical_trials/external/<id>/fhir?fhir_version=r5`).
 
 ## Conventions
 

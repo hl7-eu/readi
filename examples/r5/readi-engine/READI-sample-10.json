@@ -9,7 +9,7 @@
         "resourceType": "ResearchStudy",
         "id": "nct07203378-researchstudy-1",
         "meta": {
-          "lastUpdated": "2026-12-08T12:58:17Z",
+          "lastUpdated": "2026-12-14T10:03:04Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-readi"
           ]
@@ -255,7 +255,7 @@
               ]
             },
             "value": "HCI194215",
-            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/c4302050-59b7-11f1-aeec-06f8a75ca395",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/c4302050-59b7-11f1-aeec-06f8a75ca395",
             "assigner": {
               "display": "University of Utah"
             }
@@ -1346,7 +1346,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08T12:58:17Z",
+    "lastUpdated": "2026-12-14T10:03:04Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/bundle-readi"
     ]

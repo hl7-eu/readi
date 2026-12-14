@@ -199,7 +199,7 @@
         "title": "A Phase 2, Multicenter, Single-blinded, Randomized Study to Evaluate the Pharmacokinetics and Safety of Sotatercept (MK-7962) Administered Using Either a Weight-based or Weight-banded Approach in Participants With Pulmonary Arterial Hypertension (PAH) on Standard of Care",
         "description": "Researchers are looking for other ways to treat people with PAH. In PAH, the blood vessels in the lungs become thick and narrow, which makes it harder for blood to flow to the lungs.\n\nThe goal of the study is to learn:\n\n* What happens to different doses of sotatercept in a person's body over time when it is given using weight-banded doses compared to weight-based doses. There may be differences in how the medicine works with the new dosing method (weight-banded dosing) being studied in this trial.\n* About the safety of sotatercept and if people tolerate it",
         "meta": {
-          "lastUpdated": "2026-12-14T08:57:45Z",
+          "lastUpdated": "2026-12-14T10:03:02Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi/StructureDefinition/researchStudy-readi"
           ]
@@ -246,9 +246,26 @@
               ]
             },
             "value": "U1111-1304-7985",
-            "system": "http://www.who.int/ictrp/unambiguous_identification/utn",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/d55d6a5e-59b7-11f1-8bef-06f8a75ca395",
             "assigner": {
               "display": "WHO"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "136150",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/885133de-59b8-11f1-80fa-06f8a75ca395",
+            "assigner": {
+              "display": "IND"
             }
           },
           {
@@ -274,13 +291,64 @@
               "coding": [
                 {
                   "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "U1111-1304-7985",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/b640083e-59b7-11f1-b339-06f8a75ca395",
+            "assigner": {
+              "display": "UTN"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "MK-7962-024",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/b63f0f6a-59b7-11f1-906c-06f8a75ca395",
+            "assigner": {
+              "display": "MSD"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
+                  "code": "C98714",
+                  "display": "Clinical Trial Registry Identifier"
+                }
+              ]
+            },
+            "value": "jRCT2061240077",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/dd5867e0-59b7-11f1-b86a-06f8a75ca395",
+            "assigner": {
+              "display": "jRCT"
+            }
+          },
+          {
+            "use": "official",
+            "type": {
+              "coding": [
+                {
+                  "system": "http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl",
                   "code": "C132351",
                   "display": "Sponsor Protocol Identifier"
                 }
               ]
             },
             "value": "MK-7962-024",
-            "system": "https://readi-engine.io/api/public/fhir/sid/sponsor-protocol/b63e7e9c-59b7-11f1-b7cd-06f8a75ca395",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/b63e7e9c-59b7-11f1-b7cd-06f8a75ca395",
             "assigner": {
               "display": "Merck Sharp & Dohme LLC"
             }
@@ -5100,7 +5168,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-14T08:57:45Z",
+    "lastUpdated": "2026-12-14T10:03:02Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi/StructureDefinition/bundle-readi"
     ]

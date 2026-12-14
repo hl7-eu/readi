@@ -9,7 +9,7 @@
         "resourceType": "ResearchStudy",
         "id": "nct04436744-researchstudy-1",
         "meta": {
-          "lastUpdated": "2026-12-08T12:58:30Z",
+          "lastUpdated": "2026-12-14T10:03:15Z",
           "profile": [
             "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/researchStudy-readi"
           ]
@@ -255,7 +255,7 @@
               ]
             },
             "value": "WO42133",
-            "system": "https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/9cb515b2-59b7-11f1-b94b-06f8a75ca395",
+            "system": "https://readi-engine.io/api/public/fhir/sid/organization/9cb515b2-59b7-11f1-b94b-06f8a75ca395",
             "assigner": {
               "display": "Hoffmann-La Roche"
             }
@@ -3603,7 +3603,7 @@
     }
   ],
   "meta": {
-    "lastUpdated": "2026-12-08T12:58:30Z",
+    "lastUpdated": "2026-12-14T10:03:15Z",
     "profile": [
       "http://hl7.eu/fhir/ig/readi-r5/StructureDefinition/bundle-readi"
     ]

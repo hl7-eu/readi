@@ -5,15 +5,16 @@ validated daily against the READI R5 profiles.
 Usage:
     python3 sources/readi-samples-to-r5.py                  # convert sources/READI-sample-N.json (1-10)
     python3 sources/readi-samples-to-r5.py 1 4 8            # only these samples
-    python3 sources/readi-samples-to-r5.py --fetch          # fetch the R4 Bundles from the READI engine instead
+    python3 sources/readi-samples-to-r5.py --fetch          # fetch the R5 Bundles from the READI engine instead
     python3 sources/readi-samples-to-r5.py --dry-run        # convert and report, write nothing
 
 The R4 input normally comes from sources/READI-sample-N.json, refreshed from the READI engine by
 sources/update-readi-samples.py. (Moved here from the former hl7-eu/readi-r5 repository.)
 
-The READI engine only serves FHIR R4 Bundles conformant to the READI R4 IG
-(http://hl7.eu/fhir/ig/readi): the API answers with a JSON-LD collection whose `member`
-array holds a single Bundle. This script fetches it and converts it to FHIR R5:
+With --fetch the READI engine builds the R5 Bundle itself (from its database, not Elasticsearch):
+only the READI R4 profiles in meta.profile are replaced by the READI R5 ones.
+
+Without --fetch the R4 Bundle is converted to FHIR R5:
 
 - R5 cross-version extensions (http://hl7.org/fhir/5.0/StructureDefinition/extension-...)
   become the native R5 elements (label, name, descriptionSummary, studyDesign, classifier,
@@ -43,7 +44,7 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-API = "https://readi-engine.io/api/public/clinical_trials/fhir/es"
+API = "https://readi-engine.io/api/public/clinical_trials/external/{}/fhir"
 SOURCES = Path(__file__).resolve().parent
 EXAMPLES = SOURCES.parent / "examples" / "r5" / "readi-engine"  # validated by the daily workflow
 
@@ -82,34 +83,17 @@ class Log:
 # ---------------------------------------------------------------- fetch
 
 def fetch(identifier):
-    query = urllib.parse.urlencode({
-        "page": 1,
-        "itemsPerPage": 15,
-        "entry.resource.identifier.value": identifier,
-    })
-    req = urllib.request.Request(f"{API}?{query}", headers={
-        "Accept": "application/json",
+    url = API.format(urllib.parse.quote(identifier)) + "?fhir_version=r5"
+    req = urllib.request.Request(url, headers={
+        "Accept": "application/fhir+json",
         # the default Python-urllib agent is rejected (403) by the server
         "User-Agent": "curl/8.7.1",
     })
     with urllib.request.urlopen(req, timeout=60) as resp:
-        data = json.load(resp)
-    # application/json -> plain array; JSON-LD -> {"member": [...]}
-    members = data if isinstance(data, list) else data.get("member")
-    if not members:
-        raise ValueError("empty response (no bundle returned)")
-    if len(members) != 1:
-        print(f"  warning: {len(members)} bundles returned, using the first", file=sys.stderr)
-    return strip_jsonld(members[0])
-
-
-def strip_jsonld(node):
-    """Drop JSON-LD bookkeeping keys (@id, @type, @context) recursively."""
-    if isinstance(node, dict):
-        return {k: strip_jsonld(v) for k, v in node.items() if not k.startswith("@")}
-    if isinstance(node, list):
-        return [strip_jsonld(v) for v in node]
-    return node
+        bundle = json.load(resp)
+    if bundle.get("resourceType") != "Bundle":
+        raise ValueError("no bundle returned")
+    return bundle
 
 
 # ---------------------------------------------------------------- helpers
@@ -379,6 +363,16 @@ def order(res, keys):
     return out
 
 
+def fix_profiles(bundle):
+    """R5 Bundle from the engine: only the READI R4 profiles are replaced by the R5 ones."""
+    fix_meta(bundle)
+    for entry in bundle.get("entry", []):
+        fix_meta(entry["resource"])
+        for contained in entry["resource"].get("contained", []):
+            fix_meta(contained)
+    return bundle
+
+
 def convert_bundle(bundle, log):
     fix_meta(bundle)
     for entry in bundle.get("entry", []):
@@ -393,7 +387,7 @@ def main():
     parser.add_argument("numbers", nargs="*", type=int, help="sample numbers (default: all)")
     parser.add_argument("--dry-run", action="store_true", help="do not write files")
     parser.add_argument("--fetch", action="store_true",
-                        help="fetch the R4 Bundles from the READI engine instead of reading sources/READI-sample-N.json")
+                        help="fetch the R5 Bundles from the READI engine instead of converting sources/READI-sample-N.json")
     args = parser.parse_args()
 
     numbers = args.numbers or sorted(SAMPLES)
@@ -406,17 +400,17 @@ def main():
         identifier = SAMPLES[n]
         target = EXAMPLES / f"READI-sample-{n}.json"
         print(f"[{n}] {identifier} -> {target.name}")
+        log = Log()
         try:
             if args.fetch:
-                r4 = fetch(identifier)
+                bundle = fix_profiles(fetch(identifier))
             else:
                 r4 = json.loads((SOURCES / f"READI-sample-{n}.json").read_text(encoding="utf-8"))
+                bundle = convert_bundle(r4, log)
         except (OSError, urllib.error.URLError, ValueError, json.JSONDecodeError) as e:
             print(f"  ERROR: {e}", file=sys.stderr)
             failed.append(n)
             continue
-        log = Log()
-        bundle = convert_bundle(json.loads(json.dumps(r4)), log)
         print(f"  {len(bundle.get('entry', []))} entries")
         for msg in log.messages:
             print(f"  note: {msg}", file=sys.stderr)

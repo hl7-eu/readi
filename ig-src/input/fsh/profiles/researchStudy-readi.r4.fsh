@@ -73,7 +73,7 @@ Description: "This profile describes a clinical study (e.g. a clinical trial) fo
 * identifier.value ^requirements = "USDM: StudyIdentifier.text"
 * identifier.assigner.display ^requirements = "USDM: StudyIdentifier.scope"
 * identifier.system ^requirements = "USDM: StudyIdentifier.scopeId"
-* identifier.system ^comment = "Registry identifiers use the registry system (e.g. https://clinicaltrials.gov/nctid, https://euclinicaltrials.eu/clinicalTrialId). Sponsor protocol identifiers use a READi system per sponsor organization: https://readi-engine.eu/api/public/fhir/sid/sponsor-protocol/<organization id>."
+* identifier.system ^comment = "Registry identifiers use the registry system (e.g. https://clinicaltrials.gov/nctid, https://euclinicaltrials.eu/clinicalTrialId). Sponsor protocol identifiers use a READi system per sponsor organization: https://readi-engine.eu/api/public/fhir/sid/organization/<organization id>."
 * identifier.type ^requirements = "USDM: StudyIdentifier.scopeId"
 * identifier.type ^comment = "NCI Thesaurus (http://ncicb.nci.nih.gov/xml/owl/EVS/Thesaurus.owl): C98714 Clinical Trial Registry Identifier, or C132351 Sponsor Protocol Identifier."
 * identifier.use ^requirements = "USDM: StudyIdentifier.scopeId"
